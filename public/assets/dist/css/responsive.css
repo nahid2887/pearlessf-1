@@ -676,44 +676,86 @@ img.img-size-64 {
 }
 
 @media (max-width: 767.98px) {
-    /* Mailbox sidebar: compact pill-grid on mobile while keeping all folders & labels visible */
-    .mailbox-sidebar-col .mailbox-nav-list {
-        flex-direction: row !important;
-        flex-wrap: wrap;
-        padding: 8px;
-        gap: 6px;
+    /* Mailbox mobile Gmail-style 3-dot drawer for Folders & Labels */
+    .mailbox-mobile-bar {
+        display: flex;
+        align-items: center;
     }
 
-    .mailbox-sidebar-col .mailbox-nav-list .nav-item {
-        flex: 0 0 auto;
+    .mailbox-drawer-toggle {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 10px 14px;
+        font-size: 14px;
     }
 
-    .mailbox-sidebar-col .mailbox-nav-list .nav-link {
+    .mailbox-drawer-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.5);
+        z-index: 1055;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.22s ease, visibility 0.22s ease;
+    }
+
+    .mailbox-drawer-backdrop.open {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .mailbox-drawer-panel {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 84vw;
+        max-width: 320px;
+        background: #f8fafc;
+        z-index: 1060;
+        transform: translateX(-105%);
+        transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        display: flex;
+        flex-direction: column;
+        box-shadow: 4px 0 24px rgba(15, 23, 42, 0.22);
+    }
+
+    .mailbox-drawer-panel.open {
+        transform: translateX(0);
+    }
+
+    .mailbox-drawer-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 16px;
+        background: #ffffff;
+        border-bottom: 1px solid #e2e8f0;
+        flex-shrink: 0;
+    }
+
+    .mailbox-drawer-close {
+        width: 34px;
+        height: 34px;
         display: inline-flex;
         align-items: center;
-        gap: 6px;
-        padding: 6px 10px;
-        font-size: 12.5px;
-        border-radius: 20px;
-        border: 1px solid #e2e8f0;
-        background: #f8fafc;
-        color: #334155;
+        justify-content: center;
     }
 
-    .mailbox-sidebar-col .mailbox-nav-list .nav-link.active {
-        background: #007bff;
-        border-color: #007bff;
-        color: #ffffff;
+    .mailbox-drawer-body {
+        padding: 14px;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        flex: 1;
     }
 
-    .mailbox-sidebar-col .mailbox-nav-list .nav-link .float-right {
-        float: none !important;
-        margin-left: 2px;
-    }
-
-    .mailbox-sidebar-col .mailbox-label-list .nav-link {
-        font-size: 12px;
-        padding: 5px 10px;
+    .mailbox-drawer-body .nav-link {
+        padding: 9px 14px;
+        font-size: 13.5px;
     }
 
     /* Invoices summary boxes: prevent large numbers from clipping on small phones */
