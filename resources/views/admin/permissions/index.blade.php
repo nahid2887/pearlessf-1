@@ -60,7 +60,8 @@
                 </div>
             </div>
             <div class="card-body p-0">
-                <div class="table-responsive">
+                <!-- Desktop Table View -->
+                <div class="table-responsive d-none d-md-block">
                     <table class="table table-sm table-bordered mb-0">
                         <thead class="thead-light">
                             <tr>
@@ -80,16 +81,29 @@
                         </tbody>
                     </table>
                 </div>
+
+                <!-- Mobile Card List View -->
+                <div class="d-md-none p-2">
+                    @foreach($permissions as $perm)
+                        <div class="mobile-record-card">
+                            <div class="d-flex justify-content-between align-items-center flex-wrap mb-1" style="gap: 4px;">
+                                <strong class="text-dark" style="font-size: 13.5px;">{{ $perm->label }}</strong>
+                                <code class="small">{{ $perm->name }}</code>
+                            </div>
+                            <div class="text-muted small">{{ $perm->description }}</div>
+                        </div>
+                    @endforeach
+                </div>
             </div>
         </div>
 
         {{-- Users & Their Grants --}}
         <div class="card card-outline card-secondary">
-            <div class="card-header d-flex justify-content-between align-items-center flex-wrap">
-                <h3 class="card-title mb-2 mb-sm-0"><i class="fas fa-user-lock mr-1"></i>Users & Permission Grants</h3>
-                <div class="card-tools ml-auto">
-                    <form action="{{ route('admin.permissions.index') }}" method="GET" class="form-inline">
-                        <div class="input-group input-group-sm" style="width: 240px;">
+            <div class="card-header d-flex justify-content-between align-items-center flex-wrap" style="gap: 8px;">
+                <h3 class="card-title mb-0"><i class="fas fa-user-lock mr-1"></i>Users & Permission Grants</h3>
+                <div class="card-tools ml-md-auto w-100 w-md-auto" style="max-width: 280px;">
+                    <form action="{{ route('admin.permissions.index') }}" method="GET" class="w-100">
+                        <div class="input-group input-group-sm w-100">
                             <input type="text" name="search" class="form-control" placeholder="Search by name, email, role..." value="{{ request('search') }}">
                             <div class="input-group-append">
                                 <button class="btn btn-primary" type="submit">
@@ -106,7 +120,8 @@
                 </div>
             </div>
             <div class="card-body p-0">
-                <div class="table-responsive">
+                <!-- Desktop Table View -->
+                <div class="table-responsive d-none d-md-block">
                     <table class="table table-hover table-bordered mb-0" id="usersTable">
                         <thead class="thead-dark">
                             <tr>
@@ -163,6 +178,57 @@
                             @endforelse
                         </tbody>
                     </table>
+                </div>
+
+                <!-- Mobile Card View -->
+                <div class="d-md-none mobile-card-list p-2">
+                    @forelse($users as $user)
+                        @php
+                            $viaGroup = collect();
+                            foreach($user->groups as $grp) {
+                                foreach($grp->permissions as $gp) {
+                                    $viaGroup->push(['perm' => $gp->label, 'group' => $grp->name]);
+                                }
+                            }
+                        @endphp
+                        <div class="mobile-record-card">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div style="min-width: 0;">
+                                    <strong class="text-dark d-block" style="font-size: 14.5px;">{{ $user->name }}</strong>
+                                    <small class="text-muted text-break">{{ $user->email }}</small>
+                                </div>
+                                <div class="ml-2 flex-shrink-0">{!! $user->role_badge !!}</div>
+                            </div>
+
+                            <div class="mb-2">
+                                <div class="small font-weight-bold text-secondary mb-1">Direct Permissions:</div>
+                                <div class="d-flex flex-wrap" style="gap: 4px;">
+                                    @forelse($user->grantedPermissions as $perm)
+                                        <span class="badge badge-success">{{ $perm->label }}</span>
+                                    @empty
+                                        <span class="text-muted small">None</span>
+                                    @endforelse
+                                </div>
+                            </div>
+
+                            <div class="mb-2">
+                                <div class="small font-weight-bold text-secondary mb-1">Via Groups:</div>
+                                <div class="d-flex flex-wrap" style="gap: 4px;">
+                                    @forelse($viaGroup as $item)
+                                        <span class="badge badge-info">{{ $item['perm'] }} <small>({{ $item['group'] }})</small></span>
+                                    @empty
+                                        <span class="text-muted small">None</span>
+                                    @endforelse
+                                </div>
+                            </div>
+
+                            <a href="{{ route('admin.permissions.user', $user) }}" class="btn btn-sm btn-primary btn-block mt-2">
+                                <i class="fas fa-edit mr-1"></i> Manage Permissions
+                            </a>
+                        </div>
+                    @empty
+                        <div class="text-center text-muted py-4 px-3">No non-admin users found.</div>
+                    @endforelse
                 </div>
             </div>
 

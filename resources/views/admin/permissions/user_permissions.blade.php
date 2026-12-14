@@ -126,11 +126,11 @@
                                 @endforeach
                             </div>
                         </div>
-                        <div class="card-footer">
+                        <div class="card-footer d-flex flex-wrap" style="gap: 8px;">
                             <button type="submit" class="btn btn-success">
                                 <i class="fas fa-save mr-1"></i> Save Permission Changes
                             </button>
-                            <a href="{{ route('admin.permissions.index') }}" class="btn btn-default ml-2">
+                            <a href="{{ route('admin.permissions.index') }}" class="btn btn-default">
                                 <i class="fas fa-arrow-left mr-1"></i> Back to All Users
                             </a>
                         </div>
