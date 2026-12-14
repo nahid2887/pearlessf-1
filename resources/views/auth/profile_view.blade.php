@@ -58,13 +58,13 @@
                             </p>
 
                             <ul class="list-group list-group-unbordered mb-3">
-                                <li class="list-group-item">
+                                <li class="list-group-item d-flex justify-content-between align-items-center flex-wrap" style="gap: 4px;">
                                     <b>Member Since</b>
-                                    <a class="float-right">{{ $profileData->created_at ? $profileData->created_at->format('M d, Y') : 'N/A' }}</a>
+                                    <a class="text-right">{{ $profileData->created_at ? $profileData->created_at->format('M d, Y') : 'N/A' }}</a>
                                 </li>
-                                <li class="list-group-item">
+                                <li class="list-group-item d-flex justify-content-between align-items-center flex-wrap" style="gap: 4px;">
                                     <b>Status</b>
-                                    <a class="float-right">
+                                    <a>
                                         @if($profileData->status === 'active')
                                             <span class="badge badge-success">Active</span>
                                         @else
@@ -72,13 +72,13 @@
                                         @endif
                                     </a>
                                 </li>
-                                <li class="list-group-item">
+                                <li class="list-group-item d-flex justify-content-between align-items-center flex-wrap" style="gap: 4px;">
                                     <b>Email</b>
-                                    <a class="float-right">{{ $profileData->email }}</a>
+                                    <a class="text-break">{{ $profileData->email }}</a>
                                 </li>
-                                <li class="list-group-item">
+                                <li class="list-group-item d-flex justify-content-between align-items-center flex-wrap" style="gap: 4px;">
                                     <b>Phone</b>
-                                    <a class="float-right">{{ $profileData->phone ?? 'N/A' }}</a>
+                                    <a>{{ $profileData->phone ?? 'N/A' }}</a>
                                 </li>
                             </ul>
 

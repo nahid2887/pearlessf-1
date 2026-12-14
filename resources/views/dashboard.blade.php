@@ -48,9 +48,6 @@
     <!-- jQuery -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
-    <!-- Bootstrap 4 JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
-
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="{{ asset('assets/dist/img/favicon.png') }}">
 
@@ -79,8 +76,6 @@
     </footer>
 
 </div>
-
-@include('body.footer')
 
 <script src="{{asset('assets')}}/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
 <script src="{{asset('assets')}}/dist/js/adminlte.min2167.js?v=3.2.0"></script>

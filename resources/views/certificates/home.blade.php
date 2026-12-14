@@ -525,7 +525,7 @@
             <!-- Recently Added Certificates Table -->
             @if(isset($recentCertificates) && count($recentCertificates) > 0)
                 <div class="card mt-2 mb-4 shadow-sm border" style="border-radius: 12px; overflow: hidden;">
-                    <div class="card-header bg-light py-3 d-flex justify-content-between align-items-center">
+                    <div class="card-header bg-light py-3 d-flex justify-content-between align-items-center flex-wrap" style="gap: 8px;">
                         <div class="font-weight-bold text-dark" style="font-size: 15px;">
                             <i class="fas fa-clock-rotate-left text-secondary mr-2"></i> Recently Generated Certificates
                         </div>
@@ -534,7 +534,8 @@
                         </a>
                     </div>
                     <div class="card-body p-0">
-                        <div class="table-responsive">
+                        <!-- Desktop Table View -->
+                        <div class="table-responsive d-none d-md-block">
                             <table class="table table-hover table-striped mb-0" style="font-size: 13px;">
                                 <thead class="thead-light">
                                 <tr>
@@ -590,6 +591,48 @@
                                 @endforeach
                                 </tbody>
                             </table>
+                        </div>
+
+                        <!-- Mobile Card View -->
+                        <div class="d-md-none mobile-card-list p-2">
+                            @foreach($recentCertificates as $cert)
+                                <div class="mobile-record-card">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <div style="min-width: 0;">
+                                            <a href="{{ route('certificates.show', $cert->id) }}" class="font-weight-bold text-primary d-block" style="font-size: 14.5px;">
+                                                {{ $cert->certificate_number }}
+                                            </a>
+                                            <span class="badge badge-light border text-dark mt-1" style="font-size: 11px;">
+                                                {{ $cert->equipment_description ?? 'Equipment' }}
+                                            </span>
+                                            @if($cert->model_no)
+                                                <small class="text-muted d-block mt-1">Model: {{ $cert->model_no }}</small>
+                                            @endif
+                                        </div>
+                                        <span class="badge badge-{{ $cert->status == 'approved' ? 'success' : ($cert->status == 'issued' ? 'info' : 'secondary') }} px-2 py-1 ml-2">
+                                            {{ ucfirst($cert->status ?? 'Draft') }}
+                                        </span>
+                                    </div>
+                                    <div class="text-dark font-weight-bold small mb-1">
+                                        <i class="fas fa-building text-muted mr-1"></i> {{ $cert->company->name ?? ($cert->customer_name ?? '—') }}
+                                    </div>
+                                    <div class="text-muted small mb-2">
+                                        <i class="far fa-calendar-alt mr-1"></i>
+                                        {{ $cert->issue_date ? date('d-M-Y', strtotime($cert->issue_date)) : ($cert->certificate_date ? date('d-M-Y', strtotime($cert->certificate_date)) : '—') }}
+                                    </div>
+                                    <div class="d-flex flex-wrap" style="gap: 6px;">
+                                        <a href="{{ route('certificates.show', $cert->id) }}" class="btn btn-sm btn-outline-info flex-fill">
+                                            <i class="fas fa-eye mr-1"></i> View
+                                        </a>
+                                        <a href="{{ route('certificates.download', $cert->id) }}?inline=1" target="_blank" class="btn btn-sm btn-outline-danger flex-fill">
+                                            <i class="fas fa-file-pdf mr-1"></i> PDF
+                                        </a>
+                                        <a href="{{ route('certificates.edit', $cert->id) }}" class="btn btn-sm btn-outline-warning flex-fill">
+                                            <i class="fas fa-edit mr-1"></i> Edit
+                                        </a>
+                                    </div>
+                                </div>
+                            @endforeach
                         </div>
                     </div>
                 </div>
