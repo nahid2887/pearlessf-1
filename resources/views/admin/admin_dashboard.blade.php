@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Admin | Dashboard')</title>
 
@@ -64,6 +64,9 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="{{ asset('assets/dist/img/favicon.png') }}">
+
+    <!-- Global mobile / media responsive layer -->
+    <link rel="stylesheet" href="{{ asset('assets/dist/css/responsive.css') }}?v={{ @filemtime(public_path('assets/dist/css/responsive.css')) }}">
 
     @stack('styles')
 </head>
@@ -164,20 +167,28 @@
                 applyTheme(newTheme);
             });
 
-            // Sidebar Collapse (PushMenu) Toggle Handler
-            $(document).on('click', '[data-widget="pushmenu"]', function (e) {
+            // Sidebar Collapse (PushMenu) Toggle Handler (overrides conflicting AdminLTE double-toggle)
+            $(document).off('click', '[data-widget="pushmenu"]').on('click', '[data-widget="pushmenu"]', function (e) {
                 e.preventDefault();
+                e.stopImmediatePropagation();
                 if ($(window).width() >= 992) {
-                    $('body').toggleClass('sidebar-collapse');
+                    $('body').removeClass('sidebar-open sidebar-closed').toggleClass('sidebar-collapse');
                 } else {
-                    $('body').toggleClass('sidebar-open');
+                    if ($('body').hasClass('sidebar-open')) {
+                        $('body').removeClass('sidebar-open').addClass('sidebar-closed sidebar-collapse');
+                    } else {
+                        $('body').removeClass('sidebar-closed sidebar-collapse').addClass('sidebar-open');
+                    }
                 }
             });
 
-            // Close sidebar on mobile when overlay or content wrapper is clicked
-            $(document).on('click', '#sidebar-overlay, .sidebar-open .content-wrapper', function () {
+            // Ensure mobile backdrop overlay exists and closes sidebar on tap
+            if (!$('#sidebar-overlay').length) {
+                $('.wrapper').append('<div id="sidebar-overlay"></div>');
+            }
+            $(document).on('click', '#sidebar-overlay', function () {
                 if ($(window).width() < 992) {
-                    $('body').removeClass('sidebar-open');
+                    $('body').removeClass('sidebar-open').addClass('sidebar-closed sidebar-collapse');
                 }
             });
         });
@@ -305,6 +316,8 @@
         });
     })();
 </script>
+
+<script src="{{ asset('assets/dist/js/responsive.js') }}?v={{ @filemtime(public_path('assets/dist/js/responsive.js')) }}"></script>
 
 @stack('scripts')
 

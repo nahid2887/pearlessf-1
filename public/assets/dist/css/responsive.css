@@ -1,0 +1,613 @@
+/* ==========================================================================
+   Pearless – Global Responsive / Mobile Layer
+   Loaded AFTER AdminLTE so these rules refine the base theme for phones,
+   tablets and any media (images, video, iframes, charts, tables, forms).
+   Breakpoints follow Bootstrap 4: 575.98px / 767.98px / 991.98px
+   ========================================================================== */
+
+/* ---------- 1. Universal safety net ---------------------------------------- */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ---------- 2. Media (images / video / audio / iframes / charts / svg) ----- */
+img,
+picture,
+video,
+audio,
+iframe,
+embed,
+object,
+canvas {
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
+}
+
+/* Preserve fixed-size UI images (logos, avatars, icons) */
+.brand-image,
+.img-circle,
+.user-panel img,
+.user-avatar-circle,
+.profile-user-img,
+img.img-size-32,
+img.img-size-50,
+img.img-size-64 {
+    max-width: none;
+}
+
+.content-wrapper iframe,
+.content-wrapper embed,
+.content-wrapper object {
+    width: 100%;
+}
+
+.content-wrapper svg {
+    max-width: 100%;
+}
+
+/* Chart.js canvases keep aspect ratio inside their column */
+.content-wrapper canvas {
+    max-width: 100% !important;
+}
+
+.chart,
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Fluid 16:9 / 4:3 media helper (usable anywhere) */
+.media-responsive {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%;
+    overflow: hidden;
+}
+
+.media-responsive > iframe,
+.media-responsive > video,
+.media-responsive > embed,
+.media-responsive > object {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ---------- 3. Content area sanity ----------------------------------------- */
+.content-wrapper {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    min-width: 0;
+}
+
+/* Prevent CSS Grid / Flex children (e.g. long <select> options) from overflowing narrow viewports */
+.content-wrapper .form-grid > *,
+.content-wrapper .form-column,
+.content-wrapper .form-row > *,
+.content-wrapper .row > [class*="col-"] {
+    min-width: 0;
+}
+
+.content-wrapper > .content,
+.content-wrapper .container-fluid {
+    max-width: 100%;
+}
+
+.content-wrapper pre,
+.content-wrapper code,
+.content-wrapper .text-break {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.content-wrapper input,
+.content-wrapper select,
+.content-wrapper textarea,
+.content-wrapper .form-control,
+.content-wrapper .custom-select {
+    max-width: 100%;
+}
+
+.select2-container {
+    max-width: 100%;
+}
+
+/* Auto-wrapped tables (added by responsive.js) */
+.auto-table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive {
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Pagination is allowed to wrap on any width */
+.pagination {
+    flex-wrap: wrap;
+}
+
+/* Tabs / pill rows scroll horizontally instead of stacking/overflowing */
+.nav-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+.nav-tabs .nav-item,
+.nav-tabs .nav-link {
+    white-space: nowrap;
+}
+
+/* Navbar dropdown width is bounded by the viewport everywhere */
+.main-header .dropdown-menu {
+    max-width: calc(100vw - 1rem);
+}
+
+.swal2-popup {
+    max-width: calc(100vw - 1.5rem) !important;
+}
+
+/* ---------- 4. Tablet & below (≤ 991.98px) --------------------------------- */
+@media (max-width: 991.98px) {
+    .content-header h1,
+    .content-header .card-title {
+        font-size: 1.5rem;
+    }
+
+    .content-wrapper > .content > .container-fluid,
+    .content-header > .container-fluid {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    /* Header rows that hold a title + action buttons */
+    .content-header .d-flex,
+    .card-header .d-flex {
+        flex-wrap: wrap;
+        gap: .5rem;
+    }
+
+    .modal-dialog.modal-xl,
+    .modal-dialog.modal-lg {
+        max-width: calc(100vw - 1rem);
+    }
+
+    /* Make sidebar easier to use with touch & prevent collapsed mini-sidebar bug on mobile */
+    .main-sidebar .nav-sidebar .nav-link {
+        padding-top: .65rem;
+        padding-bottom: .65rem;
+    }
+
+    body:not(.sidebar-open) .main-sidebar {
+        margin-left: -250px !important;
+    }
+
+    body.sidebar-open .main-sidebar {
+        width: 250px !important;
+        margin-left: 0 !important;
+    }
+
+    body.sidebar-open .main-sidebar .brand-link {
+        justify-content: flex-start !important;
+        padding: 10px 12px !important;
+    }
+
+    body.sidebar-open .main-sidebar .brand-logo-circle {
+        margin-right: 8px !important;
+    }
+
+    body.sidebar-open .main-sidebar .brand-text,
+    body.sidebar-open .main-sidebar .user-panel .info {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    body.sidebar-open .main-sidebar .user-panel {
+        justify-content: flex-start !important;
+    }
+
+    body.sidebar-open .main-sidebar .nav-sidebar .nav-link {
+        width: calc(250px - 1rem) !important;
+        display: flex !important;
+        align-items: center !important;
+        white-space: normal !important;
+    }
+
+    body.sidebar-open .main-sidebar .nav-sidebar .nav-link > i.nav-icon,
+    body.sidebar-open .main-sidebar .nav-sidebar .nav-link > i:first-child {
+        margin-right: .6rem !important;
+        width: 1.4rem;
+        text-align: center;
+        flex-shrink: 0;
+    }
+
+    body.sidebar-open .main-sidebar .nav-sidebar .nav-link p {
+        display: inline-block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        width: auto !important;
+        margin: 0 !important;
+        flex: 1;
+    }
+
+    body.sidebar-open .main-sidebar .nav-sidebar .nav-link .right {
+        position: static !important;
+        margin-left: auto;
+        float: right;
+    }
+
+    body.sidebar-open #sidebar-overlay {
+        display: block !important;
+    }
+}
+
+/* ---------- 5. Phones & small tablets (≤ 767.98px) ------------------------- */
+@media (max-width: 767.98px) {
+    body {
+        font-size: .95rem;
+    }
+
+    /* Page header */
+    .content-header {
+        padding: 10px .5rem;
+    }
+
+    .content-header h1,
+    .content-header .card-title,
+    .content-header .m-0 {
+        font-size: 1.25rem !important;
+        line-height: 1.3;
+    }
+
+    .content-header .breadcrumb {
+        float: none !important;
+        margin-top: .35rem;
+        padding: 0;
+        background: transparent;
+    }
+
+    /* Cards */
+    .card-header {
+        padding: .65rem .85rem;
+    }
+
+    .card-header .card-title {
+        float: none;
+        display: block;
+        width: 100%;
+        margin-bottom: .35rem;
+    }
+
+    .card-header .card-tools {
+        float: none;
+        margin: .35rem 0 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: .4rem;
+    }
+
+    .card-body {
+        padding: .85rem;
+    }
+
+    .card-footer {
+        padding: .65rem .85rem;
+    }
+
+    /* Rows holding action buttons wrap and stay tappable */
+    .content .d-flex.justify-content-between,
+    .content .d-flex.justify-content-end {
+        flex-wrap: wrap;
+        gap: .5rem;
+    }
+
+    .btn-toolbar {
+        flex-wrap: wrap;
+        gap: .35rem;
+    }
+
+    .btn-group:not(.btn-group-vertical) {
+        flex-wrap: wrap;
+    }
+
+    .btn {
+        white-space: normal;
+    }
+
+    .btn:not(.btn-xs):not(.btn-sm) {
+        min-height: 40px;
+    }
+
+    /* Forms: 16px prevents the iOS focus-zoom, full width fields */
+    .form-control,
+    .custom-select,
+    .select2-container--bootstrap4 .select2-selection,
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="password"],
+    input[type="search"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="url"],
+    select,
+    textarea {
+        font-size: 16px;
+    }
+
+    .form-control,
+    .custom-select {
+        min-height: 40px;
+    }
+
+    .form-inline {
+        display: block;
+    }
+
+    .form-inline .form-control,
+    .form-inline .input-group,
+    .form-inline .custom-select {
+        width: 100%;
+        margin-bottom: .5rem;
+    }
+
+    .input-group {
+        flex-wrap: nowrap;
+    }
+
+    label {
+        margin-bottom: .25rem;
+    }
+
+    /* Narrow multi-column form groups collapse to full width */
+    .form-row > [class*="col-"]:not(.col):not(.col-12):not(.col-6),
+    form .row > .col-2,
+    form .row > .col-3,
+    form .row > .col-4,
+    form .row > .col-5 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    /* Modals */
+    .modal-dialog {
+        margin: .5rem auto;
+        max-width: calc(100vw - 1rem);
+    }
+
+    .modal-body {
+        max-height: calc(100vh - 190px);
+        overflow-y: auto;
+        padding: .85rem;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .modal-footer {
+        flex-wrap: wrap;
+        gap: .4rem;
+    }
+
+    .modal-footer .btn {
+        flex: 1 1 auto;
+    }
+
+    /* Dashboard stat widgets */
+    .small-box {
+        text-align: center;
+    }
+
+    .small-box .inner h3 {
+        font-size: 1.6rem;
+    }
+
+    .small-box .icon {
+        display: none !important;
+    }
+
+    .info-box {
+        min-height: 70px;
+    }
+
+    .info-box .info-box-number {
+        font-size: 1.15rem;
+    }
+
+    /* Tables */
+    .table th,
+    .table td {
+        padding: .5rem;
+        font-size: .875rem;
+    }
+
+    .auto-table-wrap > table,
+    .table-responsive > table {
+        min-width: 520px;
+    }
+
+    /* Pagination (Bootstrap 4 / Laravel) */
+    .pagination {
+        justify-content: center;
+    }
+
+    .page-link {
+        padding: .4rem .65rem;
+    }
+
+    .dataTables_wrapper .dataTables_length,
+    .dataTables_wrapper .dataTables_filter,
+    .dataTables_wrapper .dataTables_info,
+    .dataTables_wrapper .dataTables_paginate {
+        float: none;
+        text-align: center;
+        display: block;
+        margin-bottom: .5rem;
+    }
+
+    /* Navbar: icons compact, dropdowns pinned to the viewport */
+    .main-header .navbar-nav .nav-link {
+        padding-left: .6rem;
+        padding-right: .6rem;
+    }
+
+    .main-header .navbar-nav .nav-item.dropdown {
+        position: static;
+    }
+
+    .main-header .dropdown-menu,
+    .main-header .dropdown-menu-lg,
+    .main-header .dropdown-menu-xl {
+        position: absolute !important;
+        left: .5rem !important;
+        right: .5rem !important;
+        top: 100% !important;
+        width: auto !important;
+        min-width: 0 !important;
+        max-width: none !important;
+        margin-top: 0;
+    }
+
+    .navbar-search-block .form-control-navbar {
+        font-size: 16px;
+    }
+
+    /* Date range / date pickers never exceed the screen */
+    .daterangepicker {
+        max-width: calc(100vw - 1rem);
+        left: .5rem !important;
+    }
+
+    .note-editor {
+        max-width: 100%;
+    }
+
+    .note-editor .note-toolbar {
+        overflow-x: auto;
+    }
+
+    /* Footer */
+    .main-footer {
+        text-align: center;
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .main-footer .float-right {
+        float: none !important;
+        display: block;
+        margin-top: 4px;
+    }
+
+    /* Utility: elements that must stack on mobile */
+    .stack-mobile {
+        display: block !important;
+    }
+
+    .stack-mobile > * {
+        width: 100% !important;
+        margin-bottom: .5rem;
+    }
+
+    .hide-mobile {
+        display: none !important;
+    }
+}
+
+/* ---------- 6. Small phones (≤ 575.98px) ----------------------------------- */
+@media (max-width: 575.98px) {
+    .content-wrapper > .content > .container-fluid,
+    .content-header > .container-fluid {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .login-box,
+    .register-box {
+        width: 94%;
+        margin-top: 1rem;
+    }
+
+    .login-card-body,
+    .register-card-body {
+        padding: 1.25rem 1rem;
+    }
+
+    .small-box .inner h3 {
+        font-size: 1.35rem;
+    }
+
+    .small-box .icon > i {
+        font-size: 44px;
+    }
+
+    .btn-block-mobile,
+    .content-header .btn,
+    .card-header .card-tools .btn {
+        flex: 1 1 auto;
+    }
+
+    .dropdown-menu {
+        max-width: calc(100vw - 1rem);
+    }
+
+    .table th,
+    .table td {
+        font-size: .8rem;
+        padding: .4rem;
+    }
+
+    .auto-table-wrap > table,
+    .table-responsive > table {
+        min-width: 480px;
+    }
+
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.3rem; }
+    h3 { font-size: 1.15rem; }
+    h4 { font-size: 1.05rem; }
+}
+
+/* ---------- 7. Landscape phones (short viewports) -------------------------- */
+@media (max-height: 480px) and (orientation: landscape) {
+    .modal-body {
+        max-height: calc(100vh - 140px);
+    }
+
+    .login-box,
+    .register-box {
+        margin-top: .5rem;
+    }
+}
+
+/* ---------- 8. Print: never apply mobile table min-widths ------------------ */
+@media print {
+    .auto-table-wrap > table,
+    .table-responsive > table {
+        min-width: 0;
+    }
+}
