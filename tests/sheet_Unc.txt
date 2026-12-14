@@ -1,0 +1,54 @@
+A1: Exp. : | C1: 2026.0 | H1: Date : | K1: [=H59 => 5.915369883] | AA1: Type of material | AB1: Thermal Coefficient
+A2: Calculation of Measurement of Uncertainty as per BAB  | AA2: Carbide | AB2: [=4.7*10^-6 => 4.7e-06]
+AA3: Ceramic | AB3: [=10*10^-6 => 1e-05]
+B4: Laboratory: | C4: Mechanical  | AA4: steel | AB4: [=11.5*10^-6 => 1.15e-05]
+A5: 1.0 | B5: Unit Under Calibration: | AA5: Glass | AB5: 8.5e-06
+A6: S.N. | B6: UUC Equipment | D6: Range mm | E6: L.C. in µm | F6: Material | G6: Coefficient of Thermal Expansion | I6: Cal Procedure
+A9: 1.0 | B9: [=Report!C12 => Digimatic Caliper] | D9: 300.0 | E9: 10.0 | F9: Steel | G9: [=IFERROR(VLOOKUP(F9,$AA$1:$AB$5,2,0)*10^6,"") => 11.5] | I9: WI-DM-01
+A12: 2.0 | B12: Masters
+A13: S.N. | B13: Detail | D13: ID. No. /Traceability Cert Number /Date | E13: Range mm | F13: Valid Till | G13: Measurement Uncertainty stated in Report | H13: Accuracy in µm | I13: Material | J13: Coefficient of Thermal Expansion | K13: ID No. | N13: unc | Q13: acc
+A14: 1.0 | B14: [=IFERROR(VLOOKUP(K14,'[5]Masters'!A:L,5,0),"") => None] | D14: PCSL_DM_17, TSC/25-26/12842-15 | E14: [=IFERROR(VLOOKUP(K14,'[5]Masters'!A:K,2,0),"") => None] | F14: 2026-10-17 00:00:00 | G14: [=0.11+0.12+0.16+0.18 => 0.57] | H14: 0.09 | I14: [=IFERROR(VLOOKUP(K14,'[5]Masters'!A:L,12,0),"") => None] | J14: [=IFERROR(VLOOKUP(I14,$AA$1:$AB$5,2,0)*10^6,"") => None] | K14: 17.0 | M14: 500.0 | N14: [=0.0071*1000 => 7.1] | O14: [=N14^2 => 50.41] | Q14: [=0.0001*1000 => 0.1] | R14: [=Q14^2 => 0.01]
+A15: 2.0 | B15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,5,0),"") => None] | D15: PCSL_DM_17, TSC/25-26/13508-2 | E15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:K,2,0),"") => None] | F15: 2026-10-22 00:00:00 | G15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,8,0),"") => None] | H15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,9,0),"") => None] | I15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,12,0),"") => None] | J15: [=IFERROR(VLOOKUP(I15,$AA$1:$AB$5,2,0)*10^6,"") => None] | K15: 2.0 | M15: 500.0 | N15: [=0.0071*1000 => 7.1] | O15: [=N15^2 => 50.41] | Q15: [=0.0006*1000 => 0.6] | R15: [=Q15^2 => 0.36]
+A16: 3.0 | B16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:L,5,0),"") => None] | D16: PCSL_ENV_13, TSC/25-26/13236-4 | E16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:K,2,0),"") => None] | F16: 2026-10-24 00:00:00 | G16: 0.18 | H16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:L,9,0),"") => None] | I16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:L,12,0),"") => None] | J16: [=IFERROR(VLOOKUP(I16,$AA$1:$AB$5,2,0)*10^6,"") => None] | K16: 41.0
+A17: 4.0 | B17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,5,0),"") => None] | D17: [=IFERROR(CONCATENATE(VLOOKUP(K17,'[5]Masters'!A:L,4,0),",",VLOOKUP(K17,'[5]Masters'!A:L,7,0),",",VLOOKUP(K17,'[5]Masters'!A:L,6,0)),"") => None] | E17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:K,2,0),"") => None] | F17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,6,0),"") => None] | G17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,8,0),"") => None] | H17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,9,0),"") => None] | I17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,12,0),"") => None] | J17: [=IFERROR(VLOOKUP(I17,$AA$1:$AB$5,2,0)*10^6,"") => None]
+A18: 5.0 | B18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,5,0),"") => None] | D18: [=IFERROR(CONCATENATE(VLOOKUP(K18,'[5]Masters'!A:L,4,0),",",VLOOKUP(K18,'[5]Masters'!A:L,7,0),",",VLOOKUP(K18,'[5]Masters'!A:L,6,0)),"") => None] | E18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:K,2,0),"") => None] | F18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,6,0),"") => None] | G18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,8,0),"") => None] | H18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,9,0),"") => None] | I18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,12,0),"") => None] | J18: - | K18: 0.0 | M18: [=SUM(M14:M15) => 1000] | O18: [=SUM(O14:O17) => 100.82] | Q18: [=SUM(Q14:Q17) => 0.7] | R18: [=SUM(R14:R17) => 0.37]
+O19: [=SQRT(O18) => 10.04091629] | R19: [=SQRT(R18) => 0.608276253]
+A20: 3.0 | B20: Laboratory specified Temperature: | I20: diff | J20: αdiff
+B21: 20 ± | C21: 1.0 | D21: °C | I21: [=MAX(G9,J14:J17)-MIN(G9,J14:J17) => 0] | J21: [=IF(I21=0,0.2*G9,I21) => 2.3]
+J22: αavg
+A23: 4.0 | B23: Type A Contribution: | J23: [=AVERAGE(J14:J17,G9) => 11.5]
+A24: SN | B24: Readings | C24: X bar | D24: Xi - Xbar | E24: (Xi - Xbar)2 | F24: Standard Deviation (s)
+A25: 1.0 | B25: [=Report!M57 => 100] | C25: [=+AVERAGE(B25:B27) => 100] | D25: [=+B25-$C$25 => 0] | E25: [=+D25^2 => 0] | F25: [=STDEV(B25:B27) => 0]
+A26: 2.0 | B26: [=Report!N57 => 100] | D26: [=+B26-$C$25 => 0] | E26: [=+D26^2 => 0]
+A27: 3.0 | B27: [=Report!O57 => 100] | D27: [=+B27-$C$25 => 0] | E27: [=+D27^2 => 0]
+B28: Standard Deviation of the Mean = s / sqrt(n) = | F28: [=+F25/SQRT(COUNT(B25:B27)) => 0]
+B29: Standard (Type A) Uncertainty (UA):  | F29: [=F28*1000 => 0]
+A31: 5.0 | B31: Type B Contribution   =
+A32: S.N. | B32: Sources of Uncertainty | D32: Standards Used | E32: Estimate | F32: Distribution | G32: Formula | I32: Uncertainty
+A33: U1 | B33: Uncertainty of Masters | D33: As per Above | E33: [=SQRT(SUMSQ(G14:G17)) => 0.5977457654] | F33: Normal | G33: Uncertainty (1) / 2 | I33: [=+E33/2 => 0.2988728827]
+A34: U2 | B34: Accuracy of Masters | D34: As per Above | E34: [=SQRT(SUMSQ(H14:H17)) => 0.09] | F34: Rectangular | G34: Accuracy (2) / Ö¯3 | I34: [=+E34/SQRT(3) => 0.05196152423]
+A35: U3 | B35: Resolution of U.U.C. | D35: [=B9 => Digimatic Caliper] | E35: [=E9/2 => 5] | F35: Rectangular | G35: Resolution (3) / Ö¯3 | I35: [=+E35/SQRT(3) => 2.886751346]
+A36: U4 | B36: Soaking difference between master & UUC ∆t degC*αavg*Lmtr | E36: [=20/100*C21 => 0.2] | F36: Rectangular | G36: [=E36*J23*D9/1000 => 0.69] | I36: [=+G36/SQRT(3) => 0.3983716857]
+A37: U5 | B37: Difference between co-efficient of Thermal Expn of materail ofmaster & UUC (αdiff*lablimit degC*Lmtr) | E37: [=J21 => 2.3] | F37: Rectangular | G37: [=E37*C21*D9/1000 => 0.69] | I37: [=+G37/SQRT(3) => 0.3983716857]
+A38: U6 | B38: Overall Temp. measuring system RSS(error / Unc)of Temp meas device ∂T degC*αdiff*Lmtr | E38: [=SQRT(SUMSQ(G16,H16)) => 0.18] | F38: Rectangular | G38: [=E38*J21*D9/1000 => 0.1242] | I38: [=+G38/SQRT(3) => 0.07170690343]
+A40: UNCERTAINTY BUDGET
+A41: S.N. | B41: Source of Uncertainty | C41: Estimate | D41: Limits  | E41: Probality Distribution | F41: Standard Uncertainty    U (Xi) | G41: Sensitivity Coefficient Ci | H41: Uncertainty Contribution Ui (y) | I41: Deg of freedom vi
+C42: ± Xi | D42: ± Xi
+A43: 1.0 | B43: [=+A33 => U1] | C43: [=+E33 => 0.5977457654] | D43: [=C43/2 => 0.2988728827] | E43: [=+F33 => Normal] | F43: [=+I33 => 0.2988728827] | G43: 1.0 | H43: [=+G43*F43 => 0.2988728827] | I43: ∞
+A44: 2.0 | B44: [=+A34 => U2] | C44: [=+E34 => 0.09] | D44: [=C44/2 => 0.045] | E44: [=+F34 => Rectangular] | F44: [=+I34 => 0.05196152423] | G44: 1.0 | H44: [=+G44*F44 => 0.05196152423] | I44: ∞
+A45: 3.0 | B45: [=+A35 => U3] | C45: [=+E35 => 5] | D45: [=C45/2 => 2.5] | E45: [=+F35 => Rectangular] | F45: [=+I35 => 2.886751346] | G45: 1.0 | H45: [=+G45*F45 => 2.886751346] | I45: ∞
+A46: 4.0 | B46: [=+A36 => U4] | C46: [=+E36 => 0.2] | D46: [=C46/2 => 0.1] | E46: [=+F36 => Rectangular] | F46: [=+I36 => 0.3983716857] | G46: 1.0 | H46: [=+G46*F46 => 0.3983716857] | I46: ∞
+A47: 5.0 | B47: [=+A37 => U5] | C47: [=+E37 => 2.3] | D47: [=C47/2 => 1.15] | E47: [=+F37 => Rectangular] | F47: [=+I37 => 0.3983716857] | G47: 1.0 | H47: [=+G47*F47 => 0.3983716857] | I47: ∞
+A48: 6.0 | B48: [=+A38 => U6] | C48: [=+E38 => 0.18] | D48: [=C48/2 => 0.09] | E48: [=+F38 => Rectangular] | F48: [=+I38 => 0.07170690343] | G48: 1.0 | H48: [=+G48*F48 => 0.07170690343] | I48: ∞
+A49: 7.0 | B49: UA | C49: [=F25 => 0] | D49: [=C49/2 => 0] | E49: Normal | F49: [=+F29 => 0] | G49: 1.0 | H49: [=+G49*F49 => 0] | I49: 4.0
+E50: Combined Uncertainty (Uc): | H50: [=SQRT(SUMSQ(H43:H49)) => 2.957684942]
+B51: Uc = Ö(U1² + U2² + ------- + UA²)
+B52: Effective Degree of Freedom : | I52: CL
+B53: Veff =  | C53: (Uc)4 | I53: 95.45
+C54: [{(U1)4 / ∞} + {(U2)4 / ∞} + {(U3)4 /∞α} + -------- + {(U16)4 / ∞} + {(UA)4 / 4}] | I54: [=1-(I53/100) => 0.0455]
+B56: Veff =  | C56: [=4*(H50^4/H49^4) => #DIV/0!] | D56: For 95.45% conf Level k value | H56: [=IFERROR(TINV(I54,C56),"2") => 2]
+D59: Expanded Uncertainty (U) = Uc x k : | H59: [=H50*H56 => 5.915369883] | I59: µm
+D60: Expanded Uncertainty (U) After rounding | H60: [=H59 => 5.915369883] | I60: µm
+A63: Lab Representative :  | H63: BAB Representative : 
+A64: Mujammil Hossen | C64: Asst. Technical Manager
+A65: Md.Tufajjal  | C65: Sr.Calibration Engineer

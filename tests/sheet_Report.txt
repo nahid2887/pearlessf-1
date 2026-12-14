@@ -1,0 +1,68 @@
+I1: Page 1 of 2 | M1: update 2026
+A2: Certificate No | B2: : | C2: PCSL-251120-827-95 | F2: Date of Issue | H2: : | I2: [=C3+2 => 2026-11-24 00:00:00]
+A3: Date of Calibration | B3: : | C3: 2026-11-22 00:00:00 | F3: Recom. Due Date | H3: : | I3: [=C3+365 => 2027-11-22 00:00:00]
+A4: Customer Details  | B4: : | F4: Receipt No. | H4: : | I4: PCSL-251120-827
+A5: Pacific Jeans Ltd. | F5: Date of Receipt | H5: : | I5: [=C3-2 => 2026-11-20 00:00:00]
+A6: Plot # 14-19, Sector # 05 | F6: Challan No | H6: : | I6: PCSL/CH/607
+A7: Export Processing Zone, | F7: Challan Date | H7: : | I7: [=I5-1 => 2026-11-19 00:00:00]
+A8: Chattogram, Bangladesh. | F8: Calibrated at | H8: : | I8: Inhouse
+F9: Cond. On Receipt  | H9: : | I9: Satisfactory
+F10: Location  | H10: : | I10: Inhouse-Lab
+A11: Details of Unit Under Calibration :
+A12: Name     | B12: : | C12: Digimatic Caliper | F12: Make  | H12: : | I12: TOYO
+A13: Range | B13: : | C13: 0 to 100 mm | F13: Model | H13: : | I13: --
+A14: L.C. | B14: : | C14: 0.01 mm | F14: Serial No | H14: : | I14: --
+A15: Accuracy | B15: : | C15: -- | F15: Identification No | H15: : | I15: PJL/QAD/DC-02
+A16: Details of Standard Used:
+A17: Name | B17: Sr. No / Id. No | E17: Valid Upto | G17: Traceable To
+A18: Slip gauge Set | B18: 4317 / PCSL_DM_17 | E18: 2026-10-17 00:00:00 | G18: TransCal Technologies LLP,Bengaluru
+A19: Slip Gauge Accessories | B19: 885 / PCSL_DM_02 | E19: 2026-10-22 00:00:00 | G19: TransCal Technologies LLP,Bengaluru
+A20: Optical Parallel Set | B20: PCSL_DM_11 | E20: 2026-10-17 00:00:00 | G20: TransCal Technologies LLP,Bengaluru
+A21: Work Instruction No | B21: : | C21: DM-01 | F21: Ref.Standard No.: IS:3651-P1 & P2
+A22: Environmental Details | B22: : | C22: Temperature: 20.4°C | F22: Relative Humidity: 50.7 %RH
+A23: Remarks:
+A24: 1) Reported readings are average of 3 readings.
+A25: 2) The reported Expanded Uncertainty is calculated at 95.45 % C.L  with coverage factor k=2
+A26: 3) Certificate Valid date  given based on Customer Request.
+A27: 4) The results relate only to the items calibrated. UUC = Unit Under Calibration.
+A28: 5) The certificate is issued subject to conditions stated overleaf.
+A29: Calibration Results
+A30: All readings are in mm
+A31: Sr.No. | B31: Parameter | I31: Observed Value
+A32: 1.0 | B32:  Zero Error | I32: 0.0
+A33: 2.0 | B33: Parallelism of External Jaw | I33: 0.0
+A34: 3.0 | B34: Parallelism of Internal Jaw | I34: 0.0
+A35: 4.0 | B35: Zero Error of Depth Measurement | I35: 0.0
+A38: Authorized Signatory : Afzal Hussain
+A39: Designation :  QM
+A40: Calibrated By : Md. Tufajjal Miah
+A41: [=IF(A40="","",VLOOKUP(A40,$A$86:$B$92,2,0)) => Designation : Sr. Calibration Engineer]
+I42: Page 2 of 2
+A43: Certificate No | B43: : | C43: [=C2 => PCSL-251120-827-95] | F43: Date of Issue | H43: : | I43: [=I2 => 2026-11-24 00:00:00]
+A44: Date of Calibration | B44: : | C44: [=C3 => 2026-11-22 00:00:00] | F44: [=F3 => Recom. Due Date] | H44: : | I44: [=I3 => 2027-11-22 00:00:00]
+A45: Calibration Results | M45: INPUT HERE
+A46: All readings are in mm | M46: [="min Range"&" - "&C13&" " => min Range - 0 to 100 mm ]
+A47: Standard Readings | B47: U.U.C. Readings | E47: Error  | H47: Remark
+B48: Ext. Jaw | D48: Int. Jaw | E48: Ext. Jaw | F48: Int. Jaw | M48: Ext.Jaw | Q48: Int.Jaw
+A49: [=Std.!C5 => 1.00006] | B49: [=AVERAGE(M49:O49) => 1] | D49: [=AVERAGE(Q49:S49) => 1] | E49: [=B49-A49 => -6e-05] | F49: [=D49-A49 => -6e-05] | H49: Maximum Deviation of readings in External Jaw is | M49: 1.0 | N49: 1.0 | O49: 1.0 | Q49: 1.0 | R49: 1.0 | S49: 1.0
+A50: [=Std.!C70 => 1.99991] | B50: [=AVERAGE(M50:O50) => 2] | D50: [=AVERAGE(Q50:S50) => 2] | E50: [=B50-A50 => 9e-05] | F50: [=D50-A50 => 9e-05] | M50: 2.0 | N50: 2.0 | O50: 2.0 | Q50: 2.0 | R50: 2.0 | S50: 2.0
+A51: [=Std.!C76 => 5.00006] | B51: [=AVERAGE(M51:O51) => 5] | D51: [=AVERAGE(Q51:S51) => 5] | E51: [=B51-A51 => -6e-05] | F51: [=D51-A51 => -6e-05] | M51: 5.0 | N51: 5.0 | O51: 5.0 | Q51: 5.0 | R51: 5.0 | S51: 5.0
+A52: [=Std.!C86 => 10.00011] | B52: [=AVERAGE(M52:O52) => 10] | D52: [=AVERAGE(Q52:S52) => 10] | E52: [=B52-A52 => -0.00011] | F52: [=D52-A52 => -0.00011] | M52: 10.0 | N52: 10.0 | O52: 10.0 | Q52: 10.0 | R52: 10.0 | S52: 10.0
+A53: [=Std.!C96 => 15.00009] | B53: [=AVERAGE(M53:O53) => 15] | D53: [=AVERAGE(Q53:S53) => 15] | E53: [=B53-A53 => -9e-05] | F53: [=D53-A53 => -9e-05] | H53: [=MAX(ABS(E49),ABS(E50),ABS(E51),ABS(E52),ABS(E53),ABS(E54),ABS(E55),ABS(E56),ABS(E57)) => 0.00061] | M53: 15.0 | N53: 15.0 | O53: 15.0 | Q53: 15.0 | R53: 15.0 | S53: 15.0
+A54: [=Std.!C106 => 20.00007] | B54: [=AVERAGE(M54:O54) => 20] | D54: [=AVERAGE(Q54:S54) => 20] | E54: [=B54-A54 => -7e-05] | F54: [=D54-A54 => -7e-05] | M54: 20.0 | N54: 20.0 | O54: 20.0 | Q54: 20.0 | R54: 20.0 | S54: 20.0
+A55: [=A54+A52 => 30.00018] | B55: [=AVERAGE(M55:O55) => 30] | D55: [=AVERAGE(Q55:S55) => 30] | E55: [=B55-A55 => -0.00018] | F55: [=D55-A55 => -0.00018] | H55: and in Internal Jaw is | M55: 30.0 | N55: 30.0 | O55: 30.0 | Q55: 30.0 | R55: 30.0 | S55: 30.0
+A56: 50.0 | B56: [=AVERAGE(M56:O56) => 50] | D56: [=AVERAGE(Q56:S56) => 50] | E56: [=B56-A56 => 0] | F56: [=D56-A56 => 0] | M56: 50.0 | N56: 50.0 | O56: 50.0 | Q56: 50.0 | R56: 50.0 | S56: 50.0
+A57: [=Std.!C124+A52 => 100.00061] | B57: [=AVERAGE(M57:O57) => 100] | D57: [=AVERAGE(Q57:S57) => 100] | E57: [=B57-A57 => -0.00061] | F57: [=D57-A57 => -0.00061] | H57: [=MAX(ABS(F49),ABS(F50),ABS(F51),ABS(F52),ABS(F53),ABS(F54),ABS(F55),ABS(F56),ABS(F57)) => 0.00061] | M57: 100.0 | N57: 100.0 | O57: 100.0 | Q57: 100.0 | R57: 100.0 | S57: 100.0
+C58: Uncertainty of Measurement    =      ± | F58: [=Unc!H60 => 5.915369883] | G58: μm
+O60: 0.00, 31.2, 61.4, 91.6,121.8, 150, 200, 250, 300
+A61: [=A38 => Authorized Signatory : Afzal Hussain]
+A62: [=A39 => Designation :  QM]
+A63: [=A40 => Calibrated By : Md. Tufajjal Miah]
+A64: [=A41 => Designation : Sr. Calibration Engineer]
+A65: [== End of Certificate == => == End of Certificate ==]
+A86: Calibrated By : Salekin Rifat | B86: Designation : Technical Manager
+A87: Calibrated By : Mujammil Hossen | B87: Designation : Assistant Technical Manager
+A88: Calibrated By : Md. Tufajjal Miah | B88: Designation : Sr. Calibration Engineer
+A89: Calibrated By : Tasmina Mohsin | B89: Designation : Sr. Calibration Engineer
+A90: Calibrated By : Md. Abu Sayeed | B90: Designation : Sr. Calibration Engineer
+A91: Calibrated By : Md. Tarek Aziz | B91: Designation : Calibration Engineer

@@ -1,0 +1,7679 @@
+{
+  "RPM 10(NC)": [
+    {
+      "row": 1,
+      "cells": {
+        "C1": {
+          "val": "Calculation of Measurement of Uncertainty as per BAB",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 2,
+      "cells": {
+        "C2": {
+          "val": "Speed  ( Non Contact) 10 rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 3,
+      "cells": {
+        "C2": {
+          "val": "Laboratory:",
+          "formula": null
+        },
+        "C3": {
+          "val": "Mechanical ",
+          "formula": null
+        },
+        "C6": {
+          "val": "All measurements are in",
+          "formula": null
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 4,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unit Under Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 5,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "UUC Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C5": {
+          "val": "L.C.  ",
+          "formula": null
+        },
+        "C6": {
+          "val": "Material",
+          "formula": null
+        },
+        "C7": {
+          "val": "Coefficient of Thermal Expansion",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 7,
+      "cells": {
+        "C12": {
+          "val": "100.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 8,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": null
+        },
+        "C4": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C5": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 9,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 11,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standards / Equipments Used for Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 12,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standard /  Master Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "ID No",
+          "formula": null
+        },
+        "C5": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C6": {
+          "val": "L.C.",
+          "formula": null
+        },
+        "C7": {
+          "val": "Measurement Uncertainty stated in Report",
+          "formula": null
+        },
+        "C8": {
+          "val": "Accuracy in rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 13,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Digital Tachometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ET_04",
+          "formula": null
+        },
+        "C5": {
+          "val": "999999.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.52",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.05",
+          "formula": null
+        },
+        "C10": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 14,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C13": {
+          "val": "0.522",
+          "formula": "=D8*5.22/100"
+        }
+      }
+    },
+    {
+      "row": 15,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 16,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 17,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 18,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 19,
+      "cells": {
+        "C1": {
+          "val": "7.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Thermohygrometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ENV_13",
+          "formula": null
+        },
+        "C5": {
+          "val": "50°C",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1°C",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.18",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 21,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Environmental Condition Measurement:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 22,
+      "cells": {
+        "C2": {
+          "val": "Beginning",
+          "formula": null
+        },
+        "C3": {
+          "val": "End",
+          "formula": null
+        },
+        "C4": {
+          "val": "Variation",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 23,
+      "cells": {
+        "C2": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C3": {
+          "val": "20.2",
+          "formula": null
+        },
+        "C4": {
+          "val": "0.1",
+          "formula": "=C23-B23"
+        }
+      }
+    },
+    {
+      "row": 25,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Laboratory specified Temperature:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 26,
+      "cells": {
+        "C2": {
+          "val": "20 ±",
+          "formula": null
+        },
+        "C3": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "°C",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 28,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type A Contribution:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 29,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Reading",
+          "formula": null
+        },
+        "C3": {
+          "val": "X bar",
+          "formula": null
+        },
+        "C4": {
+          "val": "Xi - Xbar",
+          "formula": null
+        },
+        "C5": {
+          "val": "(Xi - Xbar)2",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Deviation (s)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 30,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C3": {
+          "val": "10.02",
+          "formula": "=+AVERAGE(B30:B34)"
+        },
+        "C4": {
+          "val": "-0.02",
+          "formula": "=+B30-$C$30"
+        },
+        "C5": {
+          "val": "0.0004",
+          "formula": "=+D30^2"
+        },
+        "C6": {
+          "val": "0.04472135955",
+          "formula": "=STDEV(B30:B39)"
+        }
+      }
+    },
+    {
+      "row": 31,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-0.02",
+          "formula": "=+B31-$C$30"
+        },
+        "C5": {
+          "val": "0.0004",
+          "formula": "=+D31^2"
+        }
+      }
+    },
+    {
+      "row": 32,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10.1",
+          "formula": null
+        },
+        "C4": {
+          "val": "0.08",
+          "formula": "=+B32-$C$30"
+        },
+        "C5": {
+          "val": "0.0064",
+          "formula": "=+D32^2"
+        }
+      }
+    },
+    {
+      "row": 33,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-0.02",
+          "formula": "=+B33-$C$30"
+        },
+        "C5": {
+          "val": "0.0004",
+          "formula": "=+D33^2"
+        }
+      }
+    },
+    {
+      "row": 34,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-0.02",
+          "formula": "=+B34-$C$30"
+        },
+        "C5": {
+          "val": "0.0004",
+          "formula": "=+D34^2"
+        }
+      }
+    },
+    {
+      "row": 35,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-10.02",
+          "formula": "=+B35-$C$30"
+        },
+        "C5": {
+          "val": "100.4004",
+          "formula": "=+D35^2"
+        }
+      }
+    },
+    {
+      "row": 36,
+      "cells": {
+        "C1": {
+          "val": "7.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-10.02",
+          "formula": "=+B36-$C$30"
+        },
+        "C5": {
+          "val": "100.4004",
+          "formula": "=+D36^2"
+        }
+      }
+    },
+    {
+      "row": 37,
+      "cells": {
+        "C1": {
+          "val": "8.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-10.02",
+          "formula": "=+B37-$C$30"
+        },
+        "C5": {
+          "val": "100.4004",
+          "formula": "=+D37^2"
+        }
+      }
+    },
+    {
+      "row": 38,
+      "cells": {
+        "C1": {
+          "val": "9.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-10.02",
+          "formula": "=+B38-$C$30"
+        },
+        "C5": {
+          "val": "100.4004",
+          "formula": "=+D38^2"
+        }
+      }
+    },
+    {
+      "row": 39,
+      "cells": {
+        "C1": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-10.02",
+          "formula": "=+B39-$C$30"
+        },
+        "C5": {
+          "val": "100.4004",
+          "formula": "=+D39^2"
+        }
+      }
+    },
+    {
+      "row": 40,
+      "cells": {
+        "C6": {
+          "val": "0.02",
+          "formula": "=+F30/SQRT(COUNT(B30:B34))"
+        }
+      }
+    },
+    {
+      "row": 41,
+      "cells": {
+        "C2": {
+          "val": "Standard (Type A) Uncertainty (UA): ",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.02",
+          "formula": "=+F30/SQRT(COUNT(B30:B34))"
+        },
+        "C7": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 44,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type B Contribution   =",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 45,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Sources of Uncertainty",
+          "formula": null
+        },
+        "C4": {
+          "val": "Standards Used",
+          "formula": null
+        },
+        "C5": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C6": {
+          "val": "Distri- bution",
+          "formula": null
+        },
+        "C7": {
+          "val": "Formula",
+          "formula": null
+        },
+        "C9": {
+          "val": "Uncertainty",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 46,
+      "cells": {
+        "C1": {
+          "val": "U1",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=CONCATENATE(B13,\" LQM \",D13)"
+        },
+        "C5": {
+          "val": "0.52",
+          "formula": "=+G13"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (1) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.26",
+          "formula": "=+E46/2"
+        }
+      }
+    },
+    {
+      "row": 47,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D14)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G14"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (2) /2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E47/2"
+        }
+      }
+    },
+    {
+      "row": 48,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(3) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D15)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G15"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (3) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E48/2"
+        }
+      }
+    },
+    {
+      "row": 49,
+      "cells": {
+        "C1": {
+          "val": "U4",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(4) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B16,\" LQM \",D16)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G16"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (4) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E49/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 50,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(5) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B17,\" LQM \",D17)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G17"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (5) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E50/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 51,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D18)"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+H13"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E51/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 52,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D47"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+H14"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E52/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 53,
+      "cells": {
+        "C1": {
+          "val": "U9",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(1)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=+D46"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+F13/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E53/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 54,
+      "cells": {
+        "C1": {
+          "val": "U10",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(2)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D47"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F14/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E54/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 55,
+      "cells": {
+        "C1": {
+          "val": "U11",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(3)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D48"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F15/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (3) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E55/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 56,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of UUC @50%  of L.C.",
+          "formula": null
+        },
+        "C4": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": "=+B8"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+E8*50%"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (UUC) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E56/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 57,
+      "cells": {
+        "C1": {
+          "val": "U7",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unceratinty of Temperature Monitoring System",
+          "formula": null
+        },
+        "C4": {
+          "val": "Thermohygrometer",
+          "formula": "=+$B$19"
+        },
+        "C5": {
+          "val": "0.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E57/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 59,
+      "cells": {
+        "C1": {
+          "val": "UNCERTAINTY BUDGET",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 60,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Source of Uncertainty",
+          "formula": null
+        },
+        "C3": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C4": {
+          "val": "Limits ",
+          "formula": null
+        },
+        "C5": {
+          "val": "Probality Distribution",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Uncertainty    U (Xi)",
+          "formula": null
+        },
+        "C7": {
+          "val": "Sensitivity Coefficient Ci",
+          "formula": null
+        },
+        "C8": {
+          "val": "Uncertainty Contribution Ui (y)",
+          "formula": null
+        },
+        "C9": {
+          "val": "Deg of freedom vi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 61,
+      "cells": {
+        "C3": {
+          "val": "± Xi",
+          "formula": null
+        },
+        "C4": {
+          "val": "± Xi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 62,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U1",
+          "formula": "=+A46"
+        },
+        "C3": {
+          "val": "0.52",
+          "formula": "=+E46"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F46"
+        },
+        "C6": {
+          "val": "0.26",
+          "formula": "=+I46"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.26",
+          "formula": "=+G62*F62"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 63,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U4",
+          "formula": "=+A49"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E49"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F49"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I49"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G63*F63"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 64,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U5",
+          "formula": "=+A50"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E50"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F50"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I50"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G64*F64"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 65,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U2",
+          "formula": "=+A51"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E51"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F51"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I51"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G65*F65"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 66,
+      "cells": {
+        "C1": {
+          "val": "9.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U9",
+          "formula": "=+A53"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E53"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F53"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I53"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G66*F66"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 67,
+      "cells": {
+        "C1": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U10",
+          "formula": "=+A54"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E54"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F54"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I54"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G67*F67"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 68,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U11",
+          "formula": "=+A55"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E55"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F55"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I55"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G68*F68"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 69,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U3",
+          "formula": "=+A56"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E56"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F56"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I56"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G69*F69"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 70,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U7",
+          "formula": "=+A57"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E57"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F57"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I57"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G70*F70"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 71,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "UA",
+          "formula": null
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.02",
+          "formula": "=+F41"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02",
+          "formula": "=+G71*F71"
+        },
+        "C9": {
+          "val": "9.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 72,
+      "cells": {
+        "C5": {
+          "val": "Combined Uncertainty (Uc):",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.2655183609",
+          "formula": "=SQRT(SUMSQ(H62:H71))"
+        }
+      }
+    },
+    {
+      "row": 73,
+      "cells": {
+        "C2": {
+          "val": "Uc = Ö(U1² + U2² + ------- + UA²)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 74,
+      "cells": {
+        "C2": {
+          "val": "Effective Degree of Freedom :",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 75,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "(Uc)4",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 76,
+      "cells": {
+        "C3": {
+          "val": "[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 78,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "279576.5625",
+          "formula": "=+H72^4/((H71)^4/9)"
+        },
+        "C4": {
+          "val": "Since Veff >30 the value of K@95.45% C.L. = ",
+          "formula": "=IF(C78>30,\"Since Veff >30 the value of K@95.45% C.L. = \",\"The Value of K @95% C.L. =\")"
+        },
+        "C8": {
+          "val": "2",
+          "formula": "=IF(ISNA(VLOOKUP(C78,'student t table'!A:B,2,0)),2,VLOOKUP(C78,'student t table'!A:B,2,0))"
+        }
+      }
+    },
+    {
+      "row": 79,
+      "cells": {
+        "C2": {
+          "val": "Expanded Uncertainty (U) = ",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 80,
+      "cells": {
+        "C1": {
+          "val": "From the Student's distribution table, for the confidence level of 95.45% and for Veff =279576.563, the coverage factor k =  2",
+          "formula": "=CONCATENATE(\"From the Student's distribution table, for the confidence level of 95.45% and for Veff =\",ROUND(C78,3),\", the coverage factor k =  \",H78)"
+        }
+      }
+    },
+    {
+      "row": 81,
+      "cells": {
+        "C4": {
+          "val": "Expanded Uncertainty (U) = Uc x k :",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.5310367219",
+          "formula": "=+H78*H72"
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": "=+I3"
+        }
+      }
+    },
+    {
+      "row": 83,
+      "cells": {
+        "C1": {
+          "val": "Measurement Uncertainty for Speed  ( Non Contact) 10 rpm is 0.53 rpm",
+          "formula": "=CONCATENATE(\"Measurement Uncertainty for \",B2,\" is \",ROUND(H81,2),\" \",I81)"
+        }
+      }
+    }
+  ],
+  "RPM 100(NC)": [
+    {
+      "row": 1,
+      "cells": {
+        "C1": {
+          "val": "Calculation of Measurement of Uncertainty as per BAB",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 2,
+      "cells": {
+        "C2": {
+          "val": "Speed  ( Non Contact) 100 rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 3,
+      "cells": {
+        "C2": {
+          "val": "Laboratory:",
+          "formula": null
+        },
+        "C3": {
+          "val": "Mechanical ",
+          "formula": null
+        },
+        "C6": {
+          "val": "All measurements are in",
+          "formula": null
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 4,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unit Under Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 5,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "UUC Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C5": {
+          "val": "L.C.  ",
+          "formula": null
+        },
+        "C6": {
+          "val": "Material",
+          "formula": null
+        },
+        "C7": {
+          "val": "Coefficient of Thermal Expansion",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 8,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": null
+        },
+        "C4": {
+          "val": "100.0",
+          "formula": null
+        },
+        "C5": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 9,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 10,
+      "cells": {
+        "C12": {
+          "val": "100.0",
+          "formula": null
+        },
+        "C13": {
+          "val": "1.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 11,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standards / Equipments Used for Calibration:",
+          "formula": null
+        },
+        "C12": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C13": {
+          "val": "0.1",
+          "formula": "=L11/L10*M10"
+        }
+      }
+    },
+    {
+      "row": 12,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standard /  Master Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "ID No",
+          "formula": null
+        },
+        "C5": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C6": {
+          "val": "L.C.",
+          "formula": null
+        },
+        "C7": {
+          "val": "Measurement Uncertainty stated in Report",
+          "formula": null
+        },
+        "C8": {
+          "val": "Accuracy in rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 13,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Digital Tachometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ET_04",
+          "formula": null
+        },
+        "C5": {
+          "val": "999999.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.38",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.05",
+          "formula": null
+        },
+        "C10": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)))"
+        },
+        "C11": {
+          "val": "0.61",
+          "formula": "=100*0.61%"
+        },
+        "C12": {
+          "val": "0.05",
+          "formula": "=100*0.05/100"
+        }
+      }
+    },
+    {
+      "row": 14,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 15,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 16,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 17,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 18,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 19,
+      "cells": {
+        "C1": {
+          "val": "7.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Thermohygrometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ENV_13",
+          "formula": null
+        },
+        "C5": {
+          "val": "50°C",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.18",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.0",
+          "formula": null
+        },
+        "C13": {
+          "val": "0.38",
+          "formula": "=100*0.38/100"
+        }
+      }
+    },
+    {
+      "row": 21,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Environmental Condition Measurement:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 22,
+      "cells": {
+        "C2": {
+          "val": "Beginning",
+          "formula": null
+        },
+        "C3": {
+          "val": "End",
+          "formula": null
+        },
+        "C4": {
+          "val": "Variation",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 23,
+      "cells": {
+        "C2": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C3": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C4": {
+          "val": "0",
+          "formula": "=C23-B23"
+        }
+      }
+    },
+    {
+      "row": 25,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Laboratory specified Temperature:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 26,
+      "cells": {
+        "C2": {
+          "val": "20 ±",
+          "formula": null
+        },
+        "C3": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "°C",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 28,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type A Contribution:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 29,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Reading",
+          "formula": null
+        },
+        "C3": {
+          "val": "X bar",
+          "formula": null
+        },
+        "C4": {
+          "val": "Xi - Xbar",
+          "formula": null
+        },
+        "C5": {
+          "val": "(Xi - Xbar)2",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Deviation (s)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 30,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "100.1",
+          "formula": "=Report!N24"
+        },
+        "C3": {
+          "val": "100.0333333",
+          "formula": "=+AVERAGE(B30:B32)"
+        },
+        "C4": {
+          "val": "0.06666666667",
+          "formula": "=+B30-$C$30"
+        },
+        "C5": {
+          "val": "0.004444444444",
+          "formula": "=+D30^2"
+        },
+        "C6": {
+          "val": "0.05773502692",
+          "formula": "=STDEV(B30:B37)"
+        }
+      }
+    },
+    {
+      "row": 31,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "100",
+          "formula": "=Report!O24"
+        },
+        "C4": {
+          "val": "-0.03333333333",
+          "formula": "=+B31-$C$30"
+        },
+        "C5": {
+          "val": "0.001111111111",
+          "formula": "=+D31^2"
+        }
+      }
+    },
+    {
+      "row": 32,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "100",
+          "formula": "=Report!P24"
+        },
+        "C4": {
+          "val": "-0.03333333333",
+          "formula": "=+B32-$C$30"
+        },
+        "C5": {
+          "val": "0.001111111111",
+          "formula": "=+D32^2"
+        }
+      }
+    },
+    {
+      "row": 33,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-100.0333333",
+          "formula": "=+B33-$C$30"
+        },
+        "C5": {
+          "val": "10006.66778",
+          "formula": "=+D33^2"
+        }
+      }
+    },
+    {
+      "row": 34,
+      "cells": {
+        "C1": {
+          "val": "7.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-100.0333333",
+          "formula": "=+B34-$C$30"
+        },
+        "C5": {
+          "val": "10006.66778",
+          "formula": "=+D34^2"
+        }
+      }
+    },
+    {
+      "row": 35,
+      "cells": {
+        "C1": {
+          "val": "8.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-100.0333333",
+          "formula": "=+B35-$C$30"
+        },
+        "C5": {
+          "val": "10006.66778",
+          "formula": "=+D35^2"
+        }
+      }
+    },
+    {
+      "row": 36,
+      "cells": {
+        "C1": {
+          "val": "9.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-100.0333333",
+          "formula": "=+B36-$C$30"
+        },
+        "C5": {
+          "val": "10006.66778",
+          "formula": "=+D36^2"
+        }
+      }
+    },
+    {
+      "row": 37,
+      "cells": {
+        "C1": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "-100.0333333",
+          "formula": "=+B37-$C$30"
+        },
+        "C5": {
+          "val": "10006.66778",
+          "formula": "=+D37^2"
+        }
+      }
+    },
+    {
+      "row": 38,
+      "cells": {
+        "C2": {
+          "val": "Standard Deviation of the Mean = s / sqrt(n) =",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.03333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        }
+      }
+    },
+    {
+      "row": 39,
+      "cells": {
+        "C2": {
+          "val": "Standard (Type A) Uncertainty (UA): ",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.03333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        },
+        "C7": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 42,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type B Contribution   =",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 43,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Sources of Uncertainty",
+          "formula": null
+        },
+        "C4": {
+          "val": "Standards Used",
+          "formula": null
+        },
+        "C5": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C6": {
+          "val": "Distri- bution",
+          "formula": null
+        },
+        "C7": {
+          "val": "Formula",
+          "formula": null
+        },
+        "C9": {
+          "val": "Uncertainty",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 44,
+      "cells": {
+        "C1": {
+          "val": "U1",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=CONCATENATE(B13,\" LQM \",D13)"
+        },
+        "C5": {
+          "val": "0.38",
+          "formula": "=+G13"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (1) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.19",
+          "formula": "=+E44/2"
+        }
+      }
+    },
+    {
+      "row": 45,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D14)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G14"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (2) /2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E45/2"
+        }
+      }
+    },
+    {
+      "row": 46,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(3) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D15)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G15"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (3) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E46/2"
+        }
+      }
+    },
+    {
+      "row": 47,
+      "cells": {
+        "C1": {
+          "val": "U4",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(4) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B16,\" LQM \",D16)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G16"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (4) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E47/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 48,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(5) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B17,\" LQM \",D17)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G17"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (5) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E48/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 49,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D18)"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+H13"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E49/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 50,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D45"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+H14"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E50/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 51,
+      "cells": {
+        "C1": {
+          "val": "U9",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(1)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=+D44"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+F13/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E51/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 52,
+      "cells": {
+        "C1": {
+          "val": "U10",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(2)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D45"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F14/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E52/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 53,
+      "cells": {
+        "C1": {
+          "val": "U11",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(3)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D46"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F15/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (3) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E53/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 54,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of UUC @50%  of L.C.",
+          "formula": null
+        },
+        "C4": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": "=+B8"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+E8*50%"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (UUC) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E54/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 55,
+      "cells": {
+        "C1": {
+          "val": "U7",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unceratinty of Temperature Monitoring System",
+          "formula": null
+        },
+        "C4": {
+          "val": "Thermohygrometer",
+          "formula": "=+$B$19"
+        },
+        "C5": {
+          "val": "0.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E55/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 57,
+      "cells": {
+        "C1": {
+          "val": "UNCERTAINTY BUDGET",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 58,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Source of Uncertainty",
+          "formula": null
+        },
+        "C3": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C4": {
+          "val": "Limits ",
+          "formula": null
+        },
+        "C5": {
+          "val": "Probality Distribution",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Uncertainty    U (Xi)",
+          "formula": null
+        },
+        "C7": {
+          "val": "Sensitivity Coefficient Ci",
+          "formula": null
+        },
+        "C8": {
+          "val": "Uncertainty Contribution Ui (y)",
+          "formula": null
+        },
+        "C9": {
+          "val": "Deg of freedom vi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 59,
+      "cells": {
+        "C3": {
+          "val": "± Xi",
+          "formula": null
+        },
+        "C4": {
+          "val": "± Xi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 60,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U1",
+          "formula": "=+A44"
+        },
+        "C3": {
+          "val": "0.38",
+          "formula": "=+E44"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F44"
+        },
+        "C6": {
+          "val": "0.19",
+          "formula": "=+I44"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.19",
+          "formula": "=+G60*F60"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 61,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U4",
+          "formula": "=+A47"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E47"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F47"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I47"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G61*F61"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 62,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U5",
+          "formula": "=+A48"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E48"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F48"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I48"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G62*F62"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 63,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U2",
+          "formula": "=+A49"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E49"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F49"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I49"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G63*F63"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 64,
+      "cells": {
+        "C1": {
+          "val": "9.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U9",
+          "formula": "=+A51"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E51"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F51"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I51"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G64*F64"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 65,
+      "cells": {
+        "C1": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U10",
+          "formula": "=+A52"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E52"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F52"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I52"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G65*F65"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 66,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U11",
+          "formula": "=+A53"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E53"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F53"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I53"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G66*F66"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 67,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U3",
+          "formula": "=+A54"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E54"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F54"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I54"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G67*F67"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 68,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U7",
+          "formula": "=+A55"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E55"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F55"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I55"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G68*F68"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 69,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "UA",
+          "formula": null
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.03333333333",
+          "formula": "=+F39"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.03333333333",
+          "formula": "=+G69*F69"
+        },
+        "C9": {
+          "val": "9.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 70,
+      "cells": {
+        "C5": {
+          "val": "Combined Uncertainty (Uc):",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.199276469",
+          "formula": "=SQRT(SUMSQ(H60:H69))"
+        }
+      }
+    },
+    {
+      "row": 71,
+      "cells": {
+        "C2": {
+          "val": "Uc = Ö(U1² + U2² + ------- + UA²)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 72,
+      "cells": {
+        "C2": {
+          "val": "Effective Degree of Freedom :",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 73,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "(Uc)4",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 74,
+      "cells": {
+        "C3": {
+          "val": "[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 76,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "11496.1284",
+          "formula": "=+H70^4/((H69)^4/9)"
+        },
+        "C4": {
+          "val": "Since Veff >30 the value of K@95.45% C.L. = ",
+          "formula": "=IF(C76>30,\"Since Veff >30 the value of K@95.45% C.L. = \",\"The Value of K @95% C.L. =\")"
+        },
+        "C8": {
+          "val": "2",
+          "formula": "=IF(ISNA(VLOOKUP(C76,'student t table'!A:B,2,0)),2,VLOOKUP(C76,'student t table'!A:B,2,0))"
+        }
+      }
+    },
+    {
+      "row": 77,
+      "cells": {
+        "C2": {
+          "val": "Expanded Uncertainty (U) = ",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 78,
+      "cells": {
+        "C1": {
+          "val": "From the Student's distribution table, for the confidence level of 95.45% and for Veff =11496.128, the coverage factor k =  2",
+          "formula": "=CONCATENATE(\"From the Student's distribution table, for the confidence level of 95.45% and for Veff =\",ROUND(C76,3),\", the coverage factor k =  \",H76)"
+        }
+      }
+    },
+    {
+      "row": 79,
+      "cells": {
+        "C4": {
+          "val": "Expanded Uncertainty (U) = Uc x k :",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.3985529381",
+          "formula": "=+H76*H70"
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": "=+I3"
+        }
+      }
+    },
+    {
+      "row": 81,
+      "cells": {
+        "C1": {
+          "val": "Measurement Uncertainty for Speed  ( Non Contact) 100 rpm is 0.4 rpm",
+          "formula": "=CONCATENATE(\"Measurement Uncertainty for \",B2,\" is \",ROUND(H79,2),\" \",I79)"
+        }
+      }
+    }
+  ],
+  "500rpm": [
+    {
+      "row": 1,
+      "cells": {
+        "C1": {
+          "val": "Calculation of Measurement of Uncertainty as per BAB",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 2,
+      "cells": {
+        "C2": {
+          "val": "Speed  ( Non Contact) 100 rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 3,
+      "cells": {
+        "C2": {
+          "val": "Laboratory:",
+          "formula": null
+        },
+        "C3": {
+          "val": "Mechanical ",
+          "formula": null
+        },
+        "C6": {
+          "val": "All measurements are in",
+          "formula": null
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 4,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unit Under Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 5,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "UUC Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C5": {
+          "val": "L.C.  ",
+          "formula": null
+        },
+        "C6": {
+          "val": "Material",
+          "formula": null
+        },
+        "C7": {
+          "val": "Coefficient of Thermal Expansion",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 8,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": null
+        },
+        "C4": {
+          "val": "500.0",
+          "formula": null
+        },
+        "C5": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 9,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 11,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standards / Equipments Used for Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 12,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standard /  Master Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "ID No",
+          "formula": null
+        },
+        "C5": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C6": {
+          "val": "L.C.",
+          "formula": null
+        },
+        "C7": {
+          "val": "Measurement Uncertainty stated in Report",
+          "formula": null
+        },
+        "C8": {
+          "val": "Accuracy in rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 13,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Digital Tachometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ET_04",
+          "formula": null
+        },
+        "C5": {
+          "val": "999999.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "1.2",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.05",
+          "formula": null
+        },
+        "C10": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)))"
+        },
+        "C11": {
+          "val": "1.2",
+          "formula": "=D8*0.24/100"
+        }
+      }
+    },
+    {
+      "row": 14,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 15,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 16,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 17,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 18,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 19,
+      "cells": {
+        "C1": {
+          "val": "7.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Thermohygrometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ENV_13",
+          "formula": null
+        },
+        "C5": {
+          "val": "50°C",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.18",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 21,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Environmental Condition Measurement:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 22,
+      "cells": {
+        "C2": {
+          "val": "Beginning",
+          "formula": null
+        },
+        "C3": {
+          "val": "End",
+          "formula": null
+        },
+        "C4": {
+          "val": "Variation",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 23,
+      "cells": {
+        "C2": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C3": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C4": {
+          "val": "0",
+          "formula": "=C23-B23"
+        }
+      }
+    },
+    {
+      "row": 25,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Laboratory specified Temperature:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 26,
+      "cells": {
+        "C2": {
+          "val": "20 ±",
+          "formula": null
+        },
+        "C3": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "°C",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 28,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type A Contribution:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 29,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Reading",
+          "formula": null
+        },
+        "C3": {
+          "val": "X bar",
+          "formula": null
+        },
+        "C4": {
+          "val": "Xi - Xbar",
+          "formula": null
+        },
+        "C5": {
+          "val": "(Xi - Xbar)2",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Deviation (s)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 30,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "500.1",
+          "formula": "=Report!N25"
+        },
+        "C3": {
+          "val": "500.0333333",
+          "formula": "=+AVERAGE(B30:B32)"
+        },
+        "C4": {
+          "val": "0.06666666667",
+          "formula": "=+B30-$C$30"
+        },
+        "C5": {
+          "val": "0.004444444444",
+          "formula": "=+D30^2"
+        },
+        "C6": {
+          "val": "0.05773502692",
+          "formula": "=STDEV(B30:B32)"
+        }
+      }
+    },
+    {
+      "row": 31,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "500",
+          "formula": "=Report!O25"
+        },
+        "C4": {
+          "val": "-0.03333333333",
+          "formula": "=+B31-$C$30"
+        },
+        "C5": {
+          "val": "0.001111111111",
+          "formula": "=+D31^2"
+        }
+      }
+    },
+    {
+      "row": 32,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "500",
+          "formula": "=Report!P25"
+        },
+        "C4": {
+          "val": "-0.03333333333",
+          "formula": "=+B32-$C$30"
+        },
+        "C5": {
+          "val": "0.001111111111",
+          "formula": "=+D32^2"
+        }
+      }
+    },
+    {
+      "row": 33,
+      "cells": {
+        "C2": {
+          "val": "Standard Deviation of the Mean = s / sqrt(n) =",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.03333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        }
+      }
+    },
+    {
+      "row": 34,
+      "cells": {
+        "C2": {
+          "val": "Standard (Type A) Uncertainty (UA): ",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.03333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        },
+        "C7": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 37,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type B Contribution   =",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 38,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Sources of Uncertainty",
+          "formula": null
+        },
+        "C4": {
+          "val": "Standards Used",
+          "formula": null
+        },
+        "C5": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C6": {
+          "val": "Distri- bution",
+          "formula": null
+        },
+        "C7": {
+          "val": "Formula",
+          "formula": null
+        },
+        "C9": {
+          "val": "Uncertainty",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 39,
+      "cells": {
+        "C1": {
+          "val": "U1",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=CONCATENATE(B13,\" LQM \",D13)"
+        },
+        "C5": {
+          "val": "1.2",
+          "formula": "=+G13"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (1) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.6",
+          "formula": "=+E39/2"
+        }
+      }
+    },
+    {
+      "row": 40,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D14)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G14"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (2) /2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E40/2"
+        }
+      }
+    },
+    {
+      "row": 41,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(3) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D15)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G15"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (3) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E41/2"
+        }
+      }
+    },
+    {
+      "row": 42,
+      "cells": {
+        "C1": {
+          "val": "U4",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(4) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B16,\" LQM \",D16)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G16"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (4) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E42/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 43,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(5) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B17,\" LQM \",D17)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G17"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (5) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E43/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 44,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D18)"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+H13"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E44/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 45,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D40"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+H14"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E45/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 46,
+      "cells": {
+        "C1": {
+          "val": "U9",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(1)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=+D39"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+F13/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E46/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 47,
+      "cells": {
+        "C1": {
+          "val": "U10",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(2)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D40"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F14/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E47/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 48,
+      "cells": {
+        "C1": {
+          "val": "U11",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(3)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D41"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F15/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (3) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E48/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 49,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of UUC @50%  of L.C.",
+          "formula": null
+        },
+        "C4": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": "=+B8"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+E8*50%"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (UUC) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E49/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 50,
+      "cells": {
+        "C1": {
+          "val": "U7",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unceratinty of Temperature Monitoring System",
+          "formula": null
+        },
+        "C4": {
+          "val": "Thermohygrometer",
+          "formula": "=+$B$19"
+        },
+        "C5": {
+          "val": "0.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E50/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 52,
+      "cells": {
+        "C1": {
+          "val": "UNCERTAINTY BUDGET",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 53,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Source of Uncertainty",
+          "formula": null
+        },
+        "C3": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C4": {
+          "val": "Limits ",
+          "formula": null
+        },
+        "C5": {
+          "val": "Probality Distribution",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Uncertainty    U (Xi)",
+          "formula": null
+        },
+        "C7": {
+          "val": "Sensitivity Coefficient Ci",
+          "formula": null
+        },
+        "C8": {
+          "val": "Uncertainty Contribution Ui (y)",
+          "formula": null
+        },
+        "C9": {
+          "val": "Deg of freedom vi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 54,
+      "cells": {
+        "C3": {
+          "val": "± Xi",
+          "formula": null
+        },
+        "C4": {
+          "val": "± Xi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 55,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U1",
+          "formula": "=+A39"
+        },
+        "C3": {
+          "val": "1.2",
+          "formula": "=+E39"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F39"
+        },
+        "C6": {
+          "val": "0.6",
+          "formula": "=+I39"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.6",
+          "formula": "=+G55*F55"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 56,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U4",
+          "formula": "=+A42"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E42"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F42"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I42"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G56*F56"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 57,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U5",
+          "formula": "=+A43"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E43"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F43"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I43"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G57*F57"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 58,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U2",
+          "formula": "=+A44"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E44"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F44"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I44"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G58*F58"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 59,
+      "cells": {
+        "C1": {
+          "val": "9.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U9",
+          "formula": "=+A46"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E46"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F46"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I46"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G59*F59"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 60,
+      "cells": {
+        "C1": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U10",
+          "formula": "=+A47"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E47"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F47"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I47"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G60*F60"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 61,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U11",
+          "formula": "=+A48"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E48"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F48"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I48"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G61*F61"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 62,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U3",
+          "formula": "=+A49"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E49"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F49"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I49"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G62*F62"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 63,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U7",
+          "formula": "=+A50"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E50"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F50"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I50"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G63*F63"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 64,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "UA",
+          "formula": null
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.03333333333",
+          "formula": "=+F34"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.03333333333",
+          "formula": "=+G64*F64"
+        },
+        "C9": {
+          "val": "9.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 65,
+      "cells": {
+        "C5": {
+          "val": "Combined Uncertainty (Uc):",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.6030017505",
+          "formula": "=SQRT(SUMSQ(H55:H64))"
+        }
+      }
+    },
+    {
+      "row": 66,
+      "cells": {
+        "C2": {
+          "val": "Uc = Ö(U1² + U2² + ------- + UA²)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 67,
+      "cells": {
+        "C2": {
+          "val": "Effective Degree of Freedom :",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 68,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "(Uc)4",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 69,
+      "cells": {
+        "C3": {
+          "val": "[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 71,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "963833.0625",
+          "formula": "=+H65^4/((H64)^4/9)"
+        },
+        "C4": {
+          "val": "Since Veff >30 the value of K@95.45% C.L. = ",
+          "formula": "=IF(C71>30,\"Since Veff >30 the value of K@95.45% C.L. = \",\"The Value of K @95% C.L. =\")"
+        },
+        "C8": {
+          "val": "2",
+          "formula": "=IF(ISNA(VLOOKUP(C71,'student t table'!A:B,2,0)),2,VLOOKUP(C71,'student t table'!A:B,2,0))"
+        }
+      }
+    },
+    {
+      "row": 72,
+      "cells": {
+        "C2": {
+          "val": "Expanded Uncertainty (U) = ",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 73,
+      "cells": {
+        "C1": {
+          "val": "From the Student's distribution table, for the confidence level of 95.45% and for Veff =963833.062, the coverage factor k =  2",
+          "formula": "=CONCATENATE(\"From the Student's distribution table, for the confidence level of 95.45% and for Veff =\",ROUND(C71,3),\", the coverage factor k =  \",H71)"
+        }
+      }
+    },
+    {
+      "row": 74,
+      "cells": {
+        "C4": {
+          "val": "Expanded Uncertainty (U) = Uc x k :",
+          "formula": null
+        },
+        "C8": {
+          "val": "1.206003501",
+          "formula": "=+H71*H65"
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": "=+I3"
+        }
+      }
+    },
+    {
+      "row": 76,
+      "cells": {
+        "C1": {
+          "val": "Measurement Uncertainty for Speed  ( Non Contact) 100 rpm is 1.21 rpm",
+          "formula": "=CONCATENATE(\"Measurement Uncertainty for \",B2,\" is \",ROUND(H74,2),\" \",I74)"
+        }
+      }
+    }
+  ],
+  "RPM 1000(NC)": [
+    {
+      "row": 1,
+      "cells": {
+        "C1": {
+          "val": "Calculation of Measurement of Uncertainty as per BAB",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 2,
+      "cells": {
+        "C2": {
+          "val": "Speed  ( Non Contact) 1000 rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 3,
+      "cells": {
+        "C2": {
+          "val": "Laboratory:",
+          "formula": null
+        },
+        "C3": {
+          "val": "Mechanical ",
+          "formula": null
+        },
+        "C6": {
+          "val": "All measurements are in",
+          "formula": null
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 4,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unit Under Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 5,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "UUC Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C5": {
+          "val": "L.C.  ",
+          "formula": null
+        },
+        "C6": {
+          "val": "Material",
+          "formula": null
+        },
+        "C7": {
+          "val": "Coefficient of Thermal Expansion",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 8,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": null
+        },
+        "C4": {
+          "val": "1000.0",
+          "formula": null
+        },
+        "C5": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 9,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 11,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standards / Equipments Used for Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 12,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standard /  Master Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "ID No",
+          "formula": null
+        },
+        "C5": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C6": {
+          "val": "L.C.",
+          "formula": null
+        },
+        "C7": {
+          "val": "Measurement Uncertainty stated in Report",
+          "formula": null
+        },
+        "C8": {
+          "val": "Accuracy in rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 13,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Digital Tachometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ET_04",
+          "formula": null
+        },
+        "C5": {
+          "val": "999999.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.24",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.05",
+          "formula": null
+        },
+        "C10": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)))"
+        },
+        "C11": {
+          "val": "0.24",
+          "formula": "=D8*0.24/1000"
+        }
+      }
+    },
+    {
+      "row": 14,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 15,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 16,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 17,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 18,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 19,
+      "cells": {
+        "C1": {
+          "val": "7.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Thermohygrometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ENV_13",
+          "formula": null
+        },
+        "C5": {
+          "val": "50°C",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.18",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.5°C",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 21,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Environmental Condition Measurement:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 22,
+      "cells": {
+        "C2": {
+          "val": "Beginning",
+          "formula": null
+        },
+        "C3": {
+          "val": "End",
+          "formula": null
+        },
+        "C4": {
+          "val": "Variation",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 23,
+      "cells": {
+        "C2": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C3": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C4": {
+          "val": "0",
+          "formula": "=C23-B23"
+        }
+      }
+    },
+    {
+      "row": 25,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Laboratory specified Temperature:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 26,
+      "cells": {
+        "C2": {
+          "val": "20 ±",
+          "formula": null
+        },
+        "C3": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "°C",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 28,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type A Contribution:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 29,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Reading",
+          "formula": null
+        },
+        "C3": {
+          "val": "X bar",
+          "formula": null
+        },
+        "C4": {
+          "val": "Xi - Xbar",
+          "formula": null
+        },
+        "C5": {
+          "val": "(Xi - Xbar)2",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Deviation (s)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 30,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "1004",
+          "formula": "=Report!N26"
+        },
+        "C3": {
+          "val": "1004.666667",
+          "formula": "=+AVERAGE(B30:B32)"
+        },
+        "C4": {
+          "val": "-0.6666666667",
+          "formula": "=+B30-$C$30"
+        },
+        "C5": {
+          "val": "0.4444444444",
+          "formula": "=+D30^2"
+        },
+        "C6": {
+          "val": "0.5773502692",
+          "formula": "=STDEV(B30:B32)"
+        }
+      }
+    },
+    {
+      "row": 31,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "1005",
+          "formula": "=Report!P26"
+        },
+        "C4": {
+          "val": "0.3333333333",
+          "formula": "=+B31-$C$30"
+        },
+        "C5": {
+          "val": "0.1111111111",
+          "formula": "=+D31^2"
+        }
+      }
+    },
+    {
+      "row": 32,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "1005",
+          "formula": "=Report!P26"
+        },
+        "C4": {
+          "val": "0.3333333333",
+          "formula": "=+B32-$C$30"
+        },
+        "C5": {
+          "val": "0.1111111111",
+          "formula": "=+D32^2"
+        }
+      }
+    },
+    {
+      "row": 33,
+      "cells": {
+        "C2": {
+          "val": "Standard Deviation of the Mean = s / sqrt(n) =",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.3333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        }
+      }
+    },
+    {
+      "row": 34,
+      "cells": {
+        "C2": {
+          "val": "Standard (Type A) Uncertainty (UA): ",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.3333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        },
+        "C7": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 37,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type B Contribution   =",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 38,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Sources of Uncertainty",
+          "formula": null
+        },
+        "C4": {
+          "val": "Standards Used",
+          "formula": null
+        },
+        "C5": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C6": {
+          "val": "Distri- bution",
+          "formula": null
+        },
+        "C7": {
+          "val": "Formula",
+          "formula": null
+        },
+        "C9": {
+          "val": "Uncertainty",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 39,
+      "cells": {
+        "C1": {
+          "val": "U1",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=CONCATENATE(B13,\" LQM \",D13)"
+        },
+        "C5": {
+          "val": "0.24",
+          "formula": "=+G13"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (1) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.12",
+          "formula": "=+E39/2"
+        }
+      }
+    },
+    {
+      "row": 40,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D14)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G14"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (2) /2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E40/2"
+        }
+      }
+    },
+    {
+      "row": 41,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(3) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D15)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G15"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (3) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E41/2"
+        }
+      }
+    },
+    {
+      "row": 42,
+      "cells": {
+        "C1": {
+          "val": "U4",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(4) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B16,\" LQM \",D16)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G16"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (4) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E42/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 43,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(5) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B17,\" LQM \",D17)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G17"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (5) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E43/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 44,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D18)"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+H13"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E44/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 45,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D40"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+H14"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E45/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 46,
+      "cells": {
+        "C1": {
+          "val": "U9",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(1)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=+D39"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+F13/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E46/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 47,
+      "cells": {
+        "C1": {
+          "val": "U10",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(2)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D40"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F14/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E47/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 48,
+      "cells": {
+        "C1": {
+          "val": "U11",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(3)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D41"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F15/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (3) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E48/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 49,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of UUC @50%  of L.C.",
+          "formula": null
+        },
+        "C4": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": "=+B8"
+        },
+        "C5": {
+          "val": "0.5",
+          "formula": "=+E8*50%"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (UUC) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.2886751346",
+          "formula": "=+E49/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 50,
+      "cells": {
+        "C1": {
+          "val": "U7",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unceratinty of Temperature Monitoring System",
+          "formula": null
+        },
+        "C4": {
+          "val": "Thermohygrometer",
+          "formula": "=+$B$19"
+        },
+        "C5": {
+          "val": "0.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E50/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 52,
+      "cells": {
+        "C1": {
+          "val": "UNCERTAINTY BUDGET",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 53,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Source of Uncertainty",
+          "formula": null
+        },
+        "C3": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C4": {
+          "val": "Limits ",
+          "formula": null
+        },
+        "C5": {
+          "val": "Probality Distribution",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Uncertainty    U (Xi)",
+          "formula": null
+        },
+        "C7": {
+          "val": "Sensitivity Coefficient Ci",
+          "formula": null
+        },
+        "C8": {
+          "val": "Uncertainty Contribution Ui (y)",
+          "formula": null
+        },
+        "C9": {
+          "val": "Deg of freedom vi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 54,
+      "cells": {
+        "C3": {
+          "val": "± Xi",
+          "formula": null
+        },
+        "C4": {
+          "val": "± Xi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 55,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U1",
+          "formula": "=+A39"
+        },
+        "C3": {
+          "val": "0.24",
+          "formula": "=+E39"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F39"
+        },
+        "C6": {
+          "val": "0.12",
+          "formula": "=+I39"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.12",
+          "formula": "=+G55*F55"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 56,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U4",
+          "formula": "=+A42"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E42"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F42"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I42"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G56*F56"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 57,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U5",
+          "formula": "=+A43"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E43"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F43"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I43"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G57*F57"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 58,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U2",
+          "formula": "=+A44"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E44"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F44"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I44"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G58*F58"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 59,
+      "cells": {
+        "C1": {
+          "val": "9.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U9",
+          "formula": "=+A46"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E46"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F46"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I46"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+G59*F59"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 60,
+      "cells": {
+        "C1": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U10",
+          "formula": "=+A47"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E47"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F47"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I47"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G60*F60"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 61,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U11",
+          "formula": "=+A48"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E48"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F48"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I48"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G61*F61"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 62,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U3",
+          "formula": "=+A49"
+        },
+        "C3": {
+          "val": "0.5",
+          "formula": "=+E49"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F49"
+        },
+        "C6": {
+          "val": "0.2886751346",
+          "formula": "=+I49"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.2886751346",
+          "formula": "=+G62*F62"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 63,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U7",
+          "formula": "=+A50"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E50"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F50"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I50"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+G63*F63"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 64,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "UA",
+          "formula": null
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.3333333333",
+          "formula": "=+F34"
+        },
+        "C7": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.3333333333",
+          "formula": "=+G64*F64"
+        },
+        "C9": {
+          "val": "9.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 65,
+      "cells": {
+        "C5": {
+          "val": "Combined Uncertainty (Uc):",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.4588148985",
+          "formula": "=SQRT(SUMSQ(H55:H64))"
+        }
+      }
+    },
+    {
+      "row": 66,
+      "cells": {
+        "C2": {
+          "val": "Uc = Ö(U1² + U2² + ------- + UA²)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 67,
+      "cells": {
+        "C2": {
+          "val": "Effective Degree of Freedom :",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 68,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "(Uc)4",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 69,
+      "cells": {
+        "C3": {
+          "val": "[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 71,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "32.30558244",
+          "formula": "=+H65^4/((H64)^4/9)"
+        },
+        "C4": {
+          "val": "Since Veff >30 the value of K@95.45% C.L. = ",
+          "formula": "=IF(C71>30,\"Since Veff >30 the value of K@95.45% C.L. = \",\"The Value of K @95% C.L. =\")"
+        },
+        "C8": {
+          "val": "2",
+          "formula": "=IF(ISNA(VLOOKUP(C71,'student t table'!A:B,2,0)),2,VLOOKUP(C71,'student t table'!A:B,2,0))"
+        }
+      }
+    },
+    {
+      "row": 72,
+      "cells": {
+        "C2": {
+          "val": "Expanded Uncertainty (U) = ",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 73,
+      "cells": {
+        "C1": {
+          "val": "From the Student's distribution table, for the confidence level of 95.45% and for Veff =32.306, the coverage factor k =  2",
+          "formula": "=CONCATENATE(\"From the Student's distribution table, for the confidence level of 95.45% and for Veff =\",ROUND(C71,3),\", the coverage factor k =  \",H71)"
+        }
+      }
+    },
+    {
+      "row": 74,
+      "cells": {
+        "C4": {
+          "val": "Expanded Uncertainty (U) = Uc x k :",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.9176297971",
+          "formula": "=+H71*H65"
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": "=+I3"
+        }
+      }
+    },
+    {
+      "row": 76,
+      "cells": {
+        "C1": {
+          "val": "Measurement Uncertainty for Speed  ( Non Contact) 1000 rpm is 0.92 rpm",
+          "formula": "=CONCATENATE(\"Measurement Uncertainty for \",B2,\" is \",ROUND(H74,2),\" \",I74)"
+        }
+      }
+    }
+  ],
+  "RPM 10000(NC) ": [
+    {
+      "row": 1,
+      "cells": {
+        "C1": {
+          "val": "Calculation of Measurement of Uncertainty as per BAB",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 2,
+      "cells": {
+        "C2": {
+          "val": "Speed  ( Non Contact) 10000 rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 3,
+      "cells": {
+        "C2": {
+          "val": "Laboratory:",
+          "formula": null
+        },
+        "C3": {
+          "val": "Mechanical ",
+          "formula": null
+        },
+        "C6": {
+          "val": "All measurements are in",
+          "formula": null
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 4,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unit Under Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 5,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "UUC Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C5": {
+          "val": "L.C.  ",
+          "formula": null
+        },
+        "C6": {
+          "val": "Material",
+          "formula": null
+        },
+        "C7": {
+          "val": "Coefficient of Thermal Expansion",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 8,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": null
+        },
+        "C4": {
+          "val": "10000.0",
+          "formula": null
+        },
+        "C5": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F8,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 9,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C7": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(F9,'Thermal Coe'!B:C,2,0)))"
+        }
+      }
+    },
+    {
+      "row": 11,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standards / Equipments Used for Calibration:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 12,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Standard /  Master Equipment",
+          "formula": null
+        },
+        "C4": {
+          "val": "Sr. No",
+          "formula": null
+        },
+        "C5": {
+          "val": "Range rpm",
+          "formula": null
+        },
+        "C6": {
+          "val": "L.C.",
+          "formula": null
+        },
+        "C7": {
+          "val": "Measurement Uncertainty stated in Report",
+          "formula": null
+        },
+        "C8": {
+          "val": "Accuracy in rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 13,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Digital Tachometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ET_04",
+          "formula": null
+        },
+        "C5": {
+          "val": "1000.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.5",
+          "formula": null
+        },
+        "C10": {
+          "val": "None",
+          "formula": "=IF(ISNA(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)),\"\",(VLOOKUP(I13,'Thermal Coe'!B:C,2,0)))"
+        },
+        "C11": {
+          "val": "5",
+          "formula": "=D8*0.05/100"
+        }
+      }
+    },
+    {
+      "row": 14,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 15,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 16,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 17,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 18,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 19,
+      "cells": {
+        "C1": {
+          "val": "7.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Thermohygrometer",
+          "formula": null
+        },
+        "C4": {
+          "val": "PCSL_ENV_13",
+          "formula": null
+        },
+        "C5": {
+          "val": "50°C",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.1",
+          "formula": null
+        },
+        "C7": {
+          "val": "0.18",
+          "formula": null
+        },
+        "C8": {
+          "val": "0.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 21,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Environmental Condition Measurement:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 22,
+      "cells": {
+        "C2": {
+          "val": "Beginning",
+          "formula": null
+        },
+        "C3": {
+          "val": "End",
+          "formula": null
+        },
+        "C4": {
+          "val": "Variation",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 23,
+      "cells": {
+        "C2": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C3": {
+          "val": "20.1",
+          "formula": null
+        },
+        "C4": {
+          "val": "0",
+          "formula": "=C23-B23"
+        }
+      }
+    },
+    {
+      "row": 25,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Laboratory specified Temperature:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 26,
+      "cells": {
+        "C2": {
+          "val": "20 ±",
+          "formula": null
+        },
+        "C3": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C4": {
+          "val": "°C",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 28,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type A Contribution:",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 29,
+      "cells": {
+        "C1": {
+          "val": "SN",
+          "formula": null
+        },
+        "C2": {
+          "val": "Reading",
+          "formula": null
+        },
+        "C3": {
+          "val": "X bar",
+          "formula": null
+        },
+        "C4": {
+          "val": "Xi - Xbar",
+          "formula": null
+        },
+        "C5": {
+          "val": "(Xi - Xbar)2",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Deviation (s)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 30,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10002",
+          "formula": "=Report!N28"
+        },
+        "C3": {
+          "val": "10001.33333",
+          "formula": "=+AVERAGE(B30:B32)"
+        },
+        "C4": {
+          "val": "0.6666666667",
+          "formula": "=+B30-$C$30"
+        },
+        "C5": {
+          "val": "0.4444444444",
+          "formula": "=+D30^2"
+        },
+        "C6": {
+          "val": "0.5773502692",
+          "formula": "=STDEV(B30:B32)"
+        }
+      }
+    },
+    {
+      "row": 31,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10001",
+          "formula": "=Report!O28"
+        },
+        "C4": {
+          "val": "-0.3333333333",
+          "formula": "=+B31-$C$30"
+        },
+        "C5": {
+          "val": "0.1111111111",
+          "formula": "=+D31^2"
+        }
+      }
+    },
+    {
+      "row": 32,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "10001",
+          "formula": "=Report!P28"
+        },
+        "C4": {
+          "val": "-0.3333333333",
+          "formula": "=+B32-$C$30"
+        },
+        "C5": {
+          "val": "0.1111111111",
+          "formula": "=+D32^2"
+        }
+      }
+    },
+    {
+      "row": 33,
+      "cells": {
+        "C2": {
+          "val": "Standard Deviation of the Mean = s / sqrt(n) =",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.3333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        }
+      }
+    },
+    {
+      "row": 34,
+      "cells": {
+        "C2": {
+          "val": "Standard (Type A) Uncertainty (UA): ",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.3333333333",
+          "formula": "=+F30/SQRT(COUNT(B30:B32))"
+        },
+        "C7": {
+          "val": "rpm",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 37,
+      "cells": {
+        "C1": {
+          "val": "6.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "Type B Contribution   =",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 38,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Sources of Uncertainty",
+          "formula": null
+        },
+        "C4": {
+          "val": "Standards Used",
+          "formula": null
+        },
+        "C5": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C6": {
+          "val": "Distri- bution",
+          "formula": null
+        },
+        "C7": {
+          "val": "Formula",
+          "formula": null
+        },
+        "C9": {
+          "val": "Uncertainty",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 39,
+      "cells": {
+        "C1": {
+          "val": "U1",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=CONCATENATE(B13,\" LQM \",D13)"
+        },
+        "C5": {
+          "val": "5",
+          "formula": "=+G13"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (1) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "2.5",
+          "formula": "=+E39/2"
+        }
+      }
+    },
+    {
+      "row": 40,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D14)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G14"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (2) /2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E40/2"
+        }
+      }
+    },
+    {
+      "row": 41,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(3) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D15)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G15"
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (3) / 2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E41/2"
+        }
+      }
+    },
+    {
+      "row": 42,
+      "cells": {
+        "C1": {
+          "val": "U4",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(4) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B16,\" LQM \",D16)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G16"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (4) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E42/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 43,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Uncertainty of Standard(5) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": " LQM ",
+          "formula": "=CONCATENATE(B17,\" LQM \",D17)"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+G17"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty (5) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E43/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 44,
+      "cells": {
+        "C1": {
+          "val": "U2",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(1) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=CONCATENATE(B13,\" LQM \",D18)"
+        },
+        "C5": {
+          "val": "0.5",
+          "formula": "=+H13"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.2886751346",
+          "formula": "=+E44/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 45,
+      "cells": {
+        "C1": {
+          "val": "U5",
+          "formula": null
+        },
+        "C2": {
+          "val": "Accuracy of Standard(2) stated in Calibration Report",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D40"
+        },
+        "C5": {
+          "val": "None",
+          "formula": "=+H14"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Accuracy (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E45/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 46,
+      "cells": {
+        "C1": {
+          "val": "U9",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(1)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM PCSL_ET_04",
+          "formula": "=+D39"
+        },
+        "C5": {
+          "val": "0.05",
+          "formula": "=+F13/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (1) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.02886751346",
+          "formula": "=+E46/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 47,
+      "cells": {
+        "C1": {
+          "val": "U10",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(2)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D40"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F14/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (2) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E47/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 48,
+      "cells": {
+        "C1": {
+          "val": "U11",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of Standard(3)",
+          "formula": null
+        },
+        "C4": {
+          "val": "Digital Tachometer LQM ",
+          "formula": "=+D41"
+        },
+        "C5": {
+          "val": "0",
+          "formula": "=+F15/2"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (3) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E48/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 49,
+      "cells": {
+        "C1": {
+          "val": "U3",
+          "formula": null
+        },
+        "C2": {
+          "val": "Resolution of UUC @50%  of L.C.",
+          "formula": null
+        },
+        "C4": {
+          "val": "DIGITAL TACHOMETER",
+          "formula": "=+B8"
+        },
+        "C5": {
+          "val": "0.5",
+          "formula": "=+E8*50%"
+        },
+        "C6": {
+          "val": "Rectag- ular",
+          "formula": null
+        },
+        "C7": {
+          "val": "Resolution (UUC) / Ö¯3",
+          "formula": null
+        },
+        "C9": {
+          "val": "0.2886751346",
+          "formula": "=+E49/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 50,
+      "cells": {
+        "C1": {
+          "val": "U7",
+          "formula": null
+        },
+        "C2": {
+          "val": "Unceratinty of Temperature Monitoring System",
+          "formula": null
+        },
+        "C4": {
+          "val": "Thermohygrometer",
+          "formula": "=+$B$19"
+        },
+        "C5": {
+          "val": "0.0",
+          "formula": null
+        },
+        "C6": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C7": {
+          "val": "(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2",
+          "formula": null
+        },
+        "C9": {
+          "val": "0",
+          "formula": "=+E50/SQRT(3)"
+        }
+      }
+    },
+    {
+      "row": 52,
+      "cells": {
+        "C1": {
+          "val": "UNCERTAINTY BUDGET",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 53,
+      "cells": {
+        "C1": {
+          "val": "S.N.",
+          "formula": null
+        },
+        "C2": {
+          "val": "Source of Uncertainty",
+          "formula": null
+        },
+        "C3": {
+          "val": "Estimate",
+          "formula": null
+        },
+        "C4": {
+          "val": "Limits ",
+          "formula": null
+        },
+        "C5": {
+          "val": "Probality Distribution",
+          "formula": null
+        },
+        "C6": {
+          "val": "Standard Uncertainty    U (Xi)",
+          "formula": null
+        },
+        "C7": {
+          "val": "Uncertainty Contribution Ui (y)",
+          "formula": null
+        },
+        "C9": {
+          "val": "Deg of freedom vi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 54,
+      "cells": {
+        "C3": {
+          "val": "± Xi",
+          "formula": null
+        },
+        "C4": {
+          "val": "± Xi",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 55,
+      "cells": {
+        "C1": {
+          "val": "1.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U1",
+          "formula": "=+A39"
+        },
+        "C3": {
+          "val": "5",
+          "formula": "=+E39"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F39"
+        },
+        "C6": {
+          "val": "2.5",
+          "formula": "=+I39"
+        },
+        "C7": {
+          "val": "2.5",
+          "formula": "=+F55"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 56,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U4",
+          "formula": "=+A42"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E42"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F42"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I42"
+        },
+        "C7": {
+          "val": "0",
+          "formula": "=+F56"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 57,
+      "cells": {
+        "C1": {
+          "val": "5.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U5",
+          "formula": "=+A43"
+        },
+        "C3": {
+          "val": "None",
+          "formula": "=+E43"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F43"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I43"
+        },
+        "C7": {
+          "val": "0",
+          "formula": "=+F57"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 58,
+      "cells": {
+        "C1": {
+          "val": "2.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U2",
+          "formula": "=+A44"
+        },
+        "C3": {
+          "val": "0.5",
+          "formula": "=+E44"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F44"
+        },
+        "C6": {
+          "val": "0.2886751346",
+          "formula": "=+I44"
+        },
+        "C7": {
+          "val": "0.2886751346",
+          "formula": "=+F58"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 59,
+      "cells": {
+        "C1": {
+          "val": "9.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U9",
+          "formula": "=+A46"
+        },
+        "C3": {
+          "val": "0.05",
+          "formula": "=+E46"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F46"
+        },
+        "C6": {
+          "val": "0.02886751346",
+          "formula": "=+I46"
+        },
+        "C8": {
+          "val": "0.02886751346",
+          "formula": "=+F59"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 60,
+      "cells": {
+        "C1": {
+          "val": "10.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U10",
+          "formula": "=+A47"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E47"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F47"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I47"
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+F60"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 61,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U11",
+          "formula": "=+A48"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E48"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F48"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I48"
+        },
+        "C8": {
+          "val": "0",
+          "formula": "=+F61"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 62,
+      "cells": {
+        "C1": {
+          "val": "3.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U3",
+          "formula": "=+A49"
+        },
+        "C3": {
+          "val": "0.5",
+          "formula": "=+E49"
+        },
+        "C5": {
+          "val": "Rectag- ular",
+          "formula": "=+F49"
+        },
+        "C6": {
+          "val": "0.2886751346",
+          "formula": "=+I49"
+        },
+        "C7": {
+          "val": "0.2886751346",
+          "formula": "=+F62"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 63,
+      "cells": {
+        "C1": {
+          "val": "11.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "U7",
+          "formula": "=+A50"
+        },
+        "C3": {
+          "val": "0",
+          "formula": "=+E50"
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": "=+F50"
+        },
+        "C6": {
+          "val": "0",
+          "formula": "=+I50"
+        },
+        "C7": {
+          "val": "0",
+          "formula": "=+F63"
+        },
+        "C9": {
+          "val": "α",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 64,
+      "cells": {
+        "C1": {
+          "val": "4.0",
+          "formula": null
+        },
+        "C2": {
+          "val": "UA",
+          "formula": null
+        },
+        "C5": {
+          "val": "Normal",
+          "formula": null
+        },
+        "C6": {
+          "val": "0.3333333333",
+          "formula": "=+F34"
+        },
+        "C7": {
+          "val": "0.3333333333",
+          "formula": "=+F64"
+        },
+        "C9": {
+          "val": "9.0",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 65,
+      "cells": {
+        "C5": {
+          "val": "Combined Uncertainty (Uc):",
+          "formula": null
+        },
+        "C8": {
+          "val": "2.554951619",
+          "formula": "=SQRT(SUMSQ(G55:G64))"
+        }
+      }
+    },
+    {
+      "row": 66,
+      "cells": {
+        "C2": {
+          "val": "Uc = Ö(U1² + U2² + ------- + UA²)",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 67,
+      "cells": {
+        "C2": {
+          "val": "Effective Degree of Freedom :",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 68,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "(Uc)4",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 69,
+      "cells": {
+        "C3": {
+          "val": "[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 71,
+      "cells": {
+        "C2": {
+          "val": "Veff = ",
+          "formula": null
+        },
+        "C3": {
+          "val": "31064.0625",
+          "formula": "=+H65^4/((G64)^4/9)"
+        },
+        "C4": {
+          "val": "Since Veff >30 the value of K@95.45% C.L. = ",
+          "formula": "=IF(C71>30,\"Since Veff >30 the value of K@95.45% C.L. = \",\"The Value of K @95% C.L. =\")"
+        },
+        "C8": {
+          "val": "2",
+          "formula": "=IF(ISNA(VLOOKUP(C71,'student t table'!A:B,2,0)),2,VLOOKUP(C71,'student t table'!A:B,2,0))"
+        }
+      }
+    },
+    {
+      "row": 72,
+      "cells": {
+        "C2": {
+          "val": "Expanded Uncertainty (U) = ",
+          "formula": null
+        }
+      }
+    },
+    {
+      "row": 73,
+      "cells": {
+        "C1": {
+          "val": "From the Student's distribution table, for the confidence level of 95.45% and for Veff =31064.062, the coverage factor k =  2",
+          "formula": "=CONCATENATE(\"From the Student's distribution table, for the confidence level of 95.45% and for Veff =\",ROUND(C71,3),\", the coverage factor k =  \",H71)"
+        }
+      }
+    },
+    {
+      "row": 74,
+      "cells": {
+        "C4": {
+          "val": "Expanded Uncertainty (U) = Uc x k :",
+          "formula": null
+        },
+        "C8": {
+          "val": "5.109903239",
+          "formula": "=+H71*H65"
+        },
+        "C9": {
+          "val": "rpm",
+          "formula": "=+I3"
+        }
+      }
+    },
+    {
+      "row": 76,
+      "cells": {
+        "C1": {
+          "val": "Measurement Uncertainty for Speed  ( Non Contact) 10000 rpm is 5.11 rpm",
+          "formula": "=CONCATENATE(\"Measurement Uncertainty for \",B2,\" is \",ROUND(H74,2),\" \",I74)"
+        }
+      }
+    }
+  ]
+}

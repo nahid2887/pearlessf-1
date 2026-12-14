@@ -1,0 +1,256 @@
+==============================
+SHEET: Report
+==============================
+I1: Page 1 of 2 | M1: update 2026
+A2: Certificate No | B2: : | C2: PCSL-251120-827-95 | F2: Date of Issue | H2: : | I2: [=C3+2 => 2026-11-24 00:00:00]
+A3: Date of Calibration | B3: : | C3: 2026-11-22 00:00:00 | F3: Recom. Due Date | H3: : | I3: [=C3+365 => 2027-11-22 00:00:00]
+A4: Customer Details  | B4: : | F4: Receipt No. | H4: : | I4: PCSL-251120-827
+A5: Pacific Jeans Ltd. | F5: Date of Receipt | H5: : | I5: [=C3-2 => 2026-11-20 00:00:00]
+A6: Plot # 14-19, Sector # 05 | F6: Challan No | H6: : | I6: PCSL/CH/607
+A7: Export Processing Zone, | F7: Challan Date | H7: : | I7: [=I5-1 => 2026-11-19 00:00:00]
+A8: Chattogram, Bangladesh. | F8: Calibrated at | H8: : | I8: Inhouse
+F9: Cond. On Receipt  | H9: : | I9: Satisfactory
+F10: Location  | H10: : | I10: Inhouse-Lab
+A11: Details of Unit Under Calibration :
+A12: Name     | B12: : | C12: Digimatic Caliper | F12: Make  | H12: : | I12: TOYO
+A13: Range | B13: : | C13: 0 to 100 mm | F13: Model | H13: : | I13: --
+A14: L.C. | B14: : | C14: 0.01 mm | F14: Serial No | H14: : | I14: --
+A15: Accuracy | B15: : | C15: -- | F15: Identification No | H15: : | I15: PJL/QAD/DC-02
+A16: Details of Standard Used:
+A17: Name | B17: Sr. No / Id. No | E17: Valid Upto | G17: Traceable To
+A18: Slip gauge Set | B18: 4317 / PCSL_DM_17 | E18: 2026-10-17 00:00:00 | G18: TransCal Technologies LLP,Bengaluru
+A19: Slip Gauge Accessories | B19: 885 / PCSL_DM_02 | E19: 2026-10-22 00:00:00 | G19: TransCal Technologies LLP,Bengaluru
+A20: Optical Parallel Set | B20: PCSL_DM_11 | E20: 2026-10-17 00:00:00 | G20: TransCal Technologies LLP,Bengaluru
+A21: Work Instruction No | B21: : | C21: DM-01 | F21: Ref.Standard No.: IS:3651-P1 & P2
+A22: Environmental Details | B22: : | C22: Temperature: 20.4°C | F22: Relative Humidity: 50.7 %RH
+A23: Remarks:
+A24: 1) Reported readings are average of 3 readings.
+A25: 2) The reported Expanded Uncertainty is calculated at 95.45 % C.L  with coverage factor k=2
+A26: 3) Certificate Valid date  given based on Customer Request.
+A27: 4) The results relate only to the items calibrated. UUC = Unit Under Calibration.
+A28: 5) The certificate is issued subject to conditions stated overleaf.
+A29: Calibration Results
+A30: All readings are in mm
+A31: Sr.No. | B31: Parameter | I31: Observed Value
+A32: 1.0 | B32:  Zero Error | I32: 0.0
+A33: 2.0 | B33: Parallelism of External Jaw | I33: 0.0
+A34: 3.0 | B34: Parallelism of Internal Jaw | I34: 0.0
+A35: 4.0 | B35: Zero Error of Depth Measurement | I35: 0.0
+A38: Authorized Signatory : Afzal Hussain
+A39: Designation :  QM
+A40: Calibrated By : Md. Tufajjal Miah
+A41: [=IF(A40="","",VLOOKUP(A40,$A$86:$B$92,2,0)) => Designation : Sr. Calibration Engineer]
+I42: Page 2 of 2
+A43: Certificate No | B43: : | C43: [=C2 => PCSL-251120-827-95] | F43: Date of Issue | H43: : | I43: [=I2 => 2026-11-24 00:00:00]
+A44: Date of Calibration | B44: : | C44: [=C3 => 2026-11-22 00:00:00] | F44: [=F3 => Recom. Due Date] | H44: : | I44: [=I3 => 2027-11-22 00:00:00]
+A45: Calibration Results | M45: INPUT HERE
+A46: All readings are in mm | M46: [="min Range"&" - "&C13&" " => min Range - 0 to 100 mm ]
+A47: Standard Readings | B47: U.U.C. Readings | E47: Error  | H47: Remark
+B48: Ext. Jaw | D48: Int. Jaw | E48: Ext. Jaw | F48: Int. Jaw | M48: Ext.Jaw | Q48: Int.Jaw
+A49: [=Std.!C5 => 1.00006] | B49: [=AVERAGE(M49:O49) => 1] | D49: [=AVERAGE(Q49:S49) => 1] | E49: [=B49-A49 => -6e-05] | F49: [=D49-A49 => -6e-05] | H49: Maximum Deviation of readings in External Jaw is | M49: 1.0 | N49: 1.0 | O49: 1.0 | Q49: 1.0 | R49: 1.0 | S49: 1.0
+A50: [=Std.!C70 => 1.99991] | B50: [=AVERAGE(M50:O50) => 2] | D50: [=AVERAGE(Q50:S50) => 2] | E50: [=B50-A50 => 9e-05] | F50: [=D50-A50 => 9e-05] | M50: 2.0 | N50: 2.0 | O50: 2.0 | Q50: 2.0 | R50: 2.0 | S50: 2.0
+A51: [=Std.!C76 => 5.00006] | B51: [=AVERAGE(M51:O51) => 5] | D51: [=AVERAGE(Q51:S51) => 5] | E51: [=B51-A51 => -6e-05] | F51: [=D51-A51 => -6e-05] | M51: 5.0 | N51: 5.0 | O51: 5.0 | Q51: 5.0 | R51: 5.0 | S51: 5.0
+A52: [=Std.!C86 => 10.00011] | B52: [=AVERAGE(M52:O52) => 10] | D52: [=AVERAGE(Q52:S52) => 10] | E52: [=B52-A52 => -0.00011] | F52: [=D52-A52 => -0.00011] | M52: 10.0 | N52: 10.0 | O52: 10.0 | Q52: 10.0 | R52: 10.0 | S52: 10.0
+A53: [=Std.!C96 => 15.00009] | B53: [=AVERAGE(M53:O53) => 15] | D53: [=AVERAGE(Q53:S53) => 15] | E53: [=B53-A53 => -9e-05] | F53: [=D53-A53 => -9e-05] | H53: [=MAX(ABS(E49),ABS(E50),ABS(E51),ABS(E52),ABS(E53),ABS(E54),ABS(E55),ABS(E56),ABS(E57)) => 0.00061] | M53: 15.0 | N53: 15.0 | O53: 15.0 | Q53: 15.0 | R53: 15.0 | S53: 15.0
+A54: [=Std.!C106 => 20.00007] | B54: [=AVERAGE(M54:O54) => 20] | D54: [=AVERAGE(Q54:S54) => 20] | E54: [=B54-A54 => -7e-05] | F54: [=D54-A54 => -7e-05] | M54: 20.0 | N54: 20.0 | O54: 20.0 | Q54: 20.0 | R54: 20.0 | S54: 20.0
+A55: [=A54+A52 => 30.00018] | B55: [=AVERAGE(M55:O55) => 30] | D55: [=AVERAGE(Q55:S55) => 30] | E55: [=B55-A55 => -0.00018] | F55: [=D55-A55 => -0.00018] | H55: and in Internal Jaw is | M55: 30.0 | N55: 30.0 | O55: 30.0 | Q55: 30.0 | R55: 30.0 | S55: 30.0
+A56: 50.0 | B56: [=AVERAGE(M56:O56) => 50] | D56: [=AVERAGE(Q56:S56) => 50] | E56: [=B56-A56 => 0] | F56: [=D56-A56 => 0] | M56: 50.0 | N56: 50.0 | O56: 50.0 | Q56: 50.0 | R56: 50.0 | S56: 50.0
+A57: [=Std.!C124+A52 => 100.00061] | B57: [=AVERAGE(M57:O57) => 100] | D57: [=AVERAGE(Q57:S57) => 100] | E57: [=B57-A57 => -0.00061] | F57: [=D57-A57 => -0.00061] | H57: [=MAX(ABS(F49),ABS(F50),ABS(F51),ABS(F52),ABS(F53),ABS(F54),ABS(F55),ABS(F56),ABS(F57)) => 0.00061] | M57: 100.0 | N57: 100.0 | O57: 100.0 | Q57: 100.0 | R57: 100.0 | S57: 100.0
+C58: Uncertainty of Measurement    =      ± | F58: [=Unc!H60 => 5.915369883] | G58: μm
+O60: 0.00, 31.2, 61.4, 91.6,121.8, 150, 200, 250, 300
+A61: [=A38 => Authorized Signatory : Afzal Hussain]
+A62: [=A39 => Designation :  QM]
+A63: [=A40 => Calibrated By : Md. Tufajjal Miah]
+A64: [=A41 => Designation : Sr. Calibration Engineer]
+A65: [== End of Certificate == => == End of Certificate ==]
+A86: Calibrated By : Salekin Rifat | B86: Designation : Technical Manager
+A87: Calibrated By : Mujammil Hossen | B87: Designation : Assistant Technical Manager
+A88: Calibrated By : Md. Tufajjal Miah | B88: Designation : Sr. Calibration Engineer
+A89: Calibrated By : Tasmina Mohsin | B89: Designation : Sr. Calibration Engineer
+A90: Calibrated By : Md. Abu Sayeed | B90: Designation : Sr. Calibration Engineer
+A91: Calibrated By : Md. Tarek Aziz | B91: Designation : Calibration Engineer
+==============================
+SHEET: Unc
+==============================
+A1: Exp. : | C1: 2026.0 | H1: Date : | K1: [=H59 => 5.915369883] | AA1: Type of material | AB1: Thermal Coefficient
+A2: Calculation of Measurement of Uncertainty as per BAB  | AA2: Carbide | AB2: [=4.7*10^-6 => 4.7e-06]
+AA3: Ceramic | AB3: [=10*10^-6 => 1e-05]
+B4: Laboratory: | C4: Mechanical  | AA4: steel | AB4: [=11.5*10^-6 => 1.15e-05]
+A5: 1.0 | B5: Unit Under Calibration: | AA5: Glass | AB5: 8.5e-06
+A6: S.N. | B6: UUC Equipment | D6: Range mm | E6: L.C. in µm | F6: Material | G6: Coefficient of Thermal Expansion | I6: Cal Procedure
+A9: 1.0 | B9: [=Report!C12 => Digimatic Caliper] | D9: 300.0 | E9: 10.0 | F9: Steel | G9: [=IFERROR(VLOOKUP(F9,$AA$1:$AB$5,2,0)*10^6,"") => 11.5] | I9: WI-DM-01
+A12: 2.0 | B12: Masters
+A13: S.N. | B13: Detail | D13: ID. No. /Traceability Cert Number /Date | E13: Range mm | F13: Valid Till | G13: Measurement Uncertainty stated in Report | H13: Accuracy in µm | I13: Material | J13: Coefficient of Thermal Expansion | K13: ID No. | N13: unc | Q13: acc
+A14: 1.0 | B14: [=IFERROR(VLOOKUP(K14,'[5]Masters'!A:L,5,0),"") => None] | D14: PCSL_DM_17, TSC/25-26/12842-15 | E14: [=IFERROR(VLOOKUP(K14,'[5]Masters'!A:K,2,0),"") => None] | F14: 2026-10-17 00:00:00 | G14: [=0.11+0.12+0.16+0.18 => 0.57] | H14: 0.09 | I14: [=IFERROR(VLOOKUP(K14,'[5]Masters'!A:L,12,0),"") => None] | J14: [=IFERROR(VLOOKUP(I14,$AA$1:$AB$5,2,0)*10^6,"") => None] | K14: 17.0 | M14: 500.0 | N14: [=0.0071*1000 => 7.1] | O14: [=N14^2 => 50.41] | Q14: [=0.0001*1000 => 0.1] | R14: [=Q14^2 => 0.01]
+A15: 2.0 | B15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,5,0),"") => None] | D15: PCSL_DM_17, TSC/25-26/13508-2 | E15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:K,2,0),"") => None] | F15: 2026-10-22 00:00:00 | G15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,8,0),"") => None] | H15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,9,0),"") => None] | I15: [=IFERROR(VLOOKUP(K15,'[5]Masters'!A:L,12,0),"") => None] | J15: [=IFERROR(VLOOKUP(I15,$AA$1:$AB$5,2,0)*10^6,"") => None] | K15: 2.0 | M15: 500.0 | N15: [=0.0071*1000 => 7.1] | O15: [=N15^2 => 50.41] | Q15: [=0.0006*1000 => 0.6] | R15: [=Q15^2 => 0.36]
+A16: 3.0 | B16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:L,5,0),"") => None] | D16: PCSL_ENV_13, TSC/25-26/13236-4 | E16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:K,2,0),"") => None] | F16: 2026-10-24 00:00:00 | G16: 0.18 | H16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:L,9,0),"") => None] | I16: [=IFERROR(VLOOKUP(K16,'[5]Masters'!A:L,12,0),"") => None] | J16: [=IFERROR(VLOOKUP(I16,$AA$1:$AB$5,2,0)*10^6,"") => None] | K16: 41.0
+A17: 4.0 | B17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,5,0),"") => None] | D17: [=IFERROR(CONCATENATE(VLOOKUP(K17,'[5]Masters'!A:L,4,0),",",VLOOKUP(K17,'[5]Masters'!A:L,7,0),",",VLOOKUP(K17,'[5]Masters'!A:L,6,0)),"") => None] | E17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:K,2,0),"") => None] | F17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,6,0),"") => None] | G17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,8,0),"") => None] | H17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,9,0),"") => None] | I17: [=IFERROR(VLOOKUP(K17,'[5]Masters'!A:L,12,0),"") => None] | J17: [=IFERROR(VLOOKUP(I17,$AA$1:$AB$5,2,0)*10^6,"") => None]
+A18: 5.0 | B18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,5,0),"") => None] | D18: [=IFERROR(CONCATENATE(VLOOKUP(K18,'[5]Masters'!A:L,4,0),",",VLOOKUP(K18,'[5]Masters'!A:L,7,0),",",VLOOKUP(K18,'[5]Masters'!A:L,6,0)),"") => None] | E18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:K,2,0),"") => None] | F18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,6,0),"") => None] | G18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,8,0),"") => None] | H18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,9,0),"") => None] | I18: [=IFERROR(VLOOKUP(K18,'[5]Masters'!A:L,12,0),"") => None] | J18: - | K18: 0.0 | M18: [=SUM(M14:M15) => 1000] | O18: [=SUM(O14:O17) => 100.82] | Q18: [=SUM(Q14:Q17) => 0.7] | R18: [=SUM(R14:R17) => 0.37]
+O19: [=SQRT(O18) => 10.04091629] | R19: [=SQRT(R18) => 0.608276253]
+A20: 3.0 | B20: Laboratory specified Temperature: | I20: diff | J20: αdiff
+B21: 20 ± | C21: 1.0 | D21: °C | I21: [=MAX(G9,J14:J17)-MIN(G9,J14:J17) => 0] | J21: [=IF(I21=0,0.2*G9,I21) => 2.3]
+J22: αavg
+A23: 4.0 | B23: Type A Contribution: | J23: [=AVERAGE(J14:J17,G9) => 11.5]
+A24: SN | B24: Readings | C24: X bar | D24: Xi - Xbar | E24: (Xi - Xbar)2 | F24: Standard Deviation (s)
+A25: 1.0 | B25: [=Report!M57 => 100] | C25: [=+AVERAGE(B25:B27) => 100] | D25: [=+B25-$C$25 => 0] | E25: [=+D25^2 => 0] | F25: [=STDEV(B25:B27) => 0]
+A26: 2.0 | B26: [=Report!N57 => 100] | D26: [=+B26-$C$25 => 0] | E26: [=+D26^2 => 0]
+A27: 3.0 | B27: [=Report!O57 => 100] | D27: [=+B27-$C$25 => 0] | E27: [=+D27^2 => 0]
+B28: Standard Deviation of the Mean = s / sqrt(n) = | F28: [=+F25/SQRT(COUNT(B25:B27)) => 0]
+B29: Standard (Type A) Uncertainty (UA):  | F29: [=F28*1000 => 0]
+A31: 5.0 | B31: Type B Contribution   =
+A32: S.N. | B32: Sources of Uncertainty | D32: Standards Used | E32: Estimate | F32: Distribution | G32: Formula | I32: Uncertainty
+A33: U1 | B33: Uncertainty of Masters | D33: As per Above | E33: [=SQRT(SUMSQ(G14:G17)) => 0.5977457654] | F33: Normal | G33: Uncertainty (1) / 2 | I33: [=+E33/2 => 0.2988728827]
+A34: U2 | B34: Accuracy of Masters | D34: As per Above | E34: [=SQRT(SUMSQ(H14:H17)) => 0.09] | F34: Rectangular | G34: Accuracy (2) / Ö¯3 | I34: [=+E34/SQRT(3) => 0.05196152423]
+A35: U3 | B35: Resolution of U.U.C. | D35: [=B9 => Digimatic Caliper] | E35: [=E9/2 => 5] | F35: Rectangular | G35: Resolution (3) / Ö¯3 | I35: [=+E35/SQRT(3) => 2.886751346]
+A36: U4 | B36: Soaking difference between master & UUC ∆t degC*αavg*Lmtr | E36: [=20/100*C21 => 0.2] | F36: Rectangular | G36: [=E36*J23*D9/1000 => 0.69] | I36: [=+G36/SQRT(3) => 0.3983716857]
+A37: U5 | B37: Difference between co-efficient of Thermal Expn of materail ofmaster & UUC (αdiff*lablimit degC*Lmtr) | E37: [=J21 => 2.3] | F37: Rectangular | G37: [=E37*C21*D9/1000 => 0.69] | I37: [=+G37/SQRT(3) => 0.3983716857]
+A38: U6 | B38: Overall Temp. measuring system RSS(error / Unc)of Temp meas device ∂T degC*αdiff*Lmtr | E38: [=SQRT(SUMSQ(G16,H16)) => 0.18] | F38: Rectangular | G38: [=E38*J21*D9/1000 => 0.1242] | I38: [=+G38/SQRT(3) => 0.07170690343]
+A40: UNCERTAINTY BUDGET
+A41: S.N. | B41: Source of Uncertainty | C41: Estimate | D41: Limits  | E41: Probality Distribution | F41: Standard Uncertainty    U (Xi) | G41: Sensitivity Coefficient Ci | H41: Uncertainty Contribution Ui (y) | I41: Deg of freedom vi
+C42: ± Xi | D42: ± Xi
+A43: 1.0 | B43: [=+A33 => U1] | C43: [=+E33 => 0.5977457654] | D43: [=C43/2 => 0.2988728827] | E43: [=+F33 => Normal] | F43: [=+I33 => 0.2988728827] | G43: 1.0 | H43: [=+G43*F43 => 0.2988728827] | I43: ∞
+A44: 2.0 | B44: [=+A34 => U2] | C44: [=+E34 => 0.09] | D44: [=C44/2 => 0.045] | E44: [=+F34 => Rectangular] | F44: [=+I34 => 0.05196152423] | G44: 1.0 | H44: [=+G44*F44 => 0.05196152423] | I44: ∞
+A45: 3.0 | B45: [=+A35 => U3] | C45: [=+E35 => 5] | D45: [=C45/2 => 2.5] | E45: [=+F35 => Rectangular] | F45: [=+I35 => 2.886751346] | G45: 1.0 | H45: [=+G45*F45 => 2.886751346] | I45: ∞
+A46: 4.0 | B46: [=+A36 => U4] | C46: [=+E36 => 0.2] | D46: [=C46/2 => 0.1] | E46: [=+F36 => Rectangular] | F46: [=+I36 => 0.3983716857] | G46: 1.0 | H46: [=+G46*F46 => 0.3983716857] | I46: ∞
+A47: 5.0 | B47: [=+A37 => U5] | C47: [=+E37 => 2.3] | D47: [=C47/2 => 1.15] | E47: [=+F37 => Rectangular] | F47: [=+I37 => 0.3983716857] | G47: 1.0 | H47: [=+G47*F47 => 0.3983716857] | I47: ∞
+A48: 6.0 | B48: [=+A38 => U6] | C48: [=+E38 => 0.18] | D48: [=C48/2 => 0.09] | E48: [=+F38 => Rectangular] | F48: [=+I38 => 0.07170690343] | G48: 1.0 | H48: [=+G48*F48 => 0.07170690343] | I48: ∞
+A49: 7.0 | B49: UA | C49: [=F25 => 0] | D49: [=C49/2 => 0] | E49: Normal | F49: [=+F29 => 0] | G49: 1.0 | H49: [=+G49*F49 => 0] | I49: 4.0
+E50: Combined Uncertainty (Uc): | H50: [=SQRT(SUMSQ(H43:H49)) => 2.957684942]
+B51: Uc = Ö(U1² + U2² + ------- + UA²)
+B52: Effective Degree of Freedom : | I52: CL
+B53: Veff =  | C53: (Uc)4 | I53: 95.45
+C54: [{(U1)4 / ∞} + {(U2)4 / ∞} + {(U3)4 /∞α} + -------- + {(U16)4 / ∞} + {(UA)4 / 4}] | I54: [=1-(I53/100) => 0.0455]
+B56: Veff =  | C56: [=4*(H50^4/H49^4) => #DIV/0!] | D56: For 95.45% conf Level k value | H56: [=IFERROR(TINV(I54,C56),"2") => 2]
+D59: Expanded Uncertainty (U) = Uc x k : | H59: [=H50*H56 => 5.915369883] | I59: µm
+D60: Expanded Uncertainty (U) After rounding | H60: [=H59 => 5.915369883] | I60: µm
+A63: Lab Representative :  | H63: BAB Representative : 
+A64: Mujammil Hossen | C64: Asst. Technical Manager
+A65: Md.Tufajjal  | C65: Sr.Calibration Engineer
+==============================
+SHEET: Std.
+==============================
+B1: 2026.0
+B2: PCSL_DM_17
+A3: SN | B3: Nominal Size | C3: std. value from master certificate | D3: Slip Size  | E3: input Devi. Um | F3: IN MM | H3: Update- 28/3/26 Tufajjal
+A4: 1.0 | B4: 0.5 | C4: [=B4+F4 => 0.50011] | E4: 0.11 | F4: [=E4/1000 => 0.00011]
+A5: 2.0 | B5: 1.0 | C5: [=B5+F5 => 1.00006] | D5: 1.0 | E5: 0.06 | F5: [=E5/1000 => 6e-05]
+A6: 3.0 | B6: 1.0005 | C6: [=B6+F6 => 1.000498] | E6: -0.002 | F6: [=E6/1000 => -2e-06]
+A7: 4.0 | B7: 1.001 | C7: [=B7+F7 => 1.00098] | E7: -0.02 | F7: [=E7/1000 => -2e-05]
+A8: 5.0 | B8: 1.002 | C8: [=B8+F8 => 1.00199] | E8: -0.01 | F8: [=E8/1000 => -1e-05]
+A9: 6.0 | B9: 1.003 | C9: [=B9+F9 => 1.00297] | E9: -0.03 | F9: [=E9/1000 => -3e-05]
+A10: 7.0 | B10: 1.004 | C10: [=B10+F10 => 1.00399] | E10: -0.01 | F10: [=E10/1000 => -1e-05]
+A11: 8.0 | B11: 1.005 | C11: [=B11+F11 => 1.00502] | E11: 0.02 | F11: [=E11/1000 => 2e-05]
+A12: 9.0 | B12: 1.006 | C12: [=B12+F12 => 1.00602] | E12: 0.02 | F12: [=E12/1000 => 2e-05]
+A13: 10.0 | B13: 1.007 | C13: [=B13+F13 => 1.00696] | E13: -0.04 | F13: [=E13/1000 => -4e-05]
+A14: 11.0 | B14: 1.008 | C14: [=B14+F14 => 1.00802] | E14: 0.02 | F14: [=E14/1000 => 2e-05]
+A15: 12.0 | B15: 1.009 | C15: [=B15+F15 => 1.00898] | E15: -0.02 | F15: [=E15/1000 => -2e-05]
+A16: 13.0 | B16: 1.01 | C16: [=B16+F16 => 1.00997] | E16: -0.03 | F16: [=E16/1000 => -3e-05]
+A17: 14.0 | B17: 1.02 | C17: [=B17+F17 => 1.01999] | E17: -0.01 | F17: [=E17/1000 => -1e-05]
+A18: 15.0 | B18: 1.03 | C18: [=B18+F18 => 1.02996] | E18: -0.04 | F18: [=E18/1000 => -4e-05]
+A19: 16.0 | B19: 1.04 | C19: [=B19+F19 => 1.03998] | E19: -0.02 | F19: [=E19/1000 => -2e-05]
+A20: 17.0 | B20: 1.05 | C20: [=B20+F20 => 1.04998] | E20: -0.02 | F20: [=E20/1000 => -2e-05]
+A21: 18.0 | B21: 1.06 | C21: [=B21+F21 => 1.06005] | E21: 0.05 | F21: [=E21/1000 => 5e-05]
+A22: 19.0 | B22: 1.07 | C22: [=B22+F22 => 1.07001] | E22: 0.01 | F22: [=E22/1000 => 1e-05]
+A23: 20.0 | B23: 1.08 | C23: [=B23+F23 => 1.07997] | E23: -0.03 | F23: [=E23/1000 => -3e-05]
+A24: 21.0 | B24: 1.09 | C24: [=B24+F24 => 1.08998] | E24: -0.02 | F24: [=E24/1000 => -2e-05]
+A25: 22.0 | B25: 1.1 | C25: [=B25+F25 => 1.09998] | D25: 1.1 | E25: -0.02 | F25: [=E25/1000 => -2e-05]
+A26: 23.0 | B26: 1.11 | C26: [=B26+F26 => 1.11003] | E26: 0.03 | F26: [=E26/1000 => 3e-05]
+A27: 24.0 | B27: 1.12 | C27: [=B27+F27 => 1.11998] | E27: -0.02 | F27: [=E27/1000 => -2e-05]
+A28: 25.0 | B28: 1.13 | C28: [=B28+F28 => 1.13003] | E28: 0.03 | F28: [=E28/1000 => 3e-05]
+A29: 26.0 | B29: 1.14 | C29: [=B29+F29 => 1.13998] | E29: -0.02 | F29: [=E29/1000 => -2e-05]
+A30: 27.0 | B30: 1.15 | C30: [=B30+F30 => 1.14999] | E30: -0.01 | F30: [=E30/1000 => -1e-05]
+A31: 28.0 | B31: 1.16 | C31: [=B31+F31 => 1.15995] | E31: -0.05 | F31: [=E31/1000 => -5e-05]
+A32: 29.0 | B32: 1.17 | C32: [=B32+F32 => 1.16997] | E32: -0.03 | F32: [=E32/1000 => -3e-05]
+A33: 30.0 | B33: 1.18 | C33: [=B33+F33 => 1.17996] | E33: -0.04 | F33: [=E33/1000 => -4e-05]
+A34: 31.0 | B34: 1.19 | C34: [=B34+F34 => 1.19003] | E34: 0.03 | F34: [=E34/1000 => 3e-05]
+A35: 32.0 | B35: 1.2 | C35: [=B35+F35 => 1.19995] | D35: 1.2 | E35: -0.05 | F35: [=E35/1000 => -5e-05]
+A36: 33.0 | B36: 1.21 | C36: [=B36+F36 => 1.20996] | E36: -0.04 | F36: [=E36/1000 => -4e-05]
+A37: 34.0 | B37: 1.22 | C37: [=B37+F37 => 1.22001] | E37: 0.01 | F37: [=E37/1000 => 1e-05]
+A38: 35.0 | B38: 1.23 | C38: [=B38+F38 => 1.23006] | E38: 0.06 | F38: [=E38/1000 => 6e-05]
+A39: 36.0 | B39: 1.24 | C39: [=B39+F39 => 1.23997] | E39: -0.03 | F39: [=E39/1000 => -3e-05]
+A40: 37.0 | B40: 1.25 | C40: [=B40+F40 => 1.24998] | E40: -0.02 | F40: [=E40/1000 => -2e-05]
+A41: 38.0 | B41: 1.26 | C41: [=B41+F41 => 1.26001] | E41: 0.01 | F41: [=E41/1000 => 1e-05]
+A42: 39.0 | B42: 1.27 | C42: [=B42+F42 => 1.27003] | E42: 0.03 | F42: [=E42/1000 => 3e-05]
+A43: 40.0 | B43: 1.28 | C43: [=B43+F43 => 1.27996] | E43: -0.04 | F43: [=E43/1000 => -4e-05]
+A44: 41.0 | B44: 1.29 | C44: [=B44+F44 => 1.28993] | E44: -0.07 | F44: [=E44/1000 => -7e-05]
+A45: 42.0 | B45: 1.3 | C45: [=B45+F45 => 1.30005] | D45: 1.3 | E45: 0.05 | F45: [=E45/1000 => 5e-05]
+A46: 43.0 | B46: 1.31 | C46: [=B46+F46 => 1.31002] | E46: 0.02 | F46: [=E46/1000 => 2e-05]
+A47: 44.0 | B47: 1.32 | C47: [=B47+F47 => 1.31994] | E47: -0.06 | F47: [=E47/1000 => -6e-05]
+A48: 45.0 | B48: 1.33 | C48: [=B48+F48 => 1.32998] | E48: -0.02 | F48: [=E48/1000 => -2e-05]
+A49: 46.0 | B49: 1.34 | C49: [=B49+F49 => 1.34005] | E49: 0.05 | F49: [=E49/1000 => 5e-05]
+A50: 47.0 | B50: 1.35 | C50: [=B50+F50 => 1.35004] | E50: 0.04 | F50: [=E50/1000 => 4e-05]
+A51: 48.0 | B51: 1.36 | C51: [=B51+F51 => 1.35994] | E51: -0.06 | F51: [=E51/1000 => -6e-05]
+A52: 49.0 | B52: 1.37 | C52: [=B52+F52 => 1.36995] | E52: -0.05 | F52: [=E52/1000 => -5e-05]
+A53: 50.0 | B53: 1.38 | C53: [=B53+F53 => 1.37999] | E53: -0.01 | F53: [=E53/1000 => -1e-05]
+A54: 51.0 | B54: 1.39 | C54: [=B54+F54 => 1.39003] | E54: 0.03 | F54: [=E54/1000 => 3e-05]
+A55: 52.0 | B55: 1.4 | C55: [=B55+F55 => 1.40002] | D55: 1.4 | E55: 0.02 | F55: [=E55/1000 => 2e-05]
+A56: 53.0 | B56: 1.41 | C56: [=B56+F56 => 1.41005] | E56: 0.05 | F56: [=E56/1000 => 5e-05]
+A57: 54.0 | B57: 1.42 | C57: [=B57+F57 => 1.41996] | E57: -0.04 | F57: [=E57/1000 => -4e-05]
+A58: 55.0 | B58: 1.43 | C58: [=B58+F58 => 1.42998] | E58: -0.02 | F58: [=E58/1000 => -2e-05]
+A59: 56.0 | B59: 1.44 | C59: [=B59+F59 => 1.43996] | E59: -0.04 | F59: [=E59/1000 => -4e-05]
+A60: 57.0 | B60: 1.45 | C60: [=B60+F60 => 1.45009] | E60: 0.09 | F60: [=E60/1000 => 9e-05]
+A61: 58.0 | B61: 1.46 | C61: [=B61+F61 => 1.46006] | E61: 0.06 | F61: [=E61/1000 => 6e-05]
+A62: 59.0 | B62: 1.47 | C62: [=B62+F62 => 1.47008] | E62: 0.08 | F62: [=E62/1000 => 8e-05]
+A63: 60.0 | B63: 1.48 | C63: [=B63+F63 => 1.48006] | E63: 0.06 | F63: [=E63/1000 => 6e-05]
+A64: 61.0 | B64: 1.49 | C64: [=B64+F64 => 1.48995] | E64: -0.05 | F64: [=E64/1000 => -5e-05]
+A65: 62.0 | B65: 1.5 | C65: [=B65+F65 => 1.50011] | D65: 1.5 | E65: 0.11 | F65: [=E65/1000 => 0.00011]
+A66: 63.0 | B66: 1.6 | C66: [=B66+F66 => 1.60003] | D66: 1.6 | E66: 0.03 | F66: [=E66/1000 => 3e-05]
+A67: 64.0 | B67: 1.7 | C67: [=B67+F67 => 1.70005] | D67: 1.7 | E67: 0.05 | F67: [=E67/1000 => 5e-05]
+A68: 65.0 | B68: 1.8 | C68: [=B68+F68 => 1.80005] | D68: 1.8 | E68: 0.05 | F68: [=E68/1000 => 5e-05]
+A69: 66.0 | B69: 1.9 | C69: [=B69+F69 => 1.90006] | D69: 1.9 | E69: 0.06 | F69: [=E69/1000 => 6e-05]
+A70: 67.0 | B70: 2.0 | C70: [=B70+F70 => 1.99991] | D70: 2.0 | E70: -0.09 | F70: [=E70/1000 => -9e-05]
+A71: 68.0 | B71: 2.5 | C71: [=B71+F71 => 2.50004] | D71: 2.5 | E71: 0.04 | F71: [=E71/1000 => 4e-05]
+A72: 69.0 | B72: 3.0 | C72: [=B72+F72 => 3.00002] | D72: 3.0 | E72: 0.02 | F72: [=E72/1000 => 2e-05]
+A73: 70.0 | B73: 3.5 | C73: [=B73+F73 => 3.49997] | D73: 3.5 | E73: -0.03 | F73: [=E73/1000 => -3e-05]
+A74: 71.0 | B74: 4.0 | C74: [=B74+F74 => 3.99995] | D74: 4.0 | E74: -0.05 | F74: [=E74/1000 => -5e-05]
+A75: 72.0 | B75: 4.5 | C75: [=B75+F75 => 4.50007] | D75: 4.5 | E75: 0.07 | F75: [=E75/1000 => 7e-05]
+A76: 73.0 | B76: 5.0 | C76: [=B76+F76 => 5.00006] | D76: 5.0 | E76: 0.06 | F76: [=E76/1000 => 6e-05]
+A77: 74.0 | B77: 5.5 | C77: [=B77+F77 => 5.49994] | D77: 5.5 | E77: -0.06 | F77: [=E77/1000 => -6e-05]
+A78: 75.0 | B78: 6.0 | C78: [=B78+F78 => 5.9999] | D78: 6.0 | E78: -0.1 | F78: [=E78/1000 => -0.0001]
+A79: 76.0 | B79: 6.5 | C79: [=B79+F79 => 6.50011] | D79: 6.5 | E79: 0.11 | F79: [=E79/1000 => 0.00011]
+A80: 77.0 | B80: 7.0 | C80: [=B80+F80 => 6.9999] | D80: 7.0 | E80: -0.1 | F80: [=E80/1000 => -0.0001]
+A81: 78.0 | B81: 7.5 | C81: [=B81+F81 => 7.50006] | D81: 7.5 | E81: 0.06 | F81: [=E81/1000 => 6e-05]
+A82: 79.0 | B82: 8.0 | C82: [=B82+F82 => 8.00008] | D82: 8.0 | E82: 0.08 | F82: [=E82/1000 => 8e-05]
+A83: 80.0 | B83: 8.5 | C83: [=B83+F83 => 8.50007] | D83: 8.5 | E83: 0.07 | F83: [=E83/1000 => 7e-05]
+A84: 81.0 | B84: 9.0 | C84: [=B84+F84 => 9.00009] | D84: 9.0 | E84: 0.09 | F84: [=E84/1000 => 9e-05]
+A85: 82.0 | B85: 9.5 | C85: [=B85+F85 => 9.50008] | D85: 9.5 | E85: 0.08 | F85: [=E85/1000 => 8e-05]
+A86: 83.0 | B86: 10.0 | C86: [=B86+F86 => 10.00011] | D86: 10.0 | E86: 0.11 | F86: [=E86/1000 => 0.00011]
+A87: 84.0 | B87: 10.5 | C87: [=B87+F87 => 10.49992] | D87: 10.5 | E87: -0.08 | F87: [=E87/1000 => -8e-05]
+A88: 85.0 | B88: 11.0 | C88: [=B88+F88 => 11.0001] | D88: 11.0 | E88: 0.1 | F88: [=E88/1000 => 0.0001]
+A89: 86.0 | B89: 11.5 | C89: [=B89+F89 => 11.50008] | D89: 11.5 | E89: 0.08 | F89: [=E89/1000 => 8e-05]
+A90: 87.0 | B90: 12.0 | C90: [=B90+F90 => 12.00014] | D90: 12.0 | E90: 0.14 | F90: [=E90/1000 => 0.00014]
+A91: 88.0 | B91: 12.5 | C91: [=B91+F91 => 12.50008] | D91: 12.5 | E91: 0.08 | F91: [=E91/1000 => 8e-05]
+A92: 89.0 | B92: 13.0 | C92: [=B92+F92 => 13.00008] | D92: 13.0 | E92: 0.08 | F92: [=E92/1000 => 8e-05]
+A93: 90.0 | B93: 13.5 | C93: [=B93+F93 => 13.50006] | D93: 13.5 | E93: 0.06 | F93: [=E93/1000 => 6e-05]
+A94: 91.0 | B94: 14.0 | C94: [=B94+F94 => 14.00008] | D94: 14.0 | E94: 0.08 | F94: [=E94/1000 => 8e-05]
+A95: 92.0 | B95: 14.5 | C95: [=B95+F95 => 14.50011] | D95: 14.5 | E95: 0.11 | F95: [=E95/1000 => 0.00011]
+A96: 93.0 | B96: 15.0 | C96: [=B96+F96 => 15.00009] | D96: 15.0 | E96: 0.09 | F96: [=E96/1000 => 9e-05]
+A97: 94.0 | B97: 15.5 | C97: [=B97+F97 => 15.50008] | D97: 15.5 | E97: 0.08 | F97: [=E97/1000 => 8e-05]
+A98: 95.0 | B98: 16.0 | C98: [=B98+F98 => 16.00006] | D98: 16.0 | E98: 0.06 | F98: [=E98/1000 => 6e-05]
+A99: 96.0 | B99: 16.5 | C99: [=B99+F99 => 16.50012] | D99: 16.5 | E99: 0.12 | F99: [=E99/1000 => 0.00012]
+A100: 97.0 | B100: 17.0 | C100: [=B100+F100 => 17.00008] | D100: 17.0 | E100: 0.08 | F100: [=E100/1000 => 8e-05]
+A101: 98.0 | B101: 17.5 | C101: [=B101+F101 => 17.50011] | D101: 17.5 | E101: 0.11 | F101: [=E101/1000 => 0.00011]
+A102: 99.0 | B102: 18.0 | C102: [=B102+F102 => 18.00013] | D102: 18.0 | E102: 0.13 | F102: [=E102/1000 => 0.00013]
+A103: 100.0 | B103: 18.5 | C103: [=B103+F103 => 18.50008] | D103: 18.5 | E103: 0.08 | F103: [=E103/1000 => 8e-05]
+A104: 101.0 | B104: 19.0 | C104: [=B104+F104 => 19.00006] | D104: 19.0 | E104: 0.06 | F104: [=E104/1000 => 6e-05]
+A105: 102.0 | B105: 19.5 | C105: [=B105+F105 => 19.50012] | D105: 19.5 | E105: 0.12 | F105: [=E105/1000 => 0.00012]
+A106: 103.0 | B106: 20.0 | C106: [=B106+F106 => 20.00007] | D106: 20.0 | E106: 0.07 | F106: [=E106/1000 => 7e-05]
+A107: 104.0 | B107: 20.5 | C107: [=B107+F107 => 20.50011] | D107: 20.5 | E107: 0.11 | F107: [=E107/1000 => 0.00011]
+A108: 105.0 | B108: 21.0 | C108: [=B108+F108 => 21.00013] | D108: 21.0 | E108: 0.13 | F108: [=E108/1000 => 0.00013]
+A109: 106.0 | B109: 21.5 | C109: [=B109+F109 => 21.50014] | D109: 21.5 | E109: 0.14 | F109: [=E109/1000 => 0.00014]
+A110: 107.0 | B110: 22.0 | C110: [=B110+F110 => 22.00009] | D110: 22.0 | E110: 0.09 | F110: [=E110/1000 => 9e-05]
+A111: 108.0 | B111: 22.5 | C111: [=B111+F111 => 22.50011] | D111: 22.5 | E111: 0.11 | F111: [=E111/1000 => 0.00011]
+A112: 109.0 | B112: 23.0 | C112: [=B112+F112 => 23.00016] | D112: 23.0 | E112: 0.16 | F112: [=E112/1000 => 0.00016]
+A113: 110.0 | B113: 23.5 | C113: [=B113+F113 => 23.50012] | D113: 23.5 | E113: 0.12 | F113: [=E113/1000 => 0.00012]
+A114: 111.0 | B114: 24.0 | C114: [=B114+F114 => 24.00017] | D114: 24.0 | E114: 0.17 | F114: [=E114/1000 => 0.00017]
+A115: 112.0 | B115: 24.5 | C115: [=B115+F115 => 24.50011] | D115: 24.5 | E115: 0.11 | F115: [=E115/1000 => 0.00011]
+A116: 113.0 | B116: 25.0 | C116: [=B116+F116 => 25.0002] | D116: 25.0 | E116: 0.2 | F116: [=E116/1000 => 0.0002]
+A117: 114.0 | B117: 30.0 | C117: [=B117+F117 => 30.00023] | D117: 30.0 | E117: 0.23 | F117: [=E117/1000 => 0.00023]
+A118: 115.0 | B118: 40.0 | C118: [=B118+F118 => 40.00018] | D118: 40.0 | E118: 0.18 | F118: [=E118/1000 => 0.00018]
+A119: 116.0 | B119: 50.0 | C119: [=B119+F119 => 50.00029] | D119: 50.0 | E119: 0.29 | F119: [=E119/1000 => 0.00029]
+A120: 117.0 | B120: 60.0 | C120: [=B120+F120 => 60.00036] | D120: 60.0 | E120: 0.36 | F120: [=E120/1000 => 0.00036]
+A121: 118.0 | B121: 70.0 | C121: [=B121+F121 => 70.00041] | D121: 70.0 | E121: 0.41 | F121: [=E121/1000 => 0.00041]
+A122: 119.0 | B122: 75.0 | C122: [=B122+F122 => 75.00034] | D122: 75.0 | E122: 0.34 | F122: [=E122/1000 => 0.00034]
+A123: 120.0 | B123: 80.0 | C123: [=B123+F123 => 80.00047] | D123: 80.0 | E123: 0.47 | F123: [=E123/1000 => 0.00047]
+A124: 121.0 | B124: 90.0 | C124: [=B124+F124 => 90.0005] | D124: 90.0 | E124: 0.5 | F124: [=E124/1000 => 0.0005]
+A125: 122.0 | B125: 100.0 | C125: [=B125+F125 => 100.00063] | D125: 100.0 | E125: 0.63 | F125: [=E125/1000 => 0.00063]

@@ -1,0 +1,247 @@
+================ SHEET: RPM 10(NC) ================
+R25: C1=4.0 | C2=Laboratory specified Temperature:
+R26: C2=20 ± | C3=1.0 | C4=°C
+R28: C1=5.0 | C2=Type A Contribution:
+R29: C1=SN | C2=Reading | C3=X bar | C4=Xi - Xbar | C5=(Xi - Xbar)2 | C6=Standard Deviation (s)
+R30: C1=1.0 | C2=10.0 | C3=10.02 (f==+AVERAGE(B30:B34)) | C4=-0.02 (f==+B30-$C$30) | C5=0.0004 (f==+D30^2) | C6=0.04472135955 (f==STDEV(B30:B39))
+R31: C1=2.0 | C2=10.0 | C4=-0.02 (f==+B31-$C$30) | C5=0.0004 (f==+D31^2)
+R32: C1=3.0 | C2=10.1 | C4=0.08 (f==+B32-$C$30) | C5=0.0064 (f==+D32^2)
+R33: C1=4.0 | C2=10.0 | C4=-0.02 (f==+B33-$C$30) | C5=0.0004 (f==+D33^2)
+R34: C1=5.0 | C2=10.0 | C4=-0.02 (f==+B34-$C$30) | C5=0.0004 (f==+D34^2)
+R35: C1=6.0 | C4=-10.02 (f==+B35-$C$30) | C5=100.4004 (f==+D35^2)
+R36: C1=7.0 | C4=-10.02 (f==+B36-$C$30) | C5=100.4004 (f==+D36^2)
+R37: C1=8.0 | C4=-10.02 (f==+B37-$C$30) | C5=100.4004 (f==+D37^2)
+R38: C1=9.0 | C4=-10.02 (f==+B38-$C$30) | C5=100.4004 (f==+D38^2)
+R39: C1=10.0 | C4=-10.02 (f==+B39-$C$30) | C5=100.4004 (f==+D39^2)
+R40: C6=0.02 (f==+F30/SQRT(COUNT(B30:B34)))
+R41: C2=Standard (Type A) Uncertainty (UA):  | C6=0.02 (f==+F30/SQRT(COUNT(B30:B34))) | C7=rpm
+R44: C1=6.0 | C2=Type B Contribution   =
+R45: C1=S.N. | C2=Sources of Uncertainty | C4=Standards Used | C5=Estimate | C6=Distri- bution | C7=Formula | C9=Uncertainty
+R46: C1=U1 | C2=Uncertainty of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM PCSL_ET_04 (f==CONCATENATE(B13," LQM ",D13)) | C5=0.52 (f==+G13) | C6=Normal | C7=Uncertainty (1) / 2 | C9=0.26 (f==+E46/2)
+R47: C1=U2 | C2=Uncertainty of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D14)) | C5=None (f==+G14) | C6=Normal | C7=Uncertainty (2) /2 | C9=0 (f==+E47/2)
+R48: C1=U3 | C2=Uncertainty of Standard(3) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D15)) | C5=None (f==+G15) | C6=Normal | C7=Uncertainty (3) / 2 | C9=0 (f==+E48/2)
+R49: C1=U4 | C2=Uncertainty of Standard(4) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B16," LQM ",D16)) | C5=None (f==+G16) | C6=Rectag- ular | C7=Uncertainty (4) / Ö¯3 | C9=0 (f==+E49/SQRT(3))
+R50: C1=U5 | C2=Uncertainty of Standard(5) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B17," LQM ",D17)) | C5=None (f==+G17) | C6=Rectag- ular | C7=Uncertainty (5) / Ö¯3 | C9=0 (f==+E50/SQRT(3))
+R51: C1=U2 | C2=Accuracy of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D18)) | C5=0.05 (f==+H13) | C6=Rectag- ular | C7=Accuracy (1) / Ö¯3 | C9=0.02886751346 (f==+E51/SQRT(3))
+R52: C1=U5 | C2=Accuracy of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==+D47) | C5=None (f==+H14) | C6=Rectag- ular | C7=Accuracy (2) / Ö¯3 | C9=0 (f==+E52/SQRT(3))
+R53: C1=U9 | C2=Resolution of Standard(1) | C4=Digital Tachometer LQM PCSL_ET_04 (f==+D46) | C5=0.05 (f==+F13/2) | C6=Rectag- ular | C7=Resolution (1) / Ö¯3 | C9=0.02886751346 (f==+E53/SQRT(3))
+R54: C1=U10 | C2=Resolution of Standard(2) | C4=Digital Tachometer LQM  (f==+D47) | C5=0 (f==+F14/2) | C6=Rectag- ular | C7=Resolution (2) / Ö¯3 | C9=0 (f==+E54/SQRT(3))
+R55: C1=U11 | C2=Resolution of Standard(3) | C4=Digital Tachometer LQM  (f==+D48) | C5=0 (f==+F15/2) | C6=Rectag- ular | C7=Resolution (3) / Ö¯3 | C9=0 (f==+E55/SQRT(3))
+R56: C1=U3 | C2=Resolution of UUC @50%  of L.C. | C4=DIGITAL TACHOMETER (f==+B8) | C5=0.05 (f==+E8*50%) | C6=Rectag- ular | C7=Resolution (UUC) / Ö¯3 | C9=0.02886751346 (f==+E56/SQRT(3))
+R57: C1=U7 | C2=Unceratinty of Temperature Monitoring System | C4=Thermohygrometer (f==+$B$19) | C5=0.0 | C6=Normal | C7=(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2 | C9=0 (f==+E57/SQRT(3))
+R59: C1=UNCERTAINTY BUDGET
+R60: C1=S.N. | C2=Source of Uncertainty | C3=Estimate | C4=Limits  | C5=Probality Distribution | C6=Standard Uncertainty    U (Xi) | C7=Sensitivity Coefficient Ci | C8=Uncertainty Contribution Ui (y) | C9=Deg of freedom vi
+R61: C3=± Xi | C4=± Xi
+R62: C1=1.0 | C2=U1 (f==+A46) | C3=0.52 (f==+E46) | C5=Normal (f==+F46) | C6=0.26 (f==+I46) | C7=1.0 | C8=0.26 (f==+G62*F62) | C9=α
+R63: C1=4.0 | C2=U4 (f==+A49) | C3=None (f==+E49) | C5=Rectag- ular (f==+F49) | C6=0 (f==+I49) | C7=1.0 | C8=0 (f==+G63*F63) | C9=α
+R64: C1=5.0 | C2=U5 (f==+A50) | C3=None (f==+E50) | C5=Rectag- ular (f==+F50) | C6=0 (f==+I50) | C7=1.0 | C8=0 (f==+G64*F64) | C9=α
+R65: C1=2.0 | C2=U2 (f==+A51) | C3=0.05 (f==+E51) | C5=Rectag- ular (f==+F51) | C6=0.02886751346 (f==+I51) | C7=1.0 | C8=0.02886751346 (f==+G65*F65) | C9=α
+R66: C1=9.0 | C2=U9 (f==+A53) | C3=0.05 (f==+E53) | C5=Rectag- ular (f==+F53) | C6=0.02886751346 (f==+I53) | C7=1.0 | C8=0.02886751346 (f==+G66*F66) | C9=α
+R67: C1=10.0 | C2=U10 (f==+A54) | C3=0 (f==+E54) | C5=Rectag- ular (f==+F54) | C6=0 (f==+I54) | C7=1.0 | C8=0 (f==+G67*F67) | C9=α
+R68: C1=11.0 | C2=U11 (f==+A55) | C3=0 (f==+E55) | C5=Rectag- ular (f==+F55) | C6=0 (f==+I55) | C7=1.0 | C8=0 (f==+G68*F68) | C9=α
+R69: C1=3.0 | C2=U3 (f==+A56) | C3=0.05 (f==+E56) | C5=Rectag- ular (f==+F56) | C6=0.02886751346 (f==+I56) | C7=1.0 | C8=0.02886751346 (f==+G69*F69) | C9=α
+R70: C1=11.0 | C2=U7 (f==+A57) | C3=0 (f==+E57) | C5=Normal (f==+F57) | C6=0 (f==+I57) | C7=1.0 | C8=0 (f==+G70*F70) | C9=α
+R71: C1=4.0 | C2=UA | C5=Normal | C6=0.02 (f==+F41) | C7=1.0 | C8=0.02 (f==+G71*F71) | C9=9.0
+R72: C5=Combined Uncertainty (Uc): | C8=0.2655183609 (f==SQRT(SUMSQ(H62:H71)))
+R73: C2=Uc = Ö(U1² + U2² + ------- + UA²)
+R74: C2=Effective Degree of Freedom :
+R75: C2=Veff =  | C3=(Uc)4
+R76: C3=[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]
+R78: C2=Veff =  | C3=279576.5625 (f==+H72^4/((H71)^4/9)) | C4=Since Veff >30 the value of K@95.45% C.L. =  (f==IF(C78>30,"Since Veff >30 the value of K@95.45% C.L. = ","The Value of K @95% C.L. =")) | C8=2 (f==IF(ISNA(VLOOKUP(C78,'student t table'!A:B,2,0)),2,VLOOKUP(C78,'student t table'!A:B,2,0)))
+R79: C2=Expanded Uncertainty (U) = 
+R80: C1=From the Student's distribution table, for the confidence level of 95.45% and for Veff =279576.563, the coverage factor k =  2 (f==CONCATENATE("From the Student's distribution table, for the confidence level of 95.45% and for Veff =",ROUND(C78,3),", the coverage factor k =  ",H78))
+R81: C4=Expanded Uncertainty (U) = Uc x k : | C8=0.5310367219 (f==+H78*H72) | C9=rpm (f==+I3)
+R83: C1=Measurement Uncertainty for Speed  ( Non Contact) 10 rpm is 0.53 rpm (f==CONCATENATE("Measurement Uncertainty for ",B2," is ",ROUND(H81,2)," ",I81))
+================ SHEET: RPM 100(NC) ================
+R25: C1=4.0 | C2=Laboratory specified Temperature:
+R26: C2=20 ± | C3=1.0 | C4=°C
+R28: C1=5.0 | C2=Type A Contribution:
+R29: C1=SN | C2=Reading | C3=X bar | C4=Xi - Xbar | C5=(Xi - Xbar)2 | C6=Standard Deviation (s)
+R30: C1=1.0 | C2=100.1 (f==Report!N24) | C3=100.0333333 (f==+AVERAGE(B30:B32)) | C4=0.06666666667 (f==+B30-$C$30) | C5=0.004444444444 (f==+D30^2) | C6=0.05773502692 (f==STDEV(B30:B37))
+R31: C1=2.0 | C2=100 (f==Report!O24) | C4=-0.03333333333 (f==+B31-$C$30) | C5=0.001111111111 (f==+D31^2)
+R32: C1=3.0 | C2=100 (f==Report!P24) | C4=-0.03333333333 (f==+B32-$C$30) | C5=0.001111111111 (f==+D32^2)
+R33: C1=6.0 | C4=-100.0333333 (f==+B33-$C$30) | C5=10006.66778 (f==+D33^2)
+R34: C1=7.0 | C4=-100.0333333 (f==+B34-$C$30) | C5=10006.66778 (f==+D34^2)
+R35: C1=8.0 | C4=-100.0333333 (f==+B35-$C$30) | C5=10006.66778 (f==+D35^2)
+R36: C1=9.0 | C4=-100.0333333 (f==+B36-$C$30) | C5=10006.66778 (f==+D36^2)
+R37: C1=10.0 | C4=-100.0333333 (f==+B37-$C$30) | C5=10006.66778 (f==+D37^2)
+R38: C2=Standard Deviation of the Mean = s / sqrt(n) = | C6=0.03333333333 (f==+F30/SQRT(COUNT(B30:B32)))
+R39: C2=Standard (Type A) Uncertainty (UA):  | C6=0.03333333333 (f==+F30/SQRT(COUNT(B30:B32))) | C7=rpm
+R42: C1=6.0 | C2=Type B Contribution   =
+R43: C1=S.N. | C2=Sources of Uncertainty | C4=Standards Used | C5=Estimate | C6=Distri- bution | C7=Formula | C9=Uncertainty
+R44: C1=U1 | C2=Uncertainty of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM PCSL_ET_04 (f==CONCATENATE(B13," LQM ",D13)) | C5=0.38 (f==+G13) | C6=Normal | C7=Uncertainty (1) / 2 | C9=0.19 (f==+E44/2)
+R45: C1=U2 | C2=Uncertainty of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D14)) | C5=None (f==+G14) | C6=Normal | C7=Uncertainty (2) /2 | C9=0 (f==+E45/2)
+R46: C1=U3 | C2=Uncertainty of Standard(3) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D15)) | C5=None (f==+G15) | C6=Normal | C7=Uncertainty (3) / 2 | C9=0 (f==+E46/2)
+R47: C1=U4 | C2=Uncertainty of Standard(4) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B16," LQM ",D16)) | C5=None (f==+G16) | C6=Rectag- ular | C7=Uncertainty (4) / Ö¯3 | C9=0 (f==+E47/SQRT(3))
+R48: C1=U5 | C2=Uncertainty of Standard(5) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B17," LQM ",D17)) | C5=None (f==+G17) | C6=Rectag- ular | C7=Uncertainty (5) / Ö¯3 | C9=0 (f==+E48/SQRT(3))
+R49: C1=U2 | C2=Accuracy of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D18)) | C5=0.05 (f==+H13) | C6=Rectag- ular | C7=Accuracy (1) / Ö¯3 | C9=0.02886751346 (f==+E49/SQRT(3))
+R50: C1=U5 | C2=Accuracy of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==+D45) | C5=None (f==+H14) | C6=Rectag- ular | C7=Accuracy (2) / Ö¯3 | C9=0 (f==+E50/SQRT(3))
+R51: C1=U9 | C2=Resolution of Standard(1) | C4=Digital Tachometer LQM PCSL_ET_04 (f==+D44) | C5=0.05 (f==+F13/2) | C6=Rectag- ular | C7=Resolution (1) / Ö¯3 | C9=0.02886751346 (f==+E51/SQRT(3))
+R52: C1=U10 | C2=Resolution of Standard(2) | C4=Digital Tachometer LQM  (f==+D45) | C5=0 (f==+F14/2) | C6=Rectag- ular | C7=Resolution (2) / Ö¯3 | C9=0 (f==+E52/SQRT(3))
+R53: C1=U11 | C2=Resolution of Standard(3) | C4=Digital Tachometer LQM  (f==+D46) | C5=0 (f==+F15/2) | C6=Rectag- ular | C7=Resolution (3) / Ö¯3 | C9=0 (f==+E53/SQRT(3))
+R54: C1=U3 | C2=Resolution of UUC @50%  of L.C. | C4=DIGITAL TACHOMETER (f==+B8) | C5=0.05 (f==+E8*50%) | C6=Rectag- ular | C7=Resolution (UUC) / Ö¯3 | C9=0.02886751346 (f==+E54/SQRT(3))
+R55: C1=U7 | C2=Unceratinty of Temperature Monitoring System | C4=Thermohygrometer (f==+$B$19) | C5=0.0 | C6=Normal | C7=(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2 | C9=0 (f==+E55/SQRT(3))
+R57: C1=UNCERTAINTY BUDGET
+R58: C1=S.N. | C2=Source of Uncertainty | C3=Estimate | C4=Limits  | C5=Probality Distribution | C6=Standard Uncertainty    U (Xi) | C7=Sensitivity Coefficient Ci | C8=Uncertainty Contribution Ui (y) | C9=Deg of freedom vi
+R59: C3=± Xi | C4=± Xi
+R60: C1=1.0 | C2=U1 (f==+A44) | C3=0.38 (f==+E44) | C5=Normal (f==+F44) | C6=0.19 (f==+I44) | C7=1.0 | C8=0.19 (f==+G60*F60) | C9=α
+R61: C1=4.0 | C2=U4 (f==+A47) | C3=None (f==+E47) | C5=Rectag- ular (f==+F47) | C6=0 (f==+I47) | C7=1.0 | C8=0 (f==+G61*F61) | C9=α
+R62: C1=5.0 | C2=U5 (f==+A48) | C3=None (f==+E48) | C5=Rectag- ular (f==+F48) | C6=0 (f==+I48) | C7=1.0 | C8=0 (f==+G62*F62) | C9=α
+R63: C1=2.0 | C2=U2 (f==+A49) | C3=0.05 (f==+E49) | C5=Rectag- ular (f==+F49) | C6=0.02886751346 (f==+I49) | C7=1.0 | C8=0.02886751346 (f==+G63*F63) | C9=α
+R64: C1=9.0 | C2=U9 (f==+A51) | C3=0.05 (f==+E51) | C5=Rectag- ular (f==+F51) | C6=0.02886751346 (f==+I51) | C7=1.0 | C8=0.02886751346 (f==+G64*F64) | C9=α
+R65: C1=10.0 | C2=U10 (f==+A52) | C3=0 (f==+E52) | C5=Rectag- ular (f==+F52) | C6=0 (f==+I52) | C7=1.0 | C8=0 (f==+G65*F65) | C9=α
+R66: C1=11.0 | C2=U11 (f==+A53) | C3=0 (f==+E53) | C5=Rectag- ular (f==+F53) | C6=0 (f==+I53) | C7=1.0 | C8=0 (f==+G66*F66) | C9=α
+R67: C1=3.0 | C2=U3 (f==+A54) | C3=0.05 (f==+E54) | C5=Rectag- ular (f==+F54) | C6=0.02886751346 (f==+I54) | C7=1.0 | C8=0.02886751346 (f==+G67*F67) | C9=α
+R68: C1=11.0 | C2=U7 (f==+A55) | C3=0 (f==+E55) | C5=Normal (f==+F55) | C6=0 (f==+I55) | C7=1.0 | C8=0 (f==+G68*F68) | C9=α
+R69: C1=4.0 | C2=UA | C5=Normal | C6=0.03333333333 (f==+F39) | C7=1.0 | C8=0.03333333333 (f==+G69*F69) | C9=9.0
+R70: C5=Combined Uncertainty (Uc): | C8=0.199276469 (f==SQRT(SUMSQ(H60:H69)))
+R71: C2=Uc = Ö(U1² + U2² + ------- + UA²)
+R72: C2=Effective Degree of Freedom :
+R73: C2=Veff =  | C3=(Uc)4
+R74: C3=[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]
+R76: C2=Veff =  | C3=11496.1284 (f==+H70^4/((H69)^4/9)) | C4=Since Veff >30 the value of K@95.45% C.L. =  (f==IF(C76>30,"Since Veff >30 the value of K@95.45% C.L. = ","The Value of K @95% C.L. =")) | C8=2 (f==IF(ISNA(VLOOKUP(C76,'student t table'!A:B,2,0)),2,VLOOKUP(C76,'student t table'!A:B,2,0)))
+R77: C2=Expanded Uncertainty (U) = 
+R78: C1=From the Student's distribution table, for the confidence level of 95.45% and for Veff =11496.128, the coverage factor k =  2 (f==CONCATENATE("From the Student's distribution table, for the confidence level of 95.45% and for Veff =",ROUND(C76,3),", the coverage factor k =  ",H76))
+R79: C4=Expanded Uncertainty (U) = Uc x k : | C8=0.3985529381 (f==+H76*H70) | C9=rpm (f==+I3)
+R81: C1=Measurement Uncertainty for Speed  ( Non Contact) 100 rpm is 0.4 rpm (f==CONCATENATE("Measurement Uncertainty for ",B2," is ",ROUND(H79,2)," ",I79))
+================ SHEET: 500rpm ================
+R25: C1=4.0 | C2=Laboratory specified Temperature:
+R26: C2=20 ± | C3=1.0 | C4=°C
+R28: C1=5.0 | C2=Type A Contribution:
+R29: C1=SN | C2=Reading | C3=X bar | C4=Xi - Xbar | C5=(Xi - Xbar)2 | C6=Standard Deviation (s)
+R30: C1=1.0 | C2=500.1 (f==Report!N25) | C3=500.0333333 (f==+AVERAGE(B30:B32)) | C4=0.06666666667 (f==+B30-$C$30) | C5=0.004444444444 (f==+D30^2) | C6=0.05773502692 (f==STDEV(B30:B32))
+R31: C1=2.0 | C2=500 (f==Report!O25) | C4=-0.03333333333 (f==+B31-$C$30) | C5=0.001111111111 (f==+D31^2)
+R32: C1=3.0 | C2=500 (f==Report!P25) | C4=-0.03333333333 (f==+B32-$C$30) | C5=0.001111111111 (f==+D32^2)
+R33: C2=Standard Deviation of the Mean = s / sqrt(n) = | C6=0.03333333333 (f==+F30/SQRT(COUNT(B30:B32)))
+R34: C2=Standard (Type A) Uncertainty (UA):  | C6=0.03333333333 (f==+F30/SQRT(COUNT(B30:B32))) | C7=rpm
+R37: C1=6.0 | C2=Type B Contribution   =
+R38: C1=S.N. | C2=Sources of Uncertainty | C4=Standards Used | C5=Estimate | C6=Distri- bution | C7=Formula | C9=Uncertainty
+R39: C1=U1 | C2=Uncertainty of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM PCSL_ET_04 (f==CONCATENATE(B13," LQM ",D13)) | C5=1.2 (f==+G13) | C6=Normal | C7=Uncertainty (1) / 2 | C9=0.6 (f==+E39/2)
+R40: C1=U2 | C2=Uncertainty of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D14)) | C5=None (f==+G14) | C6=Normal | C7=Uncertainty (2) /2 | C9=0 (f==+E40/2)
+R41: C1=U3 | C2=Uncertainty of Standard(3) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D15)) | C5=None (f==+G15) | C6=Normal | C7=Uncertainty (3) / 2 | C9=0 (f==+E41/2)
+R42: C1=U4 | C2=Uncertainty of Standard(4) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B16," LQM ",D16)) | C5=None (f==+G16) | C6=Rectag- ular | C7=Uncertainty (4) / Ö¯3 | C9=0 (f==+E42/SQRT(3))
+R43: C1=U5 | C2=Uncertainty of Standard(5) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B17," LQM ",D17)) | C5=None (f==+G17) | C6=Rectag- ular | C7=Uncertainty (5) / Ö¯3 | C9=0 (f==+E43/SQRT(3))
+R44: C1=U2 | C2=Accuracy of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D18)) | C5=0.05 (f==+H13) | C6=Rectag- ular | C7=Accuracy (1) / Ö¯3 | C9=0.02886751346 (f==+E44/SQRT(3))
+R45: C1=U5 | C2=Accuracy of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==+D40) | C5=None (f==+H14) | C6=Rectag- ular | C7=Accuracy (2) / Ö¯3 | C9=0 (f==+E45/SQRT(3))
+R46: C1=U9 | C2=Resolution of Standard(1) | C4=Digital Tachometer LQM PCSL_ET_04 (f==+D39) | C5=0.05 (f==+F13/2) | C6=Rectag- ular | C7=Resolution (1) / Ö¯3 | C9=0.02886751346 (f==+E46/SQRT(3))
+R47: C1=U10 | C2=Resolution of Standard(2) | C4=Digital Tachometer LQM  (f==+D40) | C5=0 (f==+F14/2) | C6=Rectag- ular | C7=Resolution (2) / Ö¯3 | C9=0 (f==+E47/SQRT(3))
+R48: C1=U11 | C2=Resolution of Standard(3) | C4=Digital Tachometer LQM  (f==+D41) | C5=0 (f==+F15/2) | C6=Rectag- ular | C7=Resolution (3) / Ö¯3 | C9=0 (f==+E48/SQRT(3))
+R49: C1=U3 | C2=Resolution of UUC @50%  of L.C. | C4=DIGITAL TACHOMETER (f==+B8) | C5=0.05 (f==+E8*50%) | C6=Rectag- ular | C7=Resolution (UUC) / Ö¯3 | C9=0.02886751346 (f==+E49/SQRT(3))
+R50: C1=U7 | C2=Unceratinty of Temperature Monitoring System | C4=Thermohygrometer (f==+$B$19) | C5=0.0 | C6=Normal | C7=(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2 | C9=0 (f==+E50/SQRT(3))
+R52: C1=UNCERTAINTY BUDGET
+R53: C1=S.N. | C2=Source of Uncertainty | C3=Estimate | C4=Limits  | C5=Probality Distribution | C6=Standard Uncertainty    U (Xi) | C7=Sensitivity Coefficient Ci | C8=Uncertainty Contribution Ui (y) | C9=Deg of freedom vi
+R54: C3=± Xi | C4=± Xi
+R55: C1=1.0 | C2=U1 (f==+A39) | C3=1.2 (f==+E39) | C5=Normal (f==+F39) | C6=0.6 (f==+I39) | C7=1.0 | C8=0.6 (f==+G55*F55) | C9=α
+R56: C1=4.0 | C2=U4 (f==+A42) | C3=None (f==+E42) | C5=Rectag- ular (f==+F42) | C6=0 (f==+I42) | C7=1.0 | C8=0 (f==+G56*F56) | C9=α
+R57: C1=5.0 | C2=U5 (f==+A43) | C3=None (f==+E43) | C5=Rectag- ular (f==+F43) | C6=0 (f==+I43) | C7=1.0 | C8=0 (f==+G57*F57) | C9=α
+R58: C1=2.0 | C2=U2 (f==+A44) | C3=0.05 (f==+E44) | C5=Rectag- ular (f==+F44) | C6=0.02886751346 (f==+I44) | C7=1.0 | C8=0.02886751346 (f==+G58*F58) | C9=α
+R59: C1=9.0 | C2=U9 (f==+A46) | C3=0.05 (f==+E46) | C5=Rectag- ular (f==+F46) | C6=0.02886751346 (f==+I46) | C7=1.0 | C8=0.02886751346 (f==+G59*F59) | C9=α
+R60: C1=10.0 | C2=U10 (f==+A47) | C3=0 (f==+E47) | C5=Rectag- ular (f==+F47) | C6=0 (f==+I47) | C7=1.0 | C8=0 (f==+G60*F60) | C9=α
+R61: C1=11.0 | C2=U11 (f==+A48) | C3=0 (f==+E48) | C5=Rectag- ular (f==+F48) | C6=0 (f==+I48) | C7=1.0 | C8=0 (f==+G61*F61) | C9=α
+R62: C1=3.0 | C2=U3 (f==+A49) | C3=0.05 (f==+E49) | C5=Rectag- ular (f==+F49) | C6=0.02886751346 (f==+I49) | C7=1.0 | C8=0.02886751346 (f==+G62*F62) | C9=α
+R63: C1=11.0 | C2=U7 (f==+A50) | C3=0 (f==+E50) | C5=Normal (f==+F50) | C6=0 (f==+I50) | C7=1.0 | C8=0 (f==+G63*F63) | C9=α
+R64: C1=4.0 | C2=UA | C5=Normal | C6=0.03333333333 (f==+F34) | C7=1.0 | C8=0.03333333333 (f==+G64*F64) | C9=9.0
+R65: C5=Combined Uncertainty (Uc): | C8=0.6030017505 (f==SQRT(SUMSQ(H55:H64)))
+R66: C2=Uc = Ö(U1² + U2² + ------- + UA²)
+R67: C2=Effective Degree of Freedom :
+R68: C2=Veff =  | C3=(Uc)4
+R69: C3=[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]
+R71: C2=Veff =  | C3=963833.0625 (f==+H65^4/((H64)^4/9)) | C4=Since Veff >30 the value of K@95.45% C.L. =  (f==IF(C71>30,"Since Veff >30 the value of K@95.45% C.L. = ","The Value of K @95% C.L. =")) | C8=2 (f==IF(ISNA(VLOOKUP(C71,'student t table'!A:B,2,0)),2,VLOOKUP(C71,'student t table'!A:B,2,0)))
+R72: C2=Expanded Uncertainty (U) = 
+R73: C1=From the Student's distribution table, for the confidence level of 95.45% and for Veff =963833.062, the coverage factor k =  2 (f==CONCATENATE("From the Student's distribution table, for the confidence level of 95.45% and for Veff =",ROUND(C71,3),", the coverage factor k =  ",H71))
+R74: C4=Expanded Uncertainty (U) = Uc x k : | C8=1.206003501 (f==+H71*H65) | C9=rpm (f==+I3)
+R76: C1=Measurement Uncertainty for Speed  ( Non Contact) 100 rpm is 1.21 rpm (f==CONCATENATE("Measurement Uncertainty for ",B2," is ",ROUND(H74,2)," ",I74))
+================ SHEET: RPM 1000(NC) ================
+R25: C1=4.0 | C2=Laboratory specified Temperature:
+R26: C2=20 ± | C3=1.0 | C4=°C
+R28: C1=5.0 | C2=Type A Contribution:
+R29: C1=SN | C2=Reading | C3=X bar | C4=Xi - Xbar | C5=(Xi - Xbar)2 | C6=Standard Deviation (s)
+R30: C1=1.0 | C2=1004 (f==Report!N26) | C3=1004.666667 (f==+AVERAGE(B30:B32)) | C4=-0.6666666667 (f==+B30-$C$30) | C5=0.4444444444 (f==+D30^2) | C6=0.5773502692 (f==STDEV(B30:B32))
+R31: C1=2.0 | C2=1005 (f==Report!P26) | C4=0.3333333333 (f==+B31-$C$30) | C5=0.1111111111 (f==+D31^2)
+R32: C1=3.0 | C2=1005 (f==Report!P26) | C4=0.3333333333 (f==+B32-$C$30) | C5=0.1111111111 (f==+D32^2)
+R33: C2=Standard Deviation of the Mean = s / sqrt(n) = | C6=0.3333333333 (f==+F30/SQRT(COUNT(B30:B32)))
+R34: C2=Standard (Type A) Uncertainty (UA):  | C6=0.3333333333 (f==+F30/SQRT(COUNT(B30:B32))) | C7=rpm
+R37: C1=6.0 | C2=Type B Contribution   =
+R38: C1=S.N. | C2=Sources of Uncertainty | C4=Standards Used | C5=Estimate | C6=Distri- bution | C7=Formula | C9=Uncertainty
+R39: C1=U1 | C2=Uncertainty of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM PCSL_ET_04 (f==CONCATENATE(B13," LQM ",D13)) | C5=0.24 (f==+G13) | C6=Normal | C7=Uncertainty (1) / 2 | C9=0.12 (f==+E39/2)
+R40: C1=U2 | C2=Uncertainty of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D14)) | C5=None (f==+G14) | C6=Normal | C7=Uncertainty (2) /2 | C9=0 (f==+E40/2)
+R41: C1=U3 | C2=Uncertainty of Standard(3) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D15)) | C5=None (f==+G15) | C6=Normal | C7=Uncertainty (3) / 2 | C9=0 (f==+E41/2)
+R42: C1=U4 | C2=Uncertainty of Standard(4) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B16," LQM ",D16)) | C5=None (f==+G16) | C6=Rectag- ular | C7=Uncertainty (4) / Ö¯3 | C9=0 (f==+E42/SQRT(3))
+R43: C1=U5 | C2=Uncertainty of Standard(5) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B17," LQM ",D17)) | C5=None (f==+G17) | C6=Rectag- ular | C7=Uncertainty (5) / Ö¯3 | C9=0 (f==+E43/SQRT(3))
+R44: C1=U2 | C2=Accuracy of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D18)) | C5=0.05 (f==+H13) | C6=Rectag- ular | C7=Accuracy (1) / Ö¯3 | C9=0.02886751346 (f==+E44/SQRT(3))
+R45: C1=U5 | C2=Accuracy of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==+D40) | C5=None (f==+H14) | C6=Rectag- ular | C7=Accuracy (2) / Ö¯3 | C9=0 (f==+E45/SQRT(3))
+R46: C1=U9 | C2=Resolution of Standard(1) | C4=Digital Tachometer LQM PCSL_ET_04 (f==+D39) | C5=0.05 (f==+F13/2) | C6=Rectag- ular | C7=Resolution (1) / Ö¯3 | C9=0.02886751346 (f==+E46/SQRT(3))
+R47: C1=U10 | C2=Resolution of Standard(2) | C4=Digital Tachometer LQM  (f==+D40) | C5=0 (f==+F14/2) | C6=Rectag- ular | C7=Resolution (2) / Ö¯3 | C9=0 (f==+E47/SQRT(3))
+R48: C1=U11 | C2=Resolution of Standard(3) | C4=Digital Tachometer LQM  (f==+D41) | C5=0 (f==+F15/2) | C6=Rectag- ular | C7=Resolution (3) / Ö¯3 | C9=0 (f==+E48/SQRT(3))
+R49: C1=U3 | C2=Resolution of UUC @50%  of L.C. | C4=DIGITAL TACHOMETER (f==+B8) | C5=0.5 (f==+E8*50%) | C6=Rectag- ular | C7=Resolution (UUC) / Ö¯3 | C9=0.2886751346 (f==+E49/SQRT(3))
+R50: C1=U7 | C2=Unceratinty of Temperature Monitoring System | C4=Thermohygrometer (f==+$B$19) | C5=0.0 | C6=Normal | C7=(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2 | C9=0 (f==+E50/SQRT(3))
+R52: C1=UNCERTAINTY BUDGET
+R53: C1=S.N. | C2=Source of Uncertainty | C3=Estimate | C4=Limits  | C5=Probality Distribution | C6=Standard Uncertainty    U (Xi) | C7=Sensitivity Coefficient Ci | C8=Uncertainty Contribution Ui (y) | C9=Deg of freedom vi
+R54: C3=± Xi | C4=± Xi
+R55: C1=1.0 | C2=U1 (f==+A39) | C3=0.24 (f==+E39) | C5=Normal (f==+F39) | C6=0.12 (f==+I39) | C7=1.0 | C8=0.12 (f==+G55*F55) | C9=α
+R56: C1=4.0 | C2=U4 (f==+A42) | C3=None (f==+E42) | C5=Rectag- ular (f==+F42) | C6=0 (f==+I42) | C7=1.0 | C8=0 (f==+G56*F56) | C9=α
+R57: C1=5.0 | C2=U5 (f==+A43) | C3=None (f==+E43) | C5=Rectag- ular (f==+F43) | C6=0 (f==+I43) | C7=1.0 | C8=0 (f==+G57*F57) | C9=α
+R58: C1=2.0 | C2=U2 (f==+A44) | C3=0.05 (f==+E44) | C5=Rectag- ular (f==+F44) | C6=0.02886751346 (f==+I44) | C7=1.0 | C8=0.02886751346 (f==+G58*F58) | C9=α
+R59: C1=9.0 | C2=U9 (f==+A46) | C3=0.05 (f==+E46) | C5=Rectag- ular (f==+F46) | C6=0.02886751346 (f==+I46) | C7=1.0 | C8=0.02886751346 (f==+G59*F59) | C9=α
+R60: C1=10.0 | C2=U10 (f==+A47) | C3=0 (f==+E47) | C5=Rectag- ular (f==+F47) | C6=0 (f==+I47) | C7=1.0 | C8=0 (f==+G60*F60) | C9=α
+R61: C1=11.0 | C2=U11 (f==+A48) | C3=0 (f==+E48) | C5=Rectag- ular (f==+F48) | C6=0 (f==+I48) | C7=1.0 | C8=0 (f==+G61*F61) | C9=α
+R62: C1=3.0 | C2=U3 (f==+A49) | C3=0.5 (f==+E49) | C5=Rectag- ular (f==+F49) | C6=0.2886751346 (f==+I49) | C7=1.0 | C8=0.2886751346 (f==+G62*F62) | C9=α
+R63: C1=11.0 | C2=U7 (f==+A50) | C3=0 (f==+E50) | C5=Normal (f==+F50) | C6=0 (f==+I50) | C7=1.0 | C8=0 (f==+G63*F63) | C9=α
+R64: C1=4.0 | C2=UA | C5=Normal | C6=0.3333333333 (f==+F34) | C7=1.0 | C8=0.3333333333 (f==+G64*F64) | C9=9.0
+R65: C5=Combined Uncertainty (Uc): | C8=0.4588148985 (f==SQRT(SUMSQ(H55:H64)))
+R66: C2=Uc = Ö(U1² + U2² + ------- + UA²)
+R67: C2=Effective Degree of Freedom :
+R68: C2=Veff =  | C3=(Uc)4
+R69: C3=[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]
+R71: C2=Veff =  | C3=32.30558244 (f==+H65^4/((H64)^4/9)) | C4=Since Veff >30 the value of K@95.45% C.L. =  (f==IF(C71>30,"Since Veff >30 the value of K@95.45% C.L. = ","The Value of K @95% C.L. =")) | C8=2 (f==IF(ISNA(VLOOKUP(C71,'student t table'!A:B,2,0)),2,VLOOKUP(C71,'student t table'!A:B,2,0)))
+R72: C2=Expanded Uncertainty (U) = 
+R73: C1=From the Student's distribution table, for the confidence level of 95.45% and for Veff =32.306, the coverage factor k =  2 (f==CONCATENATE("From the Student's distribution table, for the confidence level of 95.45% and for Veff =",ROUND(C71,3),", the coverage factor k =  ",H71))
+R74: C4=Expanded Uncertainty (U) = Uc x k : | C8=0.9176297971 (f==+H71*H65) | C9=rpm (f==+I3)
+R76: C1=Measurement Uncertainty for Speed  ( Non Contact) 1000 rpm is 0.92 rpm (f==CONCATENATE("Measurement Uncertainty for ",B2," is ",ROUND(H74,2)," ",I74))
+================ SHEET: RPM 10000(NC)  ================
+R25: C1=4.0 | C2=Laboratory specified Temperature:
+R26: C2=20 ± | C3=1.0 | C4=°C
+R28: C1=5.0 | C2=Type A Contribution:
+R29: C1=SN | C2=Reading | C3=X bar | C4=Xi - Xbar | C5=(Xi - Xbar)2 | C6=Standard Deviation (s)
+R30: C1=1.0 | C2=10002 (f==Report!N28) | C3=10001.33333 (f==+AVERAGE(B30:B32)) | C4=0.6666666667 (f==+B30-$C$30) | C5=0.4444444444 (f==+D30^2) | C6=0.5773502692 (f==STDEV(B30:B32))
+R31: C1=2.0 | C2=10001 (f==Report!O28) | C4=-0.3333333333 (f==+B31-$C$30) | C5=0.1111111111 (f==+D31^2)
+R32: C1=3.0 | C2=10001 (f==Report!P28) | C4=-0.3333333333 (f==+B32-$C$30) | C5=0.1111111111 (f==+D32^2)
+R33: C2=Standard Deviation of the Mean = s / sqrt(n) = | C6=0.3333333333 (f==+F30/SQRT(COUNT(B30:B32)))
+R34: C2=Standard (Type A) Uncertainty (UA):  | C6=0.3333333333 (f==+F30/SQRT(COUNT(B30:B32))) | C7=rpm
+R37: C1=6.0 | C2=Type B Contribution   =
+R38: C1=S.N. | C2=Sources of Uncertainty | C4=Standards Used | C5=Estimate | C6=Distri- bution | C7=Formula | C9=Uncertainty
+R39: C1=U1 | C2=Uncertainty of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM PCSL_ET_04 (f==CONCATENATE(B13," LQM ",D13)) | C5=5 (f==+G13) | C6=Normal | C7=Uncertainty (1) / 2 | C9=2.5 (f==+E39/2)
+R40: C1=U2 | C2=Uncertainty of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D14)) | C5=None (f==+G14) | C6=Normal | C7=Uncertainty (2) /2 | C9=0 (f==+E40/2)
+R41: C1=U3 | C2=Uncertainty of Standard(3) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D15)) | C5=None (f==+G15) | C6=Normal | C7=Uncertainty (3) / 2 | C9=0 (f==+E41/2)
+R42: C1=U4 | C2=Uncertainty of Standard(4) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B16," LQM ",D16)) | C5=None (f==+G16) | C6=Rectag- ular | C7=Uncertainty (4) / Ö¯3 | C9=0 (f==+E42/SQRT(3))
+R43: C1=U5 | C2=Uncertainty of Standard(5) stated in Calibration Report | C4= LQM  (f==CONCATENATE(B17," LQM ",D17)) | C5=None (f==+G17) | C6=Rectag- ular | C7=Uncertainty (5) / Ö¯3 | C9=0 (f==+E43/SQRT(3))
+R44: C1=U2 | C2=Accuracy of Standard(1) stated in Calibration Report | C4=Digital Tachometer LQM  (f==CONCATENATE(B13," LQM ",D18)) | C5=0.5 (f==+H13) | C6=Rectag- ular | C7=Accuracy (1) / Ö¯3 | C9=0.2886751346 (f==+E44/SQRT(3))
+R45: C1=U5 | C2=Accuracy of Standard(2) stated in Calibration Report | C4=Digital Tachometer LQM  (f==+D40) | C5=None (f==+H14) | C6=Rectag- ular | C7=Accuracy (2) / Ö¯3 | C9=0 (f==+E45/SQRT(3))
+R46: C1=U9 | C2=Resolution of Standard(1) | C4=Digital Tachometer LQM PCSL_ET_04 (f==+D39) | C5=0.05 (f==+F13/2) | C6=Rectag- ular | C7=Resolution (1) / Ö¯3 | C9=0.02886751346 (f==+E46/SQRT(3))
+R47: C1=U10 | C2=Resolution of Standard(2) | C4=Digital Tachometer LQM  (f==+D40) | C5=0 (f==+F14/2) | C6=Rectag- ular | C7=Resolution (2) / Ö¯3 | C9=0 (f==+E47/SQRT(3))
+R48: C1=U11 | C2=Resolution of Standard(3) | C4=Digital Tachometer LQM  (f==+D41) | C5=0 (f==+F15/2) | C6=Rectag- ular | C7=Resolution (3) / Ö¯3 | C9=0 (f==+E48/SQRT(3))
+R49: C1=U3 | C2=Resolution of UUC @50%  of L.C. | C4=DIGITAL TACHOMETER (f==+B8) | C5=0.5 (f==+E8*50%) | C6=Rectag- ular | C7=Resolution (UUC) / Ö¯3 | C9=0.2886751346 (f==+E49/SQRT(3))
+R50: C1=U7 | C2=Unceratinty of Temperature Monitoring System | C4=Thermohygrometer (f==+$B$19) | C5=0.0 | C6=Normal | C7=(Length  x 1000 X Temp. Coe. X  Uncertainty °C / 2) /  2 | C9=0 (f==+E50/SQRT(3))
+R52: C1=UNCERTAINTY BUDGET
+R53: C1=S.N. | C2=Source of Uncertainty | C3=Estimate | C4=Limits  | C5=Probality Distribution | C6=Standard Uncertainty    U (Xi) | C7=Uncertainty Contribution Ui (y) | C9=Deg of freedom vi
+R54: C3=± Xi | C4=± Xi
+R55: C1=1.0 | C2=U1 (f==+A39) | C3=5 (f==+E39) | C5=Normal (f==+F39) | C6=2.5 (f==+I39) | C7=2.5 (f==+F55) | C9=α
+R56: C1=4.0 | C2=U4 (f==+A42) | C3=None (f==+E42) | C5=Rectag- ular (f==+F42) | C6=0 (f==+I42) | C7=0 (f==+F56) | C9=α
+R57: C1=5.0 | C2=U5 (f==+A43) | C3=None (f==+E43) | C5=Rectag- ular (f==+F43) | C6=0 (f==+I43) | C7=0 (f==+F57) | C9=α
+R58: C1=2.0 | C2=U2 (f==+A44) | C3=0.5 (f==+E44) | C5=Rectag- ular (f==+F44) | C6=0.2886751346 (f==+I44) | C7=0.2886751346 (f==+F58) | C9=α
+R59: C1=9.0 | C2=U9 (f==+A46) | C3=0.05 (f==+E46) | C5=Rectag- ular (f==+F46) | C6=0.02886751346 (f==+I46) | C8=0.02886751346 (f==+F59) | C9=α
+R60: C1=10.0 | C2=U10 (f==+A47) | C3=0 (f==+E47) | C5=Rectag- ular (f==+F47) | C6=0 (f==+I47) | C8=0 (f==+F60) | C9=α
+R61: C1=11.0 | C2=U11 (f==+A48) | C3=0 (f==+E48) | C5=Rectag- ular (f==+F48) | C6=0 (f==+I48) | C8=0 (f==+F61) | C9=α
+R62: C1=3.0 | C2=U3 (f==+A49) | C3=0.5 (f==+E49) | C5=Rectag- ular (f==+F49) | C6=0.2886751346 (f==+I49) | C7=0.2886751346 (f==+F62) | C9=α
+R63: C1=11.0 | C2=U7 (f==+A50) | C3=0 (f==+E50) | C5=Normal (f==+F50) | C6=0 (f==+I50) | C7=0 (f==+F63) | C9=α
+R64: C1=4.0 | C2=UA | C5=Normal | C6=0.3333333333 (f==+F34) | C7=0.3333333333 (f==+F64) | C9=9.0
+R65: C5=Combined Uncertainty (Uc): | C8=2.554951619 (f==SQRT(SUMSQ(G55:G64)))
+R66: C2=Uc = Ö(U1² + U2² + ------- + UA²)
+R67: C2=Effective Degree of Freedom :
+R68: C2=Veff =  | C3=(Uc)4
+R69: C3=[{(U1)4 / α} + {(U2)4 / α} + {(U3)4 / α} + -------- + {(U16)4 / α} + {(UA)4 / 9}]
+R71: C2=Veff =  | C3=31064.0625 (f==+H65^4/((G64)^4/9)) | C4=Since Veff >30 the value of K@95.45% C.L. =  (f==IF(C71>30,"Since Veff >30 the value of K@95.45% C.L. = ","The Value of K @95% C.L. =")) | C8=2 (f==IF(ISNA(VLOOKUP(C71,'student t table'!A:B,2,0)),2,VLOOKUP(C71,'student t table'!A:B,2,0)))
+R72: C2=Expanded Uncertainty (U) = 
+R73: C1=From the Student's distribution table, for the confidence level of 95.45% and for Veff =31064.062, the coverage factor k =  2 (f==CONCATENATE("From the Student's distribution table, for the confidence level of 95.45% and for Veff =",ROUND(C71,3),", the coverage factor k =  ",H71))
+R74: C4=Expanded Uncertainty (U) = Uc x k : | C8=5.109903239 (f==+H71*H65) | C9=rpm (f==+I3)
+R76: C1=Measurement Uncertainty for Speed  ( Non Contact) 10000 rpm is 5.11 rpm (f==CONCATENATE("Measurement Uncertainty for ",B2," is ",ROUND(H74,2)," ",I74))
