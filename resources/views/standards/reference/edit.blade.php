@@ -1,8 +1,8 @@
-@extends('dashboard')
+@extends('admin.admin_dashboard')
 
 @section('title', 'Edit Reference Standard')
 
-@section('content')
+@section('admin')
     <div class="container-fluid">
         <div class="row">
             <div class="col-md-8 offset-md-2">

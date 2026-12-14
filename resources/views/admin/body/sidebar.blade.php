@@ -1,7 +1,30 @@
+@php
+    $user = Auth::user();
+    $role = $user ? ($user->role ?? 'user') : 'user';
+    $dashboardRoute = match ($role) {
+        'admin' => route('admin.dashboard'),
+        'agent' => route('agent.dashboard'),
+        default => route('user.dashboard'),
+    };
+    $isDashboardActive = request()->routeIs('admin.dashboard') || request()->routeIs('agent.dashboard') || request()->routeIs('user.dashboard') || request()->routeIs('dashboard');
+    $roleLabel = ucfirst($role);
+    $roleBadgeClass = match ($role) {
+        'admin' => 'badge-danger',
+        'agent' => 'badge-warning',
+        default => 'badge-info',
+    };
+    $canCompanies = $user && $user->hasPermission('companies');
+    $canOrders = $user && $user->hasPermission('orders');
+    $canTasks = $user && $user->hasPermission('tasks');
+    $canMachine = $user && $user->hasPermission('machine');
+    $canStandards = $user && $user->hasPermission('standards');
+    $canCertificates = $user && $user->hasPermission('certificates');
+@endphp
+
 <!-- Main Sidebar Container -->
 <aside class="main-sidebar sidebar-dark-primary elevation-4">
     <!-- Brand Logo -->
-    <a href="{{route('admin.dashboard')}}" class="brand-link">
+    <a href="{{ $dashboardRoute }}" class="brand-link">
         <div class="brand-logo-circle">
             <img src="{{asset('assets')}}/dist/img/favicon.png" alt="Peerless Logo">
         </div>
@@ -11,10 +34,9 @@
     <!-- Sidebar -->
     <div class="sidebar">
         <!-- Sidebar user panel -->
-        <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+        <div class="user-panel mt-3 pb-3 mb-3 d-flex align-items-center">
             <div class="image">
                 @php
-                    $user = Auth::user();
                     $userPhoto = $user && $user->photo ? asset('storage/' . $user->photo) : null;
                     $firstLetter = $user ? strtoupper(substr($user->name, 0, 1)) : 'U';
                 @endphp
@@ -28,7 +50,8 @@
                 @endif
             </div>
             <div class="info">
-                <a href="{{route('admin.dashboard')}}" class="d-block">{{ $user->name ?? 'Guest' }}</a>
+                <a href="{{ route('profile.view') }}" class="d-block">{{ $user->name ?? 'Guest' }}</a>
+                <span class="badge {{ $roleBadgeClass }}" style="font-size: 10px;">{{ $roleLabel }}</span>
             </div>
         </div>
 
@@ -49,14 +72,14 @@
             <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
                 <!-- Dashboard -->
                 <li class="nav-item">
-                    <a href="{{route('admin.dashboard')}}" class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">
+                    <a href="{{ $dashboardRoute }}" class="nav-link {{ $isDashboardActive ? 'active' : '' }}">
                         <i class="nav-icon fas fa-tachometer-alt"></i>
-                        <p>Dashboard</p>
+                        <p>{{ $roleLabel }} Dashboard</p>
                     </a>
                 </li>
 
                 <!-- Users - Admin Only -->
-                @if(Auth::user() && Auth::user()->role === 'admin')
+                @if($role === 'admin')
                     <li class="nav-item has-treeview {{ request()->routeIs('users.*') ? 'menu-open' : '' }}">
                         <a href="#" class="nav-link {{ request()->routeIs('users.*') ? 'active' : '' }}">
                             <i class="nav-icon far fa-user"></i>
@@ -80,167 +103,181 @@
                             </li>
                         </ul>
                     </li>
-            @endif
+                @endif
 
-            <!-- Company -->
-                <li class="nav-item has-treeview {{ request()->routeIs('companies.*') ? 'menu-open' : '' }}">
-                    <a href="#" class="nav-link {{ request()->routeIs('companies.*') ? 'active' : '' }}">
-                        <i class="fa-solid fa-building"></i>
-                        <p>
-                            Company
-                            <i class="fas fa-angle-left right"></i>
-                        </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                        @if(Auth::user() && Auth::user()->role === 'admin')
+                <!-- Company -->
+                @if($canCompanies)
+                    <li class="nav-item has-treeview {{ request()->routeIs('companies.*') ? 'menu-open' : '' }}">
+                        <a href="#" class="nav-link {{ request()->routeIs('companies.*') ? 'active' : '' }}">
+                            <i class="fa-solid fa-building"></i>
+                            <p>
+                                Company
+                                <i class="fas fa-angle-left right"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            @if($role === 'admin')
+                                <li class="nav-item">
+                                    <a href="{{ route('companies.create') }}" class="nav-link {{ request()->routeIs('companies.create') ? 'active' : '' }}">
+                                        <i class="fa-solid fa-circle-plus"></i>
+                                        <p>Add Company</p>
+                                    </a>
+                                </li>
+                            @endif
                             <li class="nav-item">
-                                <a href="{{ route('companies.create') }}" class="nav-link {{ request()->routeIs('companies.create') ? 'active' : '' }}">
-                                    <i class="fa-solid fa-circle-plus"></i>
-                                    <p>Add Company</p>
+                                <a href="{{ route('companies.index') }}" class="nav-link {{ request()->routeIs('companies.index') ? 'active' : '' }}">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    <p>Manage Company</p>
                                 </a>
                             </li>
-                        @endif
-                        <li class="nav-item">
-                            <a href="{{ route('companies.index') }}" class="nav-link {{ request()->routeIs('companies.index') ? 'active' : '' }}">
-                                <i class="fa-solid fa-list-check"></i>
-                                <p>Manage Company</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+                        </ul>
+                    </li>
+                @endif
 
                 <!-- Order -->
-                <li class="nav-item has-treeview {{ request()->routeIs('orders.*') ? 'menu-open' : '' }}">
-                    <a href="#" class="nav-link {{ request()->routeIs('orders.*') ? 'active' : '' }}">
-                        <i class="fa-solid fa-list"></i>
-                        <p>
-                            Order
-                            <i class="fas fa-angle-left right"></i>
-                        </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                        @if(Auth::user() && Auth::user()->role === 'admin')
+                @if($canOrders)
+                    <li class="nav-item has-treeview {{ request()->routeIs('orders.*') ? 'menu-open' : '' }}">
+                        <a href="#" class="nav-link {{ request()->routeIs('orders.*') ? 'active' : '' }}">
+                            <i class="fa-solid fa-list"></i>
+                            <p>
+                                Order
+                                <i class="fas fa-angle-left right"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            @if($role === 'admin')
+                                <li class="nav-item">
+                                    <a href="{{ route('orders.create') }}" class="nav-link {{ request()->routeIs('orders.create') ? 'active' : '' }}">
+                                        <i class="fa-solid fa-circle-plus"></i>
+                                        <p>Add Order</p>
+                                    </a>
+                                </li>
+                            @endif
                             <li class="nav-item">
-                                <a href="{{ route('orders.create') }}" class="nav-link {{ request()->routeIs('orders.create') ? 'active' : '' }}">
-                                    <i class="fa-solid fa-circle-plus"></i>
-                                    <p>Add Order</p>
+                                <a href="{{ route('orders.index') }}" class="nav-link {{ request()->routeIs('orders.index') ? 'active' : '' }}">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    <p>Manage Order</p>
                                 </a>
                             </li>
-                        @endif
-                        <li class="nav-item">
-                            <a href="{{ route('orders.index') }}" class="nav-link {{ request()->routeIs('orders.index') ? 'active' : '' }}">
-                                <i class="fa-solid fa-list-check"></i>
-                                <p>Manage Order</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+                        </ul>
+                    </li>
+                @endif
 
                 <!-- Task -->
-                <li class="nav-item has-treeview {{ request()->routeIs('tasks.*') ? 'menu-open' : '' }}">
-                    <a href="#" class="nav-link {{ request()->routeIs('tasks.*') ? 'active' : '' }}">
-                        <i class="fa-solid fa-tasks"></i>
-                        <p>
-                            Task
-                            <i class="fas fa-angle-left right"></i>
-                        </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                        @if(Auth::user() && Auth::user()->role === 'admin')
+                @if($canTasks)
+                    <li class="nav-item has-treeview {{ request()->routeIs('tasks.*') ? 'menu-open' : '' }}">
+                        <a href="#" class="nav-link {{ request()->routeIs('tasks.*') ? 'active' : '' }}">
+                            <i class="fa-solid fa-tasks"></i>
+                            <p>
+                                Task
+                                <i class="fas fa-angle-left right"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            @if($role === 'admin')
+                                <li class="nav-item">
+                                    <a href="{{ route('tasks.create') }}" class="nav-link {{ request()->routeIs('tasks.create') ? 'active' : '' }}">
+                                        <i class="fa-solid fa-circle-plus"></i>
+                                        <p>Add Task</p>
+                                    </a>
+                                </li>
+                            @endif
                             <li class="nav-item">
-                                <a href="{{ route('tasks.create') }}" class="nav-link {{ request()->routeIs('tasks.create') ? 'active' : '' }}">
-                                    <i class="fa-solid fa-circle-plus"></i>
-                                    <p>Add Task</p>
+                                <a href="{{ route('tasks.index') }}" class="nav-link {{ request()->routeIs('tasks.index') ? 'active' : '' }}">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    <p>Manage Task</p>
                                 </a>
                             </li>
-                        @endif
-                        <li class="nav-item">
-                            <a href="{{ route('tasks.index') }}" class="nav-link {{ request()->routeIs('tasks.index') ? 'active' : '' }}">
-                                <i class="fa-solid fa-list-check"></i>
-                                <p>Manage Task</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+                        </ul>
+                    </li>
+                @endif
 
-                <li class="nav-header">Measure</li>
+                @if($canMachine || $canStandards)
+                    <li class="nav-header">Measure</li>
+                @endif
 
                 <!-- Machine -->
-                <li class="nav-item has-treeview {{ request()->routeIs('machines.*') ? 'menu-open' : '' }}">
-                    <a href="#" class="nav-link {{ request()->routeIs('machines.*') ? 'active' : '' }}">
-                        <i class="fa-solid fa-robot"></i>
-                        <p>
-                            Machine
-                            <i class="fas fa-angle-left right"></i>
-                        </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a href="#" class="nav-link">
-                                <i class="fa-solid fa-circle-plus"></i>
-                                <p>Add Machine</p>
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="#" class="nav-link">
-                                <i class="fa-solid fa-list-check"></i>
-                                <p>Manage Machine</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+                @if($canMachine)
+                    <li class="nav-item has-treeview {{ request()->routeIs('machines.*') ? 'menu-open' : '' }}">
+                        <a href="#" class="nav-link {{ request()->routeIs('machines.*') ? 'active' : '' }}">
+                            <i class="fa-solid fa-robot"></i>
+                            <p>
+                                Machine
+                                <i class="fas fa-angle-left right"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    <i class="fa-solid fa-circle-plus"></i>
+                                    <p>Add Machine</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" class="nav-link">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    <p>Manage Machine</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                @endif
 
-                <!-- Standard - Full CRUD Access -->
-                <li class="nav-item has-treeview {{ request()->routeIs('standards.*') ? 'menu-open' : '' }}">
-                    <a href="#" class="nav-link {{ request()->routeIs('standards.*') ? 'active' : '' }}">
-                        <i class="fa-brands fa-creative-commons"></i>
-                        <p>
-                            Standard
-                            <i class="fas fa-angle-left right"></i>
-                        </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a href="{{ route('standards.index') }}" class="nav-link {{ request()->routeIs('standards.index') ? 'active' : '' }}">
-                                <i class="fa-solid fa-circle-plus"></i>
-                                <p>Add Standard</p>
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="{{ route('standards.index') }}" class="nav-link {{ request()->routeIs('standards.index') ? 'active' : '' }}">
-                                <i class="fa-solid fa-list-check"></i>
-                                <p>Manage Standard</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+                <!-- Standard -->
+                @if($canStandards)
+                    <li class="nav-item has-treeview {{ request()->routeIs('standards.*') ? 'menu-open' : '' }}">
+                        <a href="#" class="nav-link {{ request()->routeIs('standards.*') ? 'active' : '' }}">
+                            <i class="fa-brands fa-creative-commons"></i>
+                            <p>
+                                Standard
+                                <i class="fas fa-angle-left right"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            <li class="nav-item">
+                                <a href="{{ route('standards.index') }}" class="nav-link {{ request()->routeIs('standards.index') ? 'active' : '' }}">
+                                    <i class="fa-solid fa-circle-plus"></i>
+                                    <p>Add Standard</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="{{ route('standards.index') }}" class="nav-link {{ request()->routeIs('standards.index') ? 'active' : '' }}">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    <p>Manage Standard</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                @endif
 
-                <li class="nav-header">Certificate</li>
+                @if($canCertificates)
+                    <li class="nav-header">Certificate</li>
 
-                <!-- Calibration Certificate -->
-                <li class="nav-item has-treeview {{ request()->routeIs('certificates.*') ? 'menu-open' : '' }}">
-                    <a href="#" class="nav-link {{ request()->routeIs('certificates.*') ? 'active' : '' }}">
-                        <i class="fa-solid fa-certificate"></i>
-                        <p>
-                            Calibration Certificate
-                            <i class="fas fa-angle-left right"></i>
-                        </p>
-                    </a>
-                    <ul class="nav nav-treeview">
-                        <li class="nav-item">
-                            <a href="{{ route('certificates.home') }}" class="nav-link {{ request()->routeIs('certificates.home') ? 'active' : '' }}">
-                                <i class="fa-solid fa-circle-plus"></i>
-                                <p>Add Certificate</p>
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="{{ route('certificates.index') }}" class="nav-link {{ request()->routeIs('certificates.index') || request()->routeIs('certificates.show') || request()->routeIs('certificates.edit') ? 'active' : '' }}">
-                                <i class="fa-solid fa-list-check"></i>
-                                <p>Manage Certificate</p>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+                    <!-- Calibration Certificate -->
+                    <li class="nav-item has-treeview {{ request()->routeIs('certificates.*') ? 'menu-open' : '' }}">
+                        <a href="#" class="nav-link {{ request()->routeIs('certificates.*') ? 'active' : '' }}">
+                            <i class="fa-solid fa-certificate"></i>
+                            <p>
+                                Calibration Certificate
+                                <i class="fas fa-angle-left right"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            <li class="nav-item">
+                                <a href="{{ route('certificates.home') }}" class="nav-link {{ request()->routeIs('certificates.home') ? 'active' : '' }}">
+                                    <i class="fa-solid fa-circle-plus"></i>
+                                    <p>Add Certificate</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="{{ route('certificates.index') }}" class="nav-link {{ request()->routeIs('certificates.index') || request()->routeIs('certificates.show') || request()->routeIs('certificates.edit') ? 'active' : '' }}">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    <p>Manage Certificate</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                @endif
 
                 <!-- Pages -->
                 <li class="nav-item has-treeview {{ request()->routeIs('pages.*') || request()->routeIs('invoices.*') ? 'menu-open' : '' }}">
@@ -274,9 +311,9 @@
                     </a>
                     <ul class="nav nav-treeview">
                         <li class="nav-item">
-                            <a href="{{ route('profile.view') }}" class="nav-link {{ request()->routeIs('profile.view') ? 'active' : '' }}">
+                            <a href="{{ route('profile.view') }}" class="nav-link {{ request()->routeIs('profile.*') ? 'active' : '' }}">
                                 <i class="fa-solid fa-image-portrait"></i>
-                                <p>Profile</p>
+                                <p>{{ $roleLabel }} Profile</p>
                             </a>
                         </li>
                         <li class="nav-item">

@@ -1,16 +1,25 @@
-@extends('dashboard')
+@php
+    $roleName = ucfirst($user->role ?? Auth::user()->role ?? 'user');
+    $homeRoute = match ($user->role ?? Auth::user()->role ?? 'user') {
+        'admin' => route('admin.dashboard'),
+        'agent' => route('agent.dashboard'),
+        default => route('user.dashboard'),
+    };
+@endphp
+@extends('admin.admin_dashboard')
+@section('title', 'Edit ' . $roleName . ' Profile')
 
-@section('content')
+@section('admin')
         <section class="content-header">
             <div class="container-fluid">
                 <div class="row mb-2">
                     <div class="col-sm-6">
-                        <h1>Edit Profile</h1>
+                        <h1>Edit {{ $roleName }} Profile</h1>
                     </div>
                     <div class="col-sm-6">
                         <ol class="breadcrumb float-sm-right">
-                            <li class="breadcrumb-item"><a href="{{ route('dashboard') }}">Home</a></li>
-                            <li class="breadcrumb-item"><a href="{{ route('profile.view') }}">Profile</a></li>
+                            <li class="breadcrumb-item"><a href="{{ $homeRoute }}">{{ $roleName }} Dashboard</a></li>
+                            <li class="breadcrumb-item"><a href="{{ route('profile.view') }}">{{ $roleName }} Profile</a></li>
                             <li class="breadcrumb-item active">Edit Profile</li>
                         </ol>
                     </div>

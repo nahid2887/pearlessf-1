@@ -1,9 +1,16 @@
 <!-- Navbar -->
 @php
     $navUser = Auth::user();
+    $navRole = $navUser ? ($navUser->role ?? 'user') : 'user';
+    $navDashboardRoute = match ($navRole) {
+        'admin' => route('admin.dashboard'),
+        'agent' => route('agent.dashboard'),
+        default => route('user.dashboard'),
+    };
+    $navCanMailbox = $navUser && $navUser->hasPermission('mailbox');
     $unreadMailCount = 0;
     $recentEmails = collect();
-    if ($navUser) {
+    if ($navUser && $navCanMailbox) {
         try {
             $unreadMailCount = \App\Models\Email::where(function ($q) use ($navUser) {
                 $q->where('user_id', $navUser->id)
@@ -31,16 +38,19 @@
             <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
         </li>
         <li class="nav-item d-none d-sm-inline-block">
-            <a href="{{route('dashboard')}}" class="nav-link">Home</a>
+            <a href="{{ $navDashboardRoute }}" class="nav-link">Home</a>
         </li>
+        @if($navCanMailbox)
         <li class="nav-item d-none d-sm-inline-block">
             <a href="{{ route('mailbox.index') }}" class="nav-link">Mailbox</a>
         </li>
+        @endif
     </ul>
 
     <!-- Right navbar links -->
     <ul class="navbar-nav ml-auto">
-        <!-- Navbar Search -->
+        <!-- Navbar Search (Admin only) -->
+        @if($navRole === 'admin')
         <li class="nav-item">
             <a class="nav-link" data-widget="navbar-search" href="#" role="button" title="Search">
                 <i class="fas fa-search"></i>
@@ -61,8 +71,10 @@
                 </form>
             </div>
         </li>
+        @endif
 
         <!-- Mailbox Dropdown Menu -->
+        @if($navCanMailbox)
         <li class="nav-item dropdown">
             <a class="nav-link" data-toggle="dropdown" href="#" title="Mailbox">
                 <i class="far fa-envelope"></i>
@@ -131,6 +143,7 @@
                 </a>
             </div>
         </li>
+        @endif
 
         <!-- Notifications Dropdown Menu -->
         <li class="nav-item dropdown">
@@ -160,12 +173,14 @@
             </div>
         </li>
 
-        <!-- Audit Logs Quick Link -->
+        <!-- Audit Logs Quick Link (Admin only) -->
+        @if($navRole === 'admin')
         <li class="nav-item">
             <a class="nav-link" href="{{ route('audit-logs.index') }}" role="button" title="Audit Logs & Activity History">
                 <i class="fas fa-history text-danger"></i>
             </a>
         </li>
+        @endif
 
         <!-- Theme Switcher (Dark / Light Mode) -->
         <li class="nav-item">

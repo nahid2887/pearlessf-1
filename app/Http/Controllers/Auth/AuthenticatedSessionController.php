@@ -35,7 +35,7 @@ class AuthenticatedSessionController extends Controller
         } elseif ($request->user()->role === 'agent') {
             $url = '/agent/dashboard';
         } elseif ($request->user()->role === 'user') {
-            $url = '/dashboard';  // Fixed typo: was '/dashbiard'
+            $url = '/user/dashboard';
         }
 
         // Redirect to the determined URL

@@ -4,7 +4,10 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Admin | Dashboard')</title>
+    @php
+        $layoutRoleLabel = Auth::check() ? ucfirst(Auth::user()->role ?? 'User') : 'Pearless';
+    @endphp
+    <title>@yield('title', $layoutRoleLabel . ' | Dashboard')</title>
 
     <!-- Theme Preference Initialization (Prevents white flash on dark mode reload) -->
     <script>
