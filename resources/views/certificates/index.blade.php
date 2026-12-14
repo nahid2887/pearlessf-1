@@ -223,7 +223,8 @@
                 </div>
 
                 <div class="card-body p-0">
-                    <div class="table-responsive">
+                    <!-- Desktop Table View -->
+                    <div class="table-responsive d-none d-md-block">
                         <table class="table table-hover table-striped mb-0">
                             <thead>
                             <tr>
@@ -338,6 +339,90 @@
                             @endforelse
                             </tbody>
                         </table>
+                    </div>
+
+                    <!-- Mobile Card View -->
+                    <div class="d-md-none mobile-card-list p-2">
+                        @forelse($certificates as $index => $cert)
+                            <div class="mobile-record-card">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div style="min-width: 0;">
+                                        <a href="{{ route('certificates.show', $cert->id) }}" class="font-weight-bold text-primary d-block" style="font-size: 15px;">
+                                            {{ $cert->certificate_number }}
+                                        </a>
+                                        <span class="badge badge-info mt-1" style="font-size: 11px;">
+                                            {{ $cert->equipment_description ?? 'Certificate' }}
+                                        </span>
+                                        @if($cert->model_no)
+                                            <small class="text-muted d-block mt-1">Model: {{ $cert->model_no }}</small>
+                                        @endif
+                                    </div>
+                                    <span class="badge badge-{{ $cert->status == 'approved' ? 'success' : ($cert->status == 'issued' ? 'info' : ($cert->status == 'draft' ? 'warning' : 'secondary')) }} px-2 py-1 ml-2">
+                                        {{ ucfirst($cert->status ?? 'Draft') }}
+                                    </span>
+                                </div>
+
+                                <div class="mb-2" style="font-size: 13px;">
+                                    <div class="font-weight-bold text-dark">
+                                        <i class="fas fa-building text-muted mr-1"></i> {{ $cert->company->name ?? ($cert->customer_name ?? '—') }}
+                                    </div>
+                                    <div class="d-flex flex-wrap text-muted small mt-1" style="gap: 8px 14px;">
+                                        <span><strong>SR/ID:</strong> {{ $cert->sr_id_no ?? ($cert->balanceStandard->sr_id_no ?? '—') }}</span>
+                                        <span><strong>Date:</strong> {{ $cert->certificate_date ? $cert->certificate_date->format('d-M-Y') : ($cert->issue_date ? date('d-M-Y', strtotime($cert->issue_date)) : '—') }}</span>
+                                        @if($cert->next_calibration_date)
+                                            <span>
+                                                <strong>Valid:</strong>
+                                                <span class="{{ $cert->next_calibration_date >= now() ? 'text-success' : 'text-danger' }} font-weight-bold">
+                                                    {{ $cert->next_calibration_date->format('d-M-Y') }}
+                                                </span>
+                                            </span>
+                                        @endif
+                                    </div>
+                                </div>
+
+                                <div class="mobile-card-actions d-flex flex-wrap" style="gap: 6px;">
+                                    <a href="{{ route('certificates.show', $cert->id) }}" class="btn btn-sm btn-info flex-fill" title="View Full Details">
+                                        <i class="fas fa-eye mr-1"></i> View
+                                    </a>
+                                    <a href="{{ route('certificates.download', $cert->id) }}?inline=1" target="_blank" class="btn btn-sm btn-danger flex-fill" title="Open PDF Preview">
+                                        <i class="fas fa-file-pdf mr-1"></i> PDF
+                                    </a>
+                                    <a href="{{ route('certificates.edit', $cert->id) }}" class="btn btn-sm btn-warning" title="Edit Certificate">
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                    <a href="{{ route('certificates.download', $cert->id) }}" class="btn btn-sm btn-success" title="Download PDF File">
+                                        <i class="fas fa-download"></i>
+                                    </a>
+                                    <button type="button" class="btn btn-sm btn-dark view-cert-audit-btn"
+                                            data-id="{{ $cert->id }}"
+                                            data-cert-num="{{ $cert->certificate_number }}"
+                                            title="View Individual Audit Trail">
+                                        <i class="fas fa-history"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-danger"
+                                            onclick="confirmDelete({{ $cert->id }}, '{{ addslashes($cert->certificate_number) }}')"
+                                            title="Delete Certificate">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        @empty
+                            <div class="text-center py-5 px-3">
+                                <div class="text-muted mb-2" style="font-size: 36px;">
+                                    <i class="fas fa-folder-open text-black-50"></i>
+                                </div>
+                                <h5 class="font-weight-bold text-dark">No certificates found</h5>
+                                <p class="text-muted small mb-3">
+                                    Try adjusting your search keyword, company filter, or date range.
+                                </p>
+                                <a href="{{ route('certificates.home') }}" class="btn btn-primary btn-sm font-weight-bold">
+                                    <i class="fas fa-plus-circle mr-1"></i> Add New Certificate
+                                </a>
+                                <a href="{{ route('certificates.index') }}" class="btn btn-outline-secondary btn-sm font-weight-bold ml-1">
+                                    <i class="fas fa-undo mr-1"></i> Clear Filters
+                                </a>
+                            </div>
+                        @endforelse
                     </div>
                 </div>
 

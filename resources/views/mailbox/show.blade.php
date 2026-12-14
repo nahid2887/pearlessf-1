@@ -31,42 +31,13 @@
                 </div>
             @endif
             <div class="row">
-                <!-- Sidebar -->
-                <div class="col-md-3">
-                    <a href="{{ route('mailbox.compose') }}" class="btn btn-primary btn-block mb-3 shadow-sm" style="border-radius: 8px; font-weight: 600; padding: 10px;">
-                        <i class="fas fa-pen mr-2"></i> Compose
-                    </a>
-
-                    <div class="card shadow-sm" style="border-radius: 10px; overflow: hidden; border: 1px solid #e2e8f0;">
-                        <div class="card-header bg-light">
-                            <h3 class="card-title font-weight-bold" style="font-size: 15px;"><i class="fas fa-folder mr-1 text-muted"></i> Folders</h3>
-                        </div>
-                        <div class="card-body p-0">
-                            <ul class="nav nav-pills flex-column">
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'inbox']) }}" class="nav-link {{ $email->folder === 'inbox' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-inbox mr-2"></i> Inbox
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'sent']) }}" class="nav-link {{ $email->folder === 'sent' ? 'active font-weight-bold' : '' }}">
-                                        <i class="far fa-paper-plane mr-2"></i> Sent
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'draft']) }}" class="nav-link {{ $email->folder === 'draft' ? 'active font-weight-bold' : '' }}">
-                                        <i class="far fa-file-alt mr-2"></i> Drafts
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'trash']) }}" class="nav-link {{ $email->folder === 'trash' ? 'active font-weight-bold' : '' }}">
-                                        <i class="far fa-trash-alt mr-2"></i> Trash
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+                <!-- Sidebar (Same Folders & Labels as Inbox) -->
+                @include('mailbox.partials.sidebar', [
+                    'activeFolder' => $email->folder,
+                    'activeLabel' => $email->label ?? null,
+                    'counts' => $counts ?? [],
+                    'isCompose' => false,
+                ])
 
                 <!-- Email Content -->
                 <div class="col-md-9">
@@ -95,22 +66,22 @@
                         <div class="card-body p-4">
                             <!-- Sender & Recipient Meta -->
                             <div class="mailbox-read-info border-bottom pb-3 mb-4">
-                                <div class="d-flex justify-content-between align-items-start">
-                                    <div>
-                                        <h5 style="font-size: 15px; margin: 0; font-weight: 700; color: #1e293b;">
+                                <div class="d-flex justify-content-between align-items-start flex-wrap" style="gap: 8px;">
+                                    <div style="min-width: 0; max-width: 100%;">
+                                        <h5 style="font-size: 15px; margin: 0; font-weight: 700; color: #1e293b; word-break: break-word;">
                                             From: <span style="font-weight: 600; color: #2563eb;">{{ $email->from_name ?: 'System' }}</span>
                                             <small class="text-muted">&lt;{{ $email->from_email ?: 'noreply@peerless.com' }}&gt;</small>
                                         </h5>
-                                        <h6 class="text-muted mt-1" style="font-size: 13px; margin-bottom: 0;">
+                                        <h6 class="text-muted mt-1" style="font-size: 13px; margin-bottom: 0; word-break: break-word;">
                                             To: {{ $email->to_name ? $email->to_name . ' ' : '' }}&lt;{{ $email->to_email }}&gt;
                                         </h6>
                                         @if(!empty($email->cc_email))
-                                            <h6 class="text-muted mt-1" style="font-size: 13px; margin-bottom: 0;">
+                                            <h6 class="text-muted mt-1" style="font-size: 13px; margin-bottom: 0; word-break: break-word;">
                                                 <i class="fas fa-copy mr-1 text-secondary"></i> CC: &lt;{{ $email->cc_email }}&gt;
                                             </h6>
                                         @endif
                                     </div>
-                                    <span class="mailbox-read-time float-right text-muted" style="font-size: 13px;">
+                                    <span class="mailbox-read-time text-muted" style="font-size: 13px;">
                                         <i class="far fa-clock mr-1"></i> {{ $email->created_at ? $email->created_at->format('d M. Y h:i A') : '' }}
                                     </span>
                                 </div>

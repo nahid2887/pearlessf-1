@@ -36,127 +36,12 @@
 
             <div class="row">
                 <!-- Mailbox Sidebar -->
-                <div class="col-md-3">
-                    <a href="{{ route('mailbox.compose') }}" class="btn btn-primary btn-block mb-3 shadow-sm" style="border-radius: 8px; font-weight: 600; padding: 12px;">
-                        <i class="fas fa-pen mr-2"></i> Compose
-                    </a>
-
-                    <!-- Folders Card -->
-                    <div class="card shadow-sm" style="border-radius: 10px; overflow: hidden; border: 1px solid #e2e8f0;">
-                        <div class="card-header bg-light">
-                            <h3 class="card-title font-weight-bold" style="font-size: 15px;"><i class="fas fa-folder mr-1 text-muted"></i> Folders</h3>
-                        </div>
-                        <div class="card-body p-0">
-                            <ul class="nav nav-pills flex-column">
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'inbox']) }}" class="nav-link {{ ($folder ?? 'inbox') === 'inbox' && empty($label) ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-inbox mr-2"></i> Inbox
-                                        @if(($counts['inbox'] ?? 0) > 0)
-                                            <span class="badge badge-primary float-right">{{ $counts['inbox'] }}</span>
-                                        @endif
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'sent']) }}" class="nav-link {{ ($folder ?? '') === 'sent' && empty($label) ? 'active font-weight-bold' : '' }}">
-                                        <i class="far fa-paper-plane mr-2"></i> Sent
-                                        @if(($counts['sent'] ?? 0) > 0)
-                                            <span class="badge badge-secondary float-right">{{ $counts['sent'] }}</span>
-                                        @endif
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'draft']) }}" class="nav-link {{ ($folder ?? '') === 'draft' && empty($label) ? 'active font-weight-bold' : '' }}">
-                                        <i class="far fa-file-alt mr-2"></i> Drafts
-                                        @if(($counts['draft'] ?? 0) > 0)
-                                            <span class="badge badge-warning float-right">{{ $counts['draft'] }}</span>
-                                        @endif
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'starred']) }}" class="nav-link {{ ($folder ?? '') === 'starred' && empty($label) ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-star text-warning mr-2"></i> Starred
-                                        @if(($counts['starred'] ?? 0) > 0)
-                                            <span class="badge badge-warning float-right">{{ $counts['starred'] }}</span>
-                                        @endif
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'spam']) }}" class="nav-link {{ ($folder ?? '') === 'spam' && empty($label) ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-exclamation-triangle text-danger mr-2"></i> Spam
-                                        @if(($counts['spam'] ?? 0) > 0)
-                                            <span class="badge badge-danger float-right">{{ $counts['spam'] }}</span>
-                                        @endif
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'trash']) }}" class="nav-link {{ ($folder ?? '') === 'trash' && empty($label) ? 'active font-weight-bold' : '' }}">
-                                        <i class="far fa-trash-alt mr-2"></i> Trash
-                                        @if(($counts['trash'] ?? 0) > 0)
-                                            <span class="badge badge-danger float-right">{{ $counts['trash'] }}</span>
-                                        @endif
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'all']) }}" class="nav-link {{ ($folder ?? '') === 'all' && empty($label) ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-mail-bulk mr-2"></i> All Email
-                                        <span class="badge badge-info float-right">{{ $counts['all'] ?? 0 }}</span>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Labels Card -->
-                    <div class="card shadow-sm mt-3" style="border-radius: 10px; overflow: hidden; border: 1px solid #e2e8f0;">
-                        <div class="card-header bg-light">
-                            <h3 class="card-title font-weight-bold" style="font-size: 15px;"><i class="fas fa-tag mr-1 text-muted"></i> Labels</h3>
-                        </div>
-                        <div class="card-body p-0">
-                            <ul class="nav nav-pills flex-column">
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Certificate']) }}" class="nav-link {{ ($label ?? '') === 'Certificate' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-primary mr-2" style="font-size: 10px;"></i> Certificate
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Client']) }}" class="nav-link {{ ($label ?? '') === 'Client' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-success mr-2" style="font-size: 10px;"></i> Client
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Work']) }}" class="nav-link {{ ($label ?? '') === 'Work' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-info mr-2" style="font-size: 10px;"></i> Work
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Important']) }}" class="nav-link {{ ($label ?? '') === 'Important' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-warning mr-2" style="font-size: 10px;"></i> Important
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Personal']) }}" class="nav-link {{ ($label ?? '') === 'Personal' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-danger mr-2" style="font-size: 10px;"></i> Personal
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Order Created']) }}" class="nav-link {{ ($label ?? '') === 'Order Created' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-primary mr-2" style="font-size: 10px;"></i> Order Created
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Certificate Done Without Payment']) }}" class="nav-link {{ ($label ?? '') === 'Certificate Done Without Payment' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-warning mr-2" style="font-size: 10px;"></i> Certificate Done Without Payment
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['label' => 'Certificate and Payment All Done']) }}" class="nav-link {{ ($label ?? '') === 'Certificate and Payment All Done' ? 'active font-weight-bold' : '' }}">
-                                        <i class="fas fa-circle text-success mr-2" style="font-size: 10px;"></i> Certificate and Payment All Done
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+                @include('mailbox.partials.sidebar', [
+                    'activeFolder' => $folder ?? 'inbox',
+                    'activeLabel' => $label ?? null,
+                    'counts' => $counts ?? [],
+                    'isCompose' => false,
+                ])
 
                 <!-- Email List Table -->
                 <div class="col-md-9">
@@ -172,11 +57,11 @@
                                     <input type="text" name="search" class="form-control form-control-md" placeholder="Search emails by subject, recipient, body..." value="{{ $search }}">
                                     <div class="input-group-append">
                                         <button type="submit" class="btn btn-primary">
-                                            <i class="fas fa-search mr-1"></i> Search
+                                            <i class="fas fa-search mr-1"></i> <span class="d-none d-sm-inline">Search</span>
                                         </button>
                                         @if(!empty($search))
                                             <a href="{{ route('mailbox.index', ['folder' => $folder, 'label' => $label]) }}" class="btn btn-secondary">
-                                                <i class="fas fa-times"></i> Clear
+                                                <i class="fas fa-times"></i> <span class="d-none d-sm-inline">Clear</span>
                                             </a>
                                         @endif
                                     </div>
@@ -186,7 +71,21 @@
 
                         <!-- Email Rows -->
                         <div class="card-body p-0">
-                            <div class="table-responsive mailbox-messages">
+                            @php
+                                $labelColors = [
+                                    'Certificate' => 'primary',
+                                    'Client' => 'success',
+                                    'Work' => 'info',
+                                    'Important' => 'warning',
+                                    'Personal' => 'danger',
+                                    'Order Created' => 'primary',
+                                    'Certificate Done Without Payment' => 'warning',
+                                    'Certificate and Payment All Done' => 'success',
+                                ];
+                            @endphp
+
+                            <!-- Desktop Table View -->
+                            <div class="table-responsive mailbox-messages d-none d-md-block">
                                 <table class="table table-hover table-striped mb-0">
                                     <tbody>
                                     @forelse($emails as $email)
@@ -204,19 +103,7 @@
                                             <td class="mailbox-subject">
                                                 <a href="{{ route('mailbox.show', $email->id) }}" style="color: inherit; text-decoration: none;">
                                                     @if(!empty($email->label))
-                                                        @php
-                                                            $labelColors = [
-                                                                'Certificate' => 'primary',
-                                                                'Client' => 'success',
-                                                                'Work' => 'info',
-                                                                'Important' => 'warning',
-                                                                'Personal' => 'danger',
-                                                                'Order Created' => 'primary',
-                                                                'Certificate Done Without Payment' => 'warning',
-                                                                'Certificate and Payment All Done' => 'success',
-                                                            ];
-                                                            $color = $labelColors[$email->label] ?? 'secondary';
-                                                        @endphp
+                                                        @php $color = $labelColors[$email->label] ?? 'secondary'; @endphp
                                                         <span class="badge badge-{{ $color }} mr-1">{{ $email->label }}</span>
                                                     @endif
                                                     <strong>{{ $email->subject }}</strong> - <span class="text-muted">{{ Str::limit(strip_tags($email->body), 50) }}</span>
@@ -245,13 +132,59 @@
                                     </tbody>
                                 </table>
                             </div>
+
+                            <!-- Mobile Card List View -->
+                            <div class="d-md-none mailbox-mobile-list">
+                                @forelse($emails as $email)
+                                    @php $color = !empty($email->label) ? ($labelColors[$email->label] ?? 'secondary') : null; @endphp
+                                    <div class="mailbox-mobile-item {{ !$email->is_read ? 'unread' : '' }}" onclick="window.location='{{ route('mailbox.show', $email->id) }}'">
+                                        <div class="d-flex align-items-start">
+                                            <button type="button" class="btn btn-link btn-sm p-0 mr-2 mt-1 star-toggle-btn" data-id="{{ $email->id }}" onclick="event.stopPropagation();">
+                                                <i class="{{ $email->is_starred ? 'fas text-warning' : 'far text-muted' }} fa-star"></i>
+                                            </button>
+                                            <div class="flex-grow-1" style="min-width: 0;">
+                                                <div class="d-flex justify-content-between align-items-baseline">
+                                                    <div class="text-truncate font-weight-bold text-dark" style="font-size: 14px;">
+                                                        {{ $email->folder === 'sent' ? 'To: ' . ($email->to_name ?: $email->to_email) : ($email->from_name ?: $email->from_email) }}
+                                                    </div>
+                                                    <small class="text-muted text-nowrap ml-2" style="font-size: 11.5px;">
+                                                        @if(!empty($email->attachments) && count($email->attachments) > 0)
+                                                            <i class="fas fa-paperclip mr-1"></i>
+                                                        @endif
+                                                        {{ $email->created_at ? $email->created_at->diffForHumans(null, true) : '' }}
+                                                    </small>
+                                                </div>
+                                                <div class="mt-1" style="font-size: 13.5px; color: #1e293b;">
+                                                    <strong>{{ $email->subject }}</strong>
+                                                </div>
+                                                <div class="text-muted text-truncate mt-1" style="font-size: 12.5px;">
+                                                    {{ Str::limit(strip_tags($email->body), 80) }}
+                                                </div>
+                                                @if(!empty($email->label))
+                                                    <div class="mt-2">
+                                                        <span class="badge badge-{{ $color }}">{{ $email->label }}</span>
+                                                    </div>
+                                                @endif
+                                            </div>
+                                        </div>
+                                    </div>
+                                @empty
+                                    <div class="text-center py-5 px-3 text-muted">
+                                        <i class="fas fa-inbox fa-3x mb-3 text-muted" style="opacity: 0.5;"></i>
+                                        <p class="mb-0">No emails found in <strong>{{ ucfirst($folder) }}</strong>.</p>
+                                        <a href="{{ route('mailbox.compose') }}" class="btn btn-sm btn-outline-primary mt-3">
+                                            <i class="fas fa-pen mr-1"></i> Compose New Message
+                                        </a>
+                                    </div>
+                                @endforelse
+                            </div>
                         </div>
 
                         <!-- Pagination Footer -->
                         @if($emails->hasPages())
                             <div class="card-footer bg-white border-top">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <div class="text-muted small">
+                                <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                    <div class="text-muted small mb-2 mb-md-0">
                                         Showing {{ $emails->firstItem() }} to {{ $emails->lastItem() }} of {{ $emails->total() }} emails
                                     </div>
                                     <div>

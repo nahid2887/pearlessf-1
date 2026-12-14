@@ -79,9 +79,9 @@
                     </p>
                 </div>
 
-                <div class="d-flex align-items-center mt-3 mt-lg-0 flex-wrap gap-2">
+                <div class="d-flex align-items-center mt-3 mt-lg-0 flex-wrap w-100 w-lg-auto" style="gap: 10px;">
                     <!-- Search Option -->
-                    <div class="header-search-wrap mr-3 position-relative" style="min-width: 250px;">
+                    <div class="header-search-wrap position-relative flex-grow-1" style="min-width: 0; max-width: 320px;">
                         <i class="fas fa-search position-absolute text-muted" style="left: 14px; top: 50%; transform: translateY(-50%); font-size: 13px; pointer-events: none;"></i>
                         <input type="text" id="certSearchInput" class="form-control form-control-md" placeholder="Search certificate type..." style="border-radius: 25px; padding-left: 36px; padding-right: 32px; background: rgba(255, 255, 255, 0.95); border: 1px solid rgba(255, 255, 255, 0.5); font-size: 13.5px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); height: 42px;">
                         <button type="button" id="clearCertSearch" class="btn btn-link btn-sm position-absolute text-muted p-0" style="right: 12px; top: 50%; transform: translateY(-50%); display: none; text-decoration: none;">
@@ -90,14 +90,14 @@
                     </div>
 
                     <!-- Total Certificates Stat Box -->
-                    <div class="stat-mini-box mr-3 d-none d-sm-block text-center">
+                    <div class="stat-mini-box d-none d-sm-block text-center">
                         <span class="d-block font-weight-bold" style="font-size: 17px; line-height: 1.1;">{{ number_format($totalCertificates ?? 0) }}</span>
                         <span class="small text-white-50" style="font-size: 11px;">Total Certificates</span>
                     </div>
 
                     <!-- Manage All Certificates Button -->
-                    <a href="{{ route('certificates.index') }}" class="btn btn-light btn-md font-weight-bold text-primary shadow-sm px-3" style="height: 42px; display: inline-flex; align-items: center; border-radius: 8px;">
-                        <i class="fas fa-list-check mr-1.5"></i> Manage All Certificates
+                    <a href="{{ route('certificates.index') }}" class="btn btn-light btn-md font-weight-bold text-primary shadow-sm px-3" style="height: 42px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px;">
+                        <i class="fas fa-list-check mr-1"></i> Manage All Certificates
                     </a>
                 </div>
             </div>

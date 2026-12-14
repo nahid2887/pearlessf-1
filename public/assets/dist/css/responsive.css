@@ -320,11 +320,13 @@ img.img-size-64 {
         padding: .65rem .85rem;
     }
 
-    /* Rows holding action buttons wrap and stay tappable */
+    /* Rows holding action buttons / badges wrap and stay tappable */
     .content .d-flex.justify-content-between,
-    .content .d-flex.justify-content-end {
+    .content .d-flex.justify-content-end,
+    .content-wrapper .card-header .d-flex,
+    .content-wrapper .d-flex.align-items-center {
         flex-wrap: wrap;
-        gap: .5rem;
+        gap: .4rem;
     }
 
     .btn-toolbar {
@@ -609,5 +611,138 @@ img.img-size-64 {
     .auto-table-wrap > table,
     .table-responsive > table {
         min-width: 0;
+    }
+}
+
+/* ---------- 9. Mobile Cards & Module Polish (Mailbox / Invoices / Certs) --- */
+.mobile-record-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.mobile-record-card:last-child {
+    margin-bottom: 0;
+}
+
+.mobile-amount-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.mobile-amount-cell {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.mobile-amount-cell .label {
+    font-size: 10.5px;
+    color: #64748b;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.mobile-amount-cell .val {
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mailbox-mobile-item {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e2e8f0;
+    cursor: pointer;
+    background: #ffffff;
+    transition: background-color 0.15s ease;
+}
+
+.mailbox-mobile-item:last-child {
+    border-bottom: none;
+}
+
+.mailbox-mobile-item.unread {
+    background: #f0f7ff;
+}
+
+@media (max-width: 767.98px) {
+    /* Mailbox sidebar: compact pill-grid on mobile while keeping all folders & labels visible */
+    .mailbox-sidebar-col .mailbox-nav-list {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .mailbox-sidebar-col .mailbox-nav-list .nav-item {
+        flex: 0 0 auto;
+    }
+
+    .mailbox-sidebar-col .mailbox-nav-list .nav-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        font-size: 12.5px;
+        border-radius: 20px;
+        border: 1px solid #e2e8f0;
+        background: #f8fafc;
+        color: #334155;
+    }
+
+    .mailbox-sidebar-col .mailbox-nav-list .nav-link.active {
+        background: #007bff;
+        border-color: #007bff;
+        color: #ffffff;
+    }
+
+    .mailbox-sidebar-col .mailbox-nav-list .nav-link .float-right {
+        float: none !important;
+        margin-left: 2px;
+    }
+
+    .mailbox-sidebar-col .mailbox-label-list .nav-link {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    /* Invoices summary boxes: prevent large numbers from clipping on small phones */
+    .small-box .inner h3 {
+        font-size: 1.25rem;
+        word-break: break-word;
+    }
+
+    /* Certificates pages (Manage / Hub / Show) */
+    .cert-manage-header,
+    .cert-hub-header,
+    .cert-header-banner {
+        padding: 14px 14px !important;
+    }
+
+    .cert-hub-header .header-search-wrap {
+        max-width: 100% !important;
+        width: 100%;
+    }
+
+    .filter-card {
+        padding: 14px !important;
+    }
+
+    .certificate-wrapper {
+        padding: 12px 6px !important;
+    }
+
+    .certificate-sheet {
+        padding: 16px 14px !important;
     }
 }

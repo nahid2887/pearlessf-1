@@ -90,10 +90,37 @@ class MailboxController extends Controller
     }
 
     /**
+     * Build folder counts for the mailbox sidebar.
+     */
+    private function getFolderCounts($user): array
+    {
+        $baseQuery = Email::query();
+        if ($user) {
+            $baseQuery->where(function ($q) use ($user) {
+                $q->where('user_id', $user->id)
+                  ->orWhere('to_email', $user->email)
+                  ->orWhereNull('user_id');
+            });
+        }
+
+        return [
+            'inbox' => (clone $baseQuery)->where('folder', 'inbox')->where('is_read', false)->count(),
+            'sent' => (clone $baseQuery)->where('folder', 'sent')->count(),
+            'draft' => (clone $baseQuery)->where('folder', 'draft')->count(),
+            'spam' => (clone $baseQuery)->where('folder', 'spam')->count(),
+            'trash' => (clone $baseQuery)->where('folder', 'trash')->count(),
+            'starred' => (clone $baseQuery)->where('is_starred', true)->count(),
+            'all' => (clone $baseQuery)->whereNotIn('folder', ['trash'])->count(),
+        ];
+    }
+
+    /**
      * Show compose view.
      */
     public function compose(Request $request)
     {
+        $user = Auth::user();
+        $counts = $this->getFolderCounts($user);
         $companies = Company::orderBy('name')->get();
         $users = User::orderBy('name')->get();
 
@@ -114,7 +141,7 @@ class MailboxController extends Controller
         // Fetch all generated certificates for attachments dropdown
         $allCertificates = StandardCertificate::orderBy('id', 'desc')->get();
 
-        return view('mailbox.compose', compact('companies', 'users', 'certificates', 'allCertificates', 'toEmail', 'subject', 'certId'));
+        return view('mailbox.compose', compact('companies', 'users', 'certificates', 'allCertificates', 'toEmail', 'subject', 'certId', 'counts'));
     }
 
     /**

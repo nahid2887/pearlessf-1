@@ -38,14 +38,14 @@
                 </div>
             @endif
 
-            <div class="invoice p-4 mb-3 shadow-sm bg-white" style="border-radius: 8px; border: 1px solid #e2e8f0;">
+            <div class="invoice p-3 p-md-4 mb-3 shadow-sm bg-white" style="border-radius: 8px; border: 1px solid #e2e8f0;">
                 <div class="row mb-4">
-                    <div class="col-12 d-flex justify-content-between align-items-center border-bottom pb-3">
+                    <div class="col-12 d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center border-bottom pb-3" style="gap: 10px;">
                         <div>
                             <h3 class="m-0 font-weight-bold text-primary">Peerless Calibration Services Ltd.</h3>
                             <small class="text-muted">Calibration &amp; Testing Laboratory Services</small>
                         </div>
-                        <div class="text-right">
+                        <div class="text-left text-sm-right">
                             <h4 class="m-0 font-weight-bold">{{ $invoice->invoice_number }}</h4>
                             <div class="mt-1">{!! $invoice->payment_status_badge !!}</div>
                         </div>
@@ -53,16 +53,16 @@
                 </div>
 
                 <div class="row invoice-info mb-4">
-                    <div class="col-sm-4 invoice-col">
+                    <div class="col-sm-4 invoice-col mb-3 mb-sm-0">
                         <strong>From</strong>
-                        <address class="mt-1">
+                        <address class="mt-1 mb-0">
                             <strong>Peerless Calibration Services Ltd.</strong><br>
                             Email: {{ config('mail.from.address', 'noreply@peerless.com') }}
                         </address>
                     </div>
-                    <div class="col-sm-4 invoice-col">
+                    <div class="col-sm-4 invoice-col mb-3 mb-sm-0">
                         <strong>To (Company)</strong>
-                        <address class="mt-1">
+                        <address class="mt-1 mb-0">
                             <strong>{{ $invoice->company->name ?? 'N/A' }}</strong><br>
                             @if($invoice->company && $invoice->company->full_address && $invoice->company->full_address !== 'N/A')
                                 {{ $invoice->company->full_address }}<br>
@@ -152,18 +152,18 @@
                 </div>
 
                 <div class="row no-print mt-3 pt-3 border-top">
-                    <div class="col-12 d-flex justify-content-between flex-wrap">
-                        <div>
+                    <div class="col-12 d-flex justify-content-between flex-wrap" style="gap: 8px;">
+                        <div class="d-flex flex-wrap" style="gap: 6px;">
                             <button onclick="window.print()" class="btn btn-default">
                                 <i class="fas fa-print mr-1"></i> Print
                             </button>
                             @if($invoice->task)
-                                <a href="{{ route('tasks.show', $invoice->task_id) }}" class="btn btn-outline-secondary ml-1">
+                                <a href="{{ route('tasks.show', $invoice->task_id) }}" class="btn btn-outline-secondary">
                                     <i class="fas fa-tasks mr-1"></i> View Task
                                 </a>
                             @endif
                         </div>
-                        <div>
+                        <div class="d-flex flex-wrap" style="gap: 6px;">
                             <form action="{{ route('invoices.resend', $invoice->id) }}" method="POST" class="d-inline">
                                 @csrf
                                 <button type="submit" class="btn btn-primary">
@@ -171,7 +171,7 @@
                                 </button>
                             </form>
                             @if($invoice->payment_status !== 'paid')
-                                <form action="{{ route('invoices.mark-paid', $invoice->id) }}" method="POST" class="d-inline ml-1"
+                                <form action="{{ route('invoices.mark-paid', $invoice->id) }}" method="POST" class="d-inline"
                                       onsubmit="return confirm('Mark this invoice as Paid?');">
                                     @csrf
                                     <button type="submit" class="btn btn-success">

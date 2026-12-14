@@ -18,37 +18,13 @@
     <section class="content">
         <div class="container-fluid">
             <div class="row">
-                <!-- Mailbox Sidebar -->
-                <div class="col-md-3">
-                    <a href="{{ route('mailbox.index') }}" class="btn btn-outline-primary btn-block mb-3 shadow-sm" style="border-radius: 8px; font-weight: 600; padding: 10px;">
-                        <i class="fas fa-arrow-left mr-2"></i> Back to Inbox
-                    </a>
-
-                    <div class="card shadow-sm" style="border-radius: 10px; overflow: hidden; border: 1px solid #e2e8f0;">
-                        <div class="card-header bg-light">
-                            <h3 class="card-title font-weight-bold" style="font-size: 15px;"><i class="fas fa-folder mr-1 text-muted"></i> Mailbox</h3>
-                        </div>
-                        <div class="card-body p-0">
-                            <ul class="nav nav-pills flex-column">
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'inbox']) }}" class="nav-link">
-                                        <i class="fas fa-inbox mr-2"></i> Inbox
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'sent']) }}" class="nav-link">
-                                        <i class="far fa-paper-plane mr-2"></i> Sent
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="{{ route('mailbox.index', ['folder' => 'draft']) }}" class="nav-link">
-                                        <i class="far fa-file-alt mr-2"></i> Drafts
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+                <!-- Mailbox Sidebar (Same Folders & Labels as Inbox) -->
+                @include('mailbox.partials.sidebar', [
+                    'activeFolder' => null,
+                    'activeLabel' => null,
+                    'counts' => $counts ?? [],
+                    'isCompose' => true,
+                ])
 
                 <!-- Compose Form -->
                 <div class="col-md-9">
@@ -124,10 +100,10 @@
                                                 </option>
                                             @endforeach
                                         </select>
-                                        <div class="mt-2 d-flex justify-content-between align-items-center">
+                                        <div class="mt-2 d-flex justify-content-between align-items-center flex-wrap" style="gap: 8px;">
                                             <small class="text-muted" id="certNoticeText"><i class="fas fa-info-circle mr-1"></i> Showing only today's generated certificates for the selected client company.</small>
-                                            <div>
-                                                <button type="button" class="btn btn-sm btn-outline-primary mr-1" id="selectAllCertsBtn">
+                                            <div class="d-flex flex-wrap" style="gap: 6px;">
+                                                <button type="button" class="btn btn-sm btn-outline-primary" id="selectAllCertsBtn">
                                                     <i class="fas fa-check-double mr-1"></i> Select All Certificates
                                                 </button>
                                                 <button type="button" class="btn btn-sm btn-outline-secondary" id="deselectAllCertsBtn">
@@ -195,8 +171,8 @@
                                 </div>
                             </div>
 
-                            <div class="card-footer bg-white text-right py-3 border-top">
-                                <button type="button" class="btn btn-secondary mr-2" id="saveDraftBtn">
+                            <div class="card-footer bg-white py-3 border-top d-flex flex-wrap justify-content-end" style="gap: 8px;">
+                                <button type="button" class="btn btn-secondary" id="saveDraftBtn">
                                     <i class="far fa-save mr-1"></i> Save as Draft
                                 </button>
                                 <button type="submit" class="btn btn-primary btn-lg shadow-sm" style="font-weight: 600; padding: 10px 24px;">
