@@ -422,32 +422,37 @@
                             </div>
                             <div class="task-card-body">
                                 <div class="info-grid">
-                                    <div class="info-item">
-                                        <span class="info-label">Order #:</span>
-                                        <span class="info-value">{{ $task->order_number ?? 'N/A' }}</span>
+                                    <!-- Row 1: Full-width prominent Order # -->
+                                    <div class="info-item info-item-order">
+                                        <span class="info-label">Order #</span>
+                                        <span class="info-value info-value-order">{{ $task->order_number ?? 'N/A' }}</span>
                                     </div>
+
+                                    <!-- Row 2: Company & Assigned To -->
                                     <div class="info-item">
-                                        <span class="info-label">Company:</span>
+                                        <span class="info-label">Company</span>
                                         <span class="info-value">{{ $task->company->name ?? 'N/A' }}</span>
                                     </div>
                                     <div class="info-item">
-                                        <span class="info-label">Assigned To:</span>
+                                        <span class="info-label">Assigned To</span>
                                         <span class="info-value">{{ $task->assignedTo->name ?? 'Unassigned' }}</span>
                                     </div>
+
+                                    <!-- Row 3: Assigned By & Due Date -->
                                     @if(Auth::user()->role === 'admin')
                                         <div class="info-item">
-                                            <span class="info-label">Assigned By:</span>
+                                            <span class="info-label">Assigned By</span>
                                             <span class="info-value">{{ $task->assignedBy->name ?? 'N/A' }}</span>
                                         </div>
                                     @endif
                                     <div class="info-item">
-                                        <span class="info-label">Due Date:</span>
+                                        <span class="info-label">Due Date</span>
                                         <span class="info-value {{ $task->due_date && $task->due_date < now() && $task->current_status != 'completed' ? 'text-danger' : '' }}">
-                                        {{ $task->due_date ? $task->due_date->format('Y-m-d') : 'N/A' }}
+                                            {{ $task->due_date ? $task->due_date->format('Y-m-d') : 'N/A' }}
                                             @if($task->due_date && $task->due_date < now() && $task->current_status != 'completed')
-                                                <span class="badge badge-danger">Overdue</span>
+                                                <span class="badge badge-danger ml-1">Overdue</span>
                                             @endif
-                                    </span>
+                                        </span>
                                     </div>
                                 </div>
                                 <div class="financial-info">
@@ -712,12 +717,6 @@
             }
         }
 
-        @media (max-width: 480px) {
-            .stats-grid-6 {
-                grid-template-columns: 1fr;
-            }
-        }
-
         /* Desktop Table View - Full width */
         .desktop-table-view {
             display: block;
@@ -863,15 +862,41 @@
 
         .info-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px 14px;
             margin-bottom: 12px;
         }
 
         .info-item {
             display: flex;
             flex-direction: column;
-            gap: 4px;
+            gap: 3px;
+            min-width: 0;
+        }
+
+        .info-item-order {
+            grid-column: 1 / -1;
+            flex-direction: row;
+            align-items: baseline;
+            justify-content: flex-start;
+            gap: 8px;
+            padding: 8px 12px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            flex-wrap: wrap;
+        }
+
+        .info-item-order .info-label {
+            font-size: 12px;
+            color: #475569;
+        }
+
+        .info-item-order .info-value-order {
+            font-size: 17px;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: 0.2px;
         }
 
         .info-label {
@@ -1090,18 +1115,34 @@
                 right: 10px;
             }
 
+            .stats-grid-6 {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+
             .task-card-header {
-                flex-direction: column;
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: flex-start;
+                padding: 12px 14px;
             }
 
             .task-actions {
-                width: 100%;
+                width: auto;
                 justify-content: flex-end;
             }
 
+            .task-card-body {
+                padding: 12px 14px;
+            }
+
             .info-grid {
-                grid-template-columns: 1fr;
-                gap: 8px;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px 12px;
+            }
+
+            .info-item-order .info-value-order {
+                font-size: 16px;
             }
 
             .financial-info {
